@@ -1,0 +1,1491 @@
+{
+ "gegenereerd": "2026-12-24",
+ "peil": "2026-11-25",
+ "uur": {
+  "universeel": 85,
+  "dealer": 110
+ },
+ "kosten": {
+  "ontsteking": {
+   "naam": "Bobine en bougies",
+   "wat": "De bobine maakt de hoogspanning, de bougie de vonk die het mengsel in de cilinder ontsteekt.",
+   "gevolg": "Een cilinder die overslaat stuurt onverbrand benzine de uitlaat in. Dat maakt de katalysator binnen enkele honderden kilometers kapot — en die is tien keer duurder.",
+   "rijden": "kort",
+   "onderdeel": [
+    40,
+    180
+   ],
+   "uren": [
+    0.5,
+    1.5
+   ],
+   "totaal": [
+    90,
+    335
+   ],
+   "dealer": [
+    105,
+    380
+   ],
+   "alt": {
+    "tekst": "Alleen bougies (onderhoudsbeurt)",
+    "totaal": [
+     80,
+     215
+    ]
+   },
+   "bron": [
+    "ANWB: bobine €60–250 per stuk incl. arbeid",
+    "Werkspot: bougies €75–320 incl. montage",
+    "AutoScout24: bobine €75–150 per cilinder"
+   ]
+  },
+  "injector": {
+   "naam": "Injector",
+   "wat": "De injector spuit de brandstof precies gedoseerd in de cilinder.",
+   "gevolg": "Een lekkende injector verdunt de olie en kan een zuiger beschadigen; een verstopte geeft schokken en een hoger verbruik.",
+   "rijden": "kort",
+   "onderdeel": [
+    100,
+    450
+   ],
+   "uren": [
+    0.5,
+    2
+   ],
+   "totaal": [
+    150,
+    655
+   ],
+   "dealer": [
+    165,
+    715
+   ],
+   "alt": null,
+   "bron": [
+    "ANWB: €150–600 per injector incl. montage; diesel duurder"
+   ]
+  },
+  "vacuumlek": {
+   "naam": "Vacuümslang of inlaatpakking",
+   "wat": "De motor rekent op lucht die langs de luchtmassameter komt. Een gescheurde slang laat ongemeten lucht binnen.",
+   "gevolg": "Het mengsel wordt te arm: onrustig stationair, inhouden, op termijn een hogere verbrandingstemperatuur.",
+   "rijden": "plannen",
+   "onderdeel": [
+    10,
+    120
+   ],
+   "uren": [
+    0.5,
+    2.5
+   ],
+   "totaal": [
+    60,
+    375
+   ],
+   "dealer": [
+    75,
+    455
+   ],
+   "alt": null,
+   "bron": [
+    "Onderdeelprijzen Autodoc",
+    "Uren: OBDex mediaan 0,3–2 u; zoeken met een rookproef erbij"
+   ]
+  },
+  "maf": {
+   "naam": "Luchtmassameter",
+   "wat": "Meet hoeveel lucht de motor binnenkrijgt; daarop rekent de motor de brandstof uit.",
+   "gevolg": "Een vuile meter geeft te weinig lucht door: minder vermogen, hoger verbruik, soms noodloop.",
+   "rijden": "plannen",
+   "onderdeel": [
+    30,
+    180
+   ],
+   "uren": [
+    0.3,
+    1
+   ],
+   "totaal": [
+    60,
+    285
+   ],
+   "dealer": [
+    70,
+    315
+   ],
+   "alt": {
+    "tekst": "Reinigen met MAF-reiniger",
+    "totaal": [
+     10,
+     45
+    ]
+   },
+   "bron": [
+    "Autodoc: €28–140 incl. btw (onderdeel)",
+    "Uren: OBDex mediaan 0,3–1,5 u"
+   ]
+  },
+  "lambdavoor": {
+   "naam": "Voorste lambdasonde",
+   "wat": "Meet vóór de katalysator hoeveel zuurstof er in het uitlaatgas zit, zodat de motor het mengsel kan bijsturen.",
+   "gevolg": "Zonder goede meting stuurt de motor op een vaste waarde: hoger verbruik en op termijn een vervuilde katalysator.",
+   "rijden": "plannen",
+   "onderdeel": [
+    45,
+    200
+   ],
+   "uren": [
+    0.5,
+    1.5
+   ],
+   "totaal": [
+    95,
+    355
+   ],
+   "dealer": [
+    110,
+    400
+   ],
+   "alt": null,
+   "bron": [
+    "Autodoc: Bosch vanaf €45 incl. btw",
+    "FairGarage (DE): sonde €40–150",
+    "Uren: ClickMechanic/OBDex < 1,5 u"
+   ]
+  },
+  "lambdaverwarming": {
+   "naam": "Lambdasonde (verwarming)",
+   "wat": "Een lambdasonde werkt pas boven 300 °C; een verwarmingselement brengt hem daar snel na de koude start.",
+   "gevolg": "Het verwarmingselement zit ín de sonde: vervangen is de hele sonde. Tot die tijd regelt de motor de eerste minuten slechter.",
+   "rijden": "plannen",
+   "onderdeel": [
+    45,
+    200
+   ],
+   "uren": [
+    0.3,
+    1.5
+   ],
+   "totaal": [
+    75,
+    355
+   ],
+   "dealer": [
+    85,
+    400
+   ],
+   "alt": {
+    "tekst": "Eerst de zekering van de sondeverwarming",
+    "totaal": [
+     20,
+     55
+    ]
+   },
+   "bron": [
+    "Als voorste lambdasonde",
+    "Uren: OBDex mediaan 0,3–1,5 u"
+   ]
+  },
+  "lambdaachter": {
+   "naam": "Achterste lambdasonde",
+   "wat": "Controleert ná de katalysator of die zijn werk doet.",
+   "gevolg": "Rijdt meestal gewoon, maar je zakt voor de APK-uitlaatgastest zolang het motorlampje brandt.",
+   "rijden": "plannen",
+   "onderdeel": [
+    40,
+    150
+   ],
+   "uren": [
+    0.5,
+    1.5
+   ],
+   "totaal": [
+    90,
+    305
+   ],
+   "dealer": [
+    105,
+    350
+   ],
+   "alt": null,
+   "bron": [
+    "Autodoc (onderdeel)",
+    "Uren: OBDex mediaan 0,5–1,5 u"
+   ]
+  },
+  "kat": {
+   "naam": "Katalysator",
+   "wat": "Zet de schadelijke stoffen in het uitlaatgas om. Edelmetaal, daarom duur.",
+   "gevolg": "Een kapotte kat haalt de APK niet. Een verstopte kat kost vermogen en kan de motor laten oververhitten.",
+   "rijden": "plannen",
+   "onderdeel": [
+    200,
+    900
+   ],
+   "uren": [
+    1,
+    2.5
+   ],
+   "totaal": [
+    305,
+    1155
+   ],
+   "dealer": [
+    335,
+    1235
+   ],
+   "alt": {
+    "tekst": "Eerst uitlaatlek of achterste sonde uitsluiten",
+    "totaal": [
+     90,
+     305
+    ]
+   },
+   "bron": [
+    "ANWB: €500–1.000 incl. arbeid",
+    "idgarages (BE): €200–800 incl. arbeid"
+   ]
+  },
+  "egr": {
+   "naam": "EGR-klep",
+   "wat": "Stuurt een deel van het uitlaatgas terug naar de inlaat om de verbrandingstemperatuur en NOx te verlagen.",
+   "gevolg": "Een klep die vastzit geeft roetvorming, inhouden en bij diesels vaak noodloop.",
+   "rijden": "plannen",
+   "onderdeel": [
+    120,
+    600
+   ],
+   "uren": [
+    1.5,
+    5
+   ],
+   "totaal": [
+    275,
+    1115
+   ],
+   "dealer": [
+    320,
+    1265
+   ],
+   "alt": {
+    "tekst": "Klep en inlaat reinigen",
+    "totaal": [
+     155,
+     340
+    ]
+   },
+   "bron": [
+    "idgarages: vanaf €309, modellen €280–580",
+    "Autorai/ANWB: tot €600–1.500 bij veel werkuren; reinigen volstaat vaak"
+   ]
+  },
+  "thermostaat": {
+   "naam": "Thermostaat",
+   "wat": "Houdt het koelwater dicht tot de motor warm is en opent dan naar de radiateur.",
+   "gevolg": "Blijft hij open: hoger verbruik, slechte verwarming, meer slijtage. Blijft hij dicht: oververhitting — dan direct stoppen.",
+   "rijden": "kort",
+   "onderdeel": [
+    25,
+    180
+   ],
+   "uren": [
+    1,
+    3
+   ],
+   "totaal": [
+    130,
+    490
+   ],
+   "dealer": [
+    160,
+    580
+   ],
+   "alt": null,
+   "bron": [
+    "ANWB: thermostaat €25–180, vervangen 1–3 uur"
+   ]
+  },
+  "koelventilator": {
+   "naam": "Koelventilator",
+   "wat": "Trekt lucht door de radiateur als de rijwind niet genoeg koelt, zoals in de file.",
+   "gevolg": "In de file of bij stilstand loopt de temperatuur op tot oververhitting.",
+   "rijden": "kort",
+   "onderdeel": [
+    80,
+    350
+   ],
+   "uren": [
+    0.5,
+    2
+   ],
+   "totaal": [
+    130,
+    555
+   ],
+   "dealer": [
+    145,
+    615
+   ],
+   "alt": {
+    "tekst": "Relais, zekering of stekker",
+    "totaal": [
+     40,
+     120
+    ]
+   },
+   "bron": [
+    "ANWB: sensor of stekker \"een paar tientjes\", nieuwe ventilator \"een paar honderd euro\""
+   ]
+  },
+  "oliedruk": {
+   "naam": "Oliedruksensor",
+   "wat": "Meldt of de oliepomp genoeg druk maakt om de lagers te smeren.",
+   "gevolg": "Is de druk écht weg, dan loopt de motor binnen minuten vast. Eerst stoppen en het oliepeil meten; pas daarna is het de sensor.",
+   "rijden": "stop",
+   "onderdeel": [
+    15,
+    80
+   ],
+   "uren": [
+    0.3,
+    1.5
+   ],
+   "totaal": [
+    45,
+    235
+   ],
+   "dealer": [
+    55,
+    280
+   ],
+   "alt": null,
+   "bron": [
+    "Autodoc (onderdeel)",
+    "Uren: OBDex mediaan 0,5–1,5 u"
+   ]
+  },
+  "dynamo": {
+   "naam": "Dynamo",
+   "wat": "Laadt de accu op en voedt de elektronica zodra de motor draait.",
+   "gevolg": "Zonder laden rijd je op de accu tot die leeg is — meestal een uur of minder, en dan valt de auto stil.",
+   "rijden": "kort",
+   "onderdeel": [
+    150,
+    550
+   ],
+   "uren": [
+    1,
+    3
+   ],
+   "totaal": [
+    255,
+    860
+   ],
+   "dealer": [
+    285,
+    950
+   ],
+   "alt": {
+    "tekst": "Gereviseerde dynamo",
+    "totaal": [
+     255,
+     610
+    ]
+   },
+   "bron": [
+    "ANWB: gereviseerd is een goedkopere optie",
+    "Onderdeelprijzen Autodoc",
+    "Uren: OBDex mediaan 1–6 u, vaak 1–3"
+   ]
+  },
+  "accu": {
+   "naam": "Accu",
+   "wat": "Levert de stroom om te starten en houdt de elektronica wakker als de motor uit staat.",
+   "gevolg": "Een zwakke accu laat je op een koude ochtend staan, en geeft onderweg vreemde storingen in andere systemen.",
+   "rijden": "plannen",
+   "onderdeel": [
+    90,
+    300
+   ],
+   "uren": [
+    0.3,
+    1
+   ],
+   "totaal": [
+    120,
+    405
+   ],
+   "dealer": [
+    130,
+    435
+   ],
+   "alt": null,
+   "bron": [
+    "ANWB: €100–300, start/stop (AGM/EFB) duurder",
+    "Moderne auto: accu moet worden ingeleerd (ANWB)"
+   ]
+  },
+  "krukas_nok": {
+   "naam": "Kruk- of nokkenassensor",
+   "wat": "Vertelt de motor waar de zuigers en kleppen staan, zodat ontsteking en inspuiting op tijd komen.",
+   "gevolg": "Valt het signaal weg, dan slaat de motor af — soms midden op de weg — en start hij niet meer.",
+   "rijden": "kort",
+   "onderdeel": [
+    25,
+    120
+   ],
+   "uren": [
+    0.5,
+    2
+   ],
+   "totaal": [
+    75,
+    325
+   ],
+   "dealer": [
+    90,
+    385
+   ],
+   "alt": null,
+   "bron": [
+    "ANWB: sensor los te vervangen, veel goedkoper dan de as",
+    "Onderdeelprijzen Autodoc"
+   ]
+  },
+  "klopsensor": {
+   "naam": "Klopsensor",
+   "wat": "Hoort detonatie in de cilinder en laat de motor de ontsteking terugnemen voordat er schade ontstaat.",
+   "gevolg": "De motor neemt uit voorzorg vermogen terug. Zit hij onder het inlaatspruitstuk, dan is het vooral arbeid.",
+   "rijden": "plannen",
+   "onderdeel": [
+    25,
+    100
+   ],
+   "uren": [
+    0.5,
+    3
+   ],
+   "totaal": [
+    75,
+    410
+   ],
+   "dealer": [
+    90,
+    500
+   ],
+   "alt": null,
+   "bron": [
+    "Onderdeelprijzen Autodoc",
+    "Uren: OBDex mediaan 0,5–4 u"
+   ]
+  },
+  "brandstofdruk": {
+   "naam": "Brandstofpomp of drukregelaar",
+   "wat": "Pomp en regelaar houden de brandstof op de druk die de injectoren nodig hebben.",
+   "gevolg": "Te weinig druk: inhouden onder belasting en uiteindelijk afslaan. De bandbreedte is groot: een opvoerpomp in de tank is iets anders dan een hogedrukpomp.",
+   "rijden": "kort",
+   "onderdeel": [
+    150,
+    2000
+   ],
+   "uren": [
+    1,
+    4
+   ],
+   "totaal": [
+    255,
+    2410
+   ],
+   "dealer": [
+    285,
+    2530
+   ],
+   "alt": {
+    "tekst": "Eerst het brandstoffilter",
+    "totaal": [
+     70,
+     165
+    ]
+   },
+   "bron": [
+    "ANWB: €440–2.500 afhankelijk van de pomp, 0,5–5 uur"
+   ]
+  },
+  "turbo": {
+   "naam": "Turbo of laaddruksysteem",
+   "wat": "Perst extra lucht de motor in, aangedreven door het uitlaatgas.",
+   "gevolg": "Vaak is het een gescheurde slang of een klem. Is het de turbo zelf en draai je door, dan kan olie of een schoepdeel de motor in.",
+   "rijden": "kort",
+   "onderdeel": [
+    450,
+    1400
+   ],
+   "uren": [
+    3,
+    6
+   ],
+   "totaal": [
+    760,
+    2015
+   ],
+   "dealer": [
+    850,
+    2200
+   ],
+   "alt": {
+    "tekst": "Turboslang of klem",
+    "totaal": [
+     70,
+     275
+    ]
+   },
+   "bron": [
+    "Vaartland: gemiddeld €1.200",
+    "Gereviseerde turbo €400–950 excl. btw (Marktplaats)"
+   ]
+  },
+  "roetfilter": {
+   "naam": "Roetfilter (DPF)",
+   "wat": "Vangt het roet van de diesel op en brandt het af tijdens een regeneratie.",
+   "gevolg": "Een vol filter geeft noodloop. Korte ritten zijn de oorzaak; een lange rit op de snelweg lost het vaak op.",
+   "rijden": "plannen",
+   "onderdeel": [
+    700,
+    2500
+   ],
+   "uren": [
+    1.5,
+    3
+   ],
+   "totaal": [
+    855,
+    2810
+   ],
+   "dealer": [
+    900,
+    2900
+   ],
+   "alt": {
+    "tekst": "Filter laten reinigen",
+    "totaal": [
+     255,
+     555
+    ]
+   },
+   "bron": [
+    "ANWB: vervangen vanaf €1.000 tot enkele duizenden; reinigen ±€500"
+   ]
+  },
+  "adblue": {
+   "naam": "AdBlue-systeem (pomp of injector)",
+   "wat": "Spuit AdBlue in de uitlaat zodat de katalysator NOx kan omzetten.",
+   "gevolg": "De auto telt af en start na een aantal honderd kilometer niet meer. Dat is wettelijk zo bedoeld.",
+   "rijden": "plannen",
+   "onderdeel": [
+    250,
+    900
+   ],
+   "uren": [
+    1,
+    3
+   ],
+   "totaal": [
+    355,
+    1210
+   ],
+   "dealer": [
+    385,
+    1300
+   ],
+   "alt": {
+    "tekst": "Eerst AdBlue bijvullen en kristallen in de injector uitsluiten",
+    "totaal": [
+     40,
+     135
+    ]
+   },
+   "bron": [
+    "Schatting: onderdeelprijzen (Marktplaats, Autodoc); geen Nederlandse totaalprijs gevonden",
+    "Uren: OBDex mediaan 0,5–3 u"
+   ]
+  },
+  "noxsensor": {
+   "naam": "NOx-sensor",
+   "wat": "Meet stikstofoxiden in de uitlaat, zodat het AdBlue-systeem weet hoeveel het moet inspuiten.",
+   "gevolg": "Het AdBlue-systeem werkt blind. Ook hier kan de auto gaan aftellen tot hij niet meer start.",
+   "rijden": "plannen",
+   "onderdeel": [
+    150,
+    450
+   ],
+   "uren": [
+    0.5,
+    1.5
+   ],
+   "totaal": [
+    200,
+    605
+   ],
+   "dealer": [
+    215,
+    650
+   ],
+   "alt": null,
+   "bron": [
+    "Schatting: onderdeelprijzen Autodoc (imitatie ±€150, origineel tot ±€450)",
+    "Uren: OBDex mediaan 0,5–2,5 u"
+   ]
+  },
+  "gloeibougie": {
+   "naam": "Gloeibougies",
+   "wat": "Verwarmen de verbrandingsruimte van een koude diesel zodat hij start.",
+   "gevolg": "Slecht starten in de kou en witte rook. Een gloeibougie die vastgeroest is en afbreekt kost veel meer — laat dit aan een garage met het juiste gereedschap.",
+   "rijden": "plannen",
+   "onderdeel": [
+    25,
+    120
+   ],
+   "uren": [
+    1,
+    3
+   ],
+   "totaal": [
+    130,
+    430
+   ],
+   "dealer": [
+    160,
+    520
+   ],
+   "alt": null,
+   "bron": [
+    "Autodoc: €7–11 per stuk, set €24–46 (imitatie)",
+    "Uren: OBDex mediaan 0,5–3 u"
+   ]
+  },
+  "gasklep": {
+   "naam": "Gasklephuis of gaspedaalsensor",
+   "wat": "De elektronische gasklep regelt hoeveel lucht de motor krijgt; het pedaal vertelt hoeveel je wilt.",
+   "gevolg": "Bij een storing gaat de motor in noodloop: weinig vermogen, soms vast toerental.",
+   "rijden": "kort",
+   "onderdeel": [
+    100,
+    450
+   ],
+   "uren": [
+    0.5,
+    1.5
+   ],
+   "totaal": [
+    150,
+    605
+   ],
+   "dealer": [
+    165,
+    650
+   ],
+   "alt": {
+    "tekst": "Gasklephuis reinigen en inleren",
+    "totaal": [
+     55,
+     120
+    ]
+   },
+   "bron": [
+    "Onderdeelprijzen Autodoc",
+    "Uren: OBDex mediaan 0,5–2 u"
+   ]
+  },
+  "distributie": {
+   "naam": "Distributieketting of -spanner",
+   "wat": "Houdt krukas en nokkenas precies in de pas, zodat kleppen en zuigers elkaar niet raken.",
+   "gevolg": "Springt de ketting over, dan raken kleppen de zuigers: dat is een motor. Rammelen bij de koude start is het waarschuwingssignaal.",
+   "rijden": "stop",
+   "onderdeel": [
+    250,
+    900
+   ],
+   "uren": [
+    6,
+    14
+   ],
+   "totaal": [
+    865,
+    2340
+   ],
+   "dealer": [
+    1050,
+    2765
+   ],
+   "alt": null,
+   "bron": [
+    "Werkspot: €1.000–2.500, complexe motoren €3.000+",
+    "TopGear: kapotte ketting kan grote motorschade geven"
+   ]
+  },
+  "vvt": {
+   "naam": "Nokkenasverstelling (VVT)",
+   "wat": "Verdraait de nokkenas een paar graden, zodat de motor op elk toerental goed ademt.",
+   "gevolg": "Minder vermogen en een onrustige motor. Vaak is het de olie (verkeerd of te oud) of de magneetklep, niet de verstelling zelf.",
+   "rijden": "plannen",
+   "onderdeel": [
+    30,
+    150
+   ],
+   "uren": [
+    0.5,
+    2
+   ],
+   "totaal": [
+    80,
+    355
+   ],
+   "dealer": [
+    95,
+    415
+   ],
+   "alt": {
+    "tekst": "Olie verversen met de juiste viscositeit",
+    "totaal": [
+     100,
+     160
+    ]
+   },
+   "bron": [
+    "Onderdeelprijzen magneetklep Autodoc",
+    "De verstelling zelf valt erbuiten: dat is werk van €500 of meer"
+   ]
+  },
+  "swirl": {
+   "naam": "Wervelkleppen (inlaatspruitstuk)",
+   "wat": "Kleppen in het inlaatspruitstuk die de lucht laten wervelen voor een betere verbranding bij lage toeren.",
+   "gevolg": "Bij sommige diesels kan een losgeschoten klep de motor in. Laat het nakijken.",
+   "rijden": "plannen",
+   "onderdeel": [
+    150,
+    600
+   ],
+   "uren": [
+    2,
+    5
+   ],
+   "totaal": [
+    355,
+    1115
+   ],
+   "dealer": [
+    415,
+    1265
+   ],
+   "alt": null,
+   "bron": [
+    "Onderdeelprijzen spruitstuk Autodoc",
+    "Uren: OBDex mediaan 0,5–3 u, spruitstuk eraf vaak meer"
+   ]
+  },
+  "secundairelucht": {
+   "naam": "Secundaire luchtpomp of -klep",
+   "wat": "Blaast bij een koude start lucht in de uitlaat zodat de katalysator sneller warm is.",
+   "gevolg": "Geen gevaar voor de motor, wel een motorlampje en een APK-probleem.",
+   "rijden": "plannen",
+   "onderdeel": [
+    150,
+    450
+   ],
+   "uren": [
+    0.5,
+    2
+   ],
+   "totaal": [
+    200,
+    655
+   ],
+   "dealer": [
+    215,
+    715
+   ],
+   "alt": null,
+   "bron": [
+    "Onderdeelprijzen Autodoc",
+    "Uren: OBDex mediaan 0,5–3 u"
+   ]
+  },
+  "evap": {
+   "naam": "Tankdop of EVAP-systeem",
+   "wat": "Vangt benzinedamp uit de tank op in een koolstoffilter en laat de motor die verbranden.",
+   "gevolg": "Geen gevaar, wel benzinelucht en een motorlampje.",
+   "rijden": "plannen",
+   "onderdeel": [
+    10,
+    120
+   ],
+   "uren": [
+    0.3,
+    1.5
+   ],
+   "totaal": [
+    40,
+    275
+   ],
+   "dealer": [
+    50,
+    320
+   ],
+   "alt": {
+    "tekst": "Tankdop goed dichtdraaien tot hij klikt",
+    "totaal": [
+     0,
+     0
+    ]
+   },
+   "bron": [
+    "Onderdeelprijzen tankdop/purgeklep Autodoc",
+    "Uren: OBDex mediaan 0,5–2 u"
+   ]
+  },
+  "automaat": {
+   "naam": "Automaat (klep, sensor of olie)",
+   "wat": "De automaat schakelt met olie onder druk, gestuurd door magneetkleppen.",
+   "gevolg": "Doorrijden met een slippende bak maakt de schade groter. Een revisie of andere bak valt buiten dit bedrag: dat is €2.000–5.000.",
+   "rijden": "kort",
+   "onderdeel": [
+    80,
+    600
+   ],
+   "uren": [
+    1,
+    4
+   ],
+   "totaal": [
+    185,
+    1010
+   ],
+   "dealer": [
+    215,
+    1130
+   ],
+   "alt": {
+    "tekst": "Bakolie en filter verversen",
+    "totaal": [
+     185,
+     405
+    ]
+   },
+   "bron": [
+    "Onderdeelprijzen Autodoc",
+    "Uren: OBDex mediaan 1–5 u"
+   ]
+  },
+  "communicatie": {
+   "naam": "Bedrading of verbinding tussen modules",
+   "wat": "De stuurapparaten praten via de CAN-bus met elkaar. Een slechte stekker of massa onderbreekt dat gesprek.",
+   "gevolg": "Losse storingen in verschillende systemen. Het meeste geld zit in het zoeken.",
+   "rijden": "plannen",
+   "onderdeel": [
+    0,
+    60
+   ],
+   "uren": [
+    0.5,
+    3
+   ],
+   "totaal": [
+    50,
+    370
+   ],
+   "dealer": [
+    65,
+    460
+   ],
+   "alt": {
+    "tekst": "Eerst de accuspanning en de accupolen",
+    "totaal": [
+     20,
+     50
+    ]
+   },
+   "bron": [
+    "Uren: OBDex mediaan 0,5–3 u, vooral diagnose"
+   ]
+  },
+  "ecu": {
+   "naam": "Stuurapparaat",
+   "wat": "De computer die de motor regelt.",
+   "gevolg": "Zelden echt kapot. Vaak is het een software-update of een voedingsprobleem; een nieuw apparaat moet worden gecodeerd.",
+   "rijden": "kort",
+   "onderdeel": [
+    300,
+    1200
+   ],
+   "uren": [
+    1,
+    3
+   ],
+   "totaal": [
+    405,
+    1510
+   ],
+   "dealer": [
+    435,
+    1600
+   ],
+   "alt": {
+    "tekst": "Software-update of herprogrammeren",
+    "totaal": [
+     50,
+     155
+    ]
+   },
+   "bron": [
+    "Schatting: gereviseerd/nieuw met codering",
+    "Uren: OBDex mediaan 0,5–3 u"
+   ]
+  },
+  "sensor": {
+   "naam": "Sensor (temperatuur, druk of stand)",
+   "wat": "Een van de vele meters waarop de motor zijn regeling baseert.",
+   "gevolg": "De motor rekent met een vervangwaarde: meestal rijdbaar, wel minder zuinig of in noodloop.",
+   "rijden": "plannen",
+   "onderdeel": [
+    25,
+    150
+   ],
+   "uren": [
+    0.3,
+    1.5
+   ],
+   "totaal": [
+    55,
+    305
+   ],
+   "dealer": [
+    65,
+    350
+   ],
+   "alt": null,
+   "bron": [
+    "Onderdeelprijzen Autodoc",
+    "Uren: OBDex mediaan 0,5–3 u"
+   ]
+  }
+ },
+ "rijden": {
+  "stop": "Niet doorrijden. Zet de auto stil en laat hem nakijken voordat er grotere schade ontstaat.",
+  "kort": "Rustig doorrijden kan, maar plan de garage binnen een paar dagen. Wachten maakt het duurder.",
+  "plannen": "Geen haast. Neem het mee bij de volgende beurt, en vóór de APK."
+ },
+ "klachten": {
+  "lampje": {
+   "naam": "Motorlampje brandt",
+   "h": [
+    "misfire",
+    "lambda",
+    "kat",
+    "maf",
+    "valselucht",
+    "egr",
+    "dpf",
+    "software",
+    "thermostaat"
+   ]
+  },
+  "onrustig": {
+   "naam": "Onrustig, hapert of schokt",
+   "h": [
+    "valselucht",
+    "misfire",
+    "maf",
+    "injector",
+    "egr",
+    "niet_obd"
+   ]
+  },
+  "vermogen": {
+   "naam": "Trekt slecht, minder vermogen",
+   "h": [
+    "turbo",
+    "maf",
+    "brandstofdruk",
+    "egr",
+    "dpf",
+    "misfire"
+   ]
+  },
+  "verbruik": {
+   "naam": "Verbruikt te veel",
+   "h": [
+    "maf",
+    "injector",
+    "thermostaat",
+    "lambda",
+    "valselucht",
+    "misfire"
+   ]
+  },
+  "start": {
+   "naam": "Start slecht",
+   "h": [
+    "accu",
+    "laad",
+    "brandstofdruk",
+    "koelsensor"
+   ]
+  },
+  "warm": {
+   "naam": "Wordt te warm of blijft koud",
+   "h": [
+    "koeling",
+    "thermostaat",
+    "koelsensor",
+    "koppakking"
+   ]
+  },
+  "rook": {
+   "naam": "Rook of stank",
+   "h": [
+    "olie",
+    "koppakking",
+    "injector",
+    "turbo",
+    "egr",
+    "dpf"
+   ]
+  },
+  "elektrisch": {
+   "naam": "Accu of elektrisch",
+   "h": [
+    "accu",
+    "laad"
+   ]
+  },
+  "geluid": {
+   "naam": "Vreemd geluid of trilling",
+   "h": [
+    "niet_obd",
+    "distributie",
+    "misfire"
+   ]
+  },
+  "controle": {
+   "naam": "Niets bijzonders — controle",
+   "h": [
+    "valselucht",
+    "maf",
+    "lambda",
+    "kat",
+    "thermostaat",
+    "accu",
+    "laad",
+    "misfire"
+   ]
+  }
+ },
+ "verdenkingen": {
+  "valselucht": {
+   "naam": "Valse lucht (vacuümlek)",
+   "vervolg": "Rookproef of lekzoeken op slangen, inlaatspruitstuk en carterontluchting."
+  },
+  "maf": {
+   "naam": "Luchtmassameter vervuild of defect",
+   "vervolg": "Luchtmassameter reinigen met MAF-reiniger, luchtfilter nakijken; daarna opnieuw meten."
+  },
+  "brandstofdruk": {
+   "naam": "Te lage brandstofdruk (pomp, filter of regelaar)",
+   "vervolg": "Brandstofdruk meten met een manometer; brandstoffilter nakijken."
+  },
+  "injector": {
+   "naam": "Injector lekt of spuit te veel",
+   "vervolg": "Injectoren laten testen (lekproef of retourmeting bij diesel)."
+  },
+  "misfire": {
+   "naam": "Ontstekingsprobleem (bougie, bobine)",
+   "vervolg": "Bougies en bobines nakijken; wissel een bobine van cilinder en kijk of de fout meeverhuist."
+  },
+  "lambda": {
+   "naam": "Lambdasonde traag of defect",
+   "vervolg": "Lambdasonde en bedrading nakijken; een trage sonde vervangen."
+  },
+  "kat": {
+   "naam": "Katalysator versleten",
+   "vervolg": "Uitlaatgastest; katalysator laten beoordelen voor je hem vervangt."
+  },
+  "thermostaat": {
+   "naam": "Thermostaat blijft open hangen",
+   "vervolg": "Thermostaat vervangen; goedkoop en vaak de oorzaak van hoog verbruik in de winter."
+  },
+  "koeling": {
+   "naam": "Koelprobleem (ventilator, pomp of vloeistof)",
+   "vervolg": "Koelvloeistofpeil, koelventilator en waterpomp nakijken. Rijd niet door met een te hete motor."
+  },
+  "koelsensor": {
+   "naam": "Temperatuursensor koelvloeistof wijkt af",
+   "vervolg": "Sensor en stekker nakijken; een afwijkende sensor maakt koude starts en verbruik slechter."
+  },
+  "accu": {
+   "naam": "Accu zwak",
+   "vervolg": "Accu laten testen met een belastingtester; hij is na ±5 jaar vaak op."
+  },
+  "laad": {
+   "naam": "Laadsysteem (dynamo of regelaar)",
+   "vervolg": "Dynamo, regelaar en V-snaar laten nakijken."
+  },
+  "turbo": {
+   "naam": "Te weinig laaddruk (turbo, lek of regeling)",
+   "vervolg": "Laadluchtslangen en intercooler op lekken nakijken, daarna de turbo en zijn regeling."
+  },
+  "egr": {
+   "naam": "EGR-klep vervuild of hangt",
+   "vervolg": "EGR-klep reinigen of vervangen; daarna inleren."
+  },
+  "dpf": {
+   "naam": "Roetfilter (vol, of niet goed geregistreerd)",
+   "vervolg": "Laat het roetfilter beoordelen; een regeneratie of reiniging lost een vol filter vaak op."
+  },
+  "olie": {
+   "naam": "Olieverbruik (verbrandt olie)",
+   "vervolg": "Oliepeil bijhouden per 1000 km; compressietest of carterontluchting nakijken."
+  },
+  "koppakking": {
+   "naam": "Koppakking of koelvloeistof in de verbranding",
+   "vervolg": "CO2-test op het koelwater en een druktest van het koelsysteem."
+  },
+  "software": {
+   "naam": "Inleren of codering (software)",
+   "vervolg": "Het onderdeel laten inleren of coderen met de software voor dit merk (zie het bewijs)."
+  },
+  "distributie": {
+   "naam": "Distributie: ketting gerekt of nokkenasverstelling",
+   "vervolg": "De nokkenas/krukas-afwijking (in graden) uitlezen met merk-software; bij een afwijking de kettingspanner en de ketting laten opmeten. Niet doorrijden op een ratelende ketting."
+  },
+  "versnellingsbak": {
+   "naam": "Versnellingsbak (automaat, DSG of PowerShift)",
+   "vervolg": "De regeleenheid van de bak uitlezen met merk-software (VCDS/ODIS, FORScan): foutgeheugen, koppelingsadaptatie en slijtagewaarden. Olie- en filterbeurt nagaan."
+  },
+  "niet_obd": {
+   "naam": "Mechanisch, niet via OBD te zien",
+   "vervolg": "Geluiden, ophanging, aandrijving en lekkage zijn alleen met een proefrit en een brug te beoordelen."
+  }
+ },
+ "wanneer": [
+  {
+   "naam": "Koude motor",
+   "b": [
+    "koelsensor",
+    "valselucht",
+    "injector",
+    "distributie"
+   ]
+  },
+  {
+   "naam": "Warme motor",
+   "b": [
+    "koeling",
+    "misfire",
+    "brandstofdruk"
+   ]
+  },
+  {
+   "naam": "Stationair, stilstaand",
+   "b": [
+    "valselucht",
+    "egr",
+    "injector"
+   ]
+  },
+  {
+   "naam": "Optrekken, heuvel op",
+   "b": [
+    "misfire",
+    "brandstofdruk",
+    "turbo"
+   ]
+  },
+  {
+   "naam": "Constante snelheid",
+   "b": [
+    "lambda",
+    "egr",
+    "versnellingsbak"
+   ]
+  },
+  {
+   "naam": "Regen of vochtig weer",
+   "b": [
+    "misfire"
+   ]
+  }
+ ],
+ "lampjes": [
+  {
+   "id": "olie",
+   "naam": "Oliedruk",
+   "kleur": "rood",
+   "vorm": "een oliekannetje met een druppel",
+   "betekent": "De oliedruk is te laag. De motor wordt dan niet meer goed gesmeerd.",
+   "doen": "Stop zo snel het veilig kan en zet de motor uit. Controleer met de peilstok het oliepeil (auto recht, motor een paar minuten uit). Te laag: bijvullen met de olie uit het onderhoudsboekje. Gaat het lampje daarna niet uit, of was het peil goed: laat de auto wegslepen. Doorrijden kan de motor binnen minuten ruïneren.",
+   "doorrijden": "nee",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><path d=\"M7 21h12l2-3h6l2 3h3l12-6v3L32 33H7z\"/><path d=\"M7 23l-4-2v6l4 2\"/><path d=\"M24 18v-3m-3 0h6\"/><path class=\"v\" d=\"M44 23c-1.6 2.4-2.4 3.6-2.4 4.6a2.4 2.4 0 0 0 4.8 0c0-1-.8-2.2-2.4-4.6z\"/></svg>"
+  },
+  {
+   "id": "koelwater",
+   "naam": "Koelvloeistoftemperatuur",
+   "kleur": "rood",
+   "vorm": "een thermometer in golvende lijnen (vloeistof)",
+   "betekent": "De motor is te heet, of er is te weinig koelvloeistof.",
+   "doen": "Stop zo snel het veilig kan en zet de motor uit. Open het expansievat níét terwijl de motor heet is — de vloeistof staat onder druk. Laat hem minstens een half uur afkoelen en controleer dan het peil. Lekt er iets of loopt hij opnieuw warm: niet verder rijden.",
+   "doorrijden": "nee",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><path d=\"M24 5v19\"/><path d=\"M24 9h6M24 14h6M24 19h6\"/><circle class=\"v\" cx=\"24\" cy=\"28\" r=\"4.5\"/><path d=\"M5 37c3-3 5-3 8 0s5 3 8 0 5-3 8 0 5 3 8 0 5-3 6 0M5 43c3-3 5-3 8 0s5 3 8 0 5-3 8 0 5 3 8 0 5-3 6 0\"/></svg>"
+  },
+  {
+   "id": "laden",
+   "naam": "Accu / laadstroom",
+   "kleur": "rood",
+   "vorm": "een accu met een plus en een min",
+   "betekent": "De dynamo laadt de accu niet op. De auto rijdt dan op wat er nog in de accu zit.",
+   "doen": "Zet alles uit wat stroom vraagt (ventilator, stoelverwarming, radio). Rijd zonder te stoppen naar huis of een garage: na het afzetten start hij misschien niet meer. Valt ook de stuurbekrachtiging weg of wordt de motor warm, dan kan de aandrijfriem gebroken zijn: stop dan meteen.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><rect x=\"5\" y=\"14\" width=\"38\" height=\"25\" rx=\"2\"/><path d=\"M10 14v-4h7v4M31 14v-4h7v4\"/><path d=\"M11 26.5h8M29 26.5h8M33 22.5v8\"/></svg>"
+  },
+  {
+   "id": "rem",
+   "naam": "Remsysteem",
+   "kleur": "rood",
+   "vorm": "een uitroepteken in een cirkel, tussen twee haakjes",
+   "betekent": "De handrem staat aan, er is te weinig remvloeistof, of het remsysteem heeft een storing.",
+   "doen": "Kijk eerst of de handrem helemaal los is. Blijft het lampje branden, stop dan en controleer het remvloeistofreservoir. Te laag of een zacht rempedaal: niet verder rijden.",
+   "doorrijden": "nee",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><circle cx=\"24\" cy=\"24\" r=\"11\"/><path d=\"M24 17v9\"/><circle class=\"v\" cx=\"24\" cy=\"30.5\" r=\"1.8\"/><path d=\"M9 12a17 17 0 0 0 0 24M39 12a17 17 0 0 1 0 24\"/></svg>"
+  },
+  {
+   "id": "handrem",
+   "naam": "Handrem (parkeerrem)",
+   "kleur": "rood",
+   "vorm": "een P in een cirkel, tussen twee haakjes",
+   "betekent": "De handrem of elektrische parkeerrem staat aan. Knippert hij, dan heeft de elektrische parkeerrem een storing.",
+   "doen": "Zet de handrem helemaal los. Blijft hij branden of knippert hij: niet wegrijden, de remmen kunnen vastzitten. Bij een elektrische parkeerrem staat in het instructieboekje hoe je hem bij een storing lossert.",
+   "doorrijden": "nadat",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><circle cx=\"24\" cy=\"24\" r=\"11\"/><path d=\"M20.5 31V17h5a4 4 0 0 1 0 8h-5\"/><path d=\"M9 12a17 17 0 0 0 0 24M39 12a17 17 0 0 1 0 24\"/></svg>"
+  },
+  {
+   "id": "deur",
+   "naam": "Deur, klep of motorkap open",
+   "kleur": "rood",
+   "vorm": "een auto van boven met een open deur of klep",
+   "betekent": "Een portier, de achterklep of de motorkap is niet goed dicht.",
+   "doen": "Stop en sluit hem goed. Een motorkap die openslaat ontneemt je het zicht.",
+   "doorrijden": "nadat",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><rect x=\"15\" y=\"5\" width=\"18\" height=\"38\" rx=\"6\"/><path d=\"M18 14h12M18 34h12\"/><path d=\"M15 21l-8 7\"/><path d=\"M33 21l8 7\"/></svg>"
+  },
+  {
+   "id": "gordel",
+   "naam": "Veiligheidsgordel",
+   "kleur": "rood",
+   "vorm": "een zittend poppetje met een gordel schuin over de borst",
+   "betekent": "Iemand in de auto heeft de gordel niet om (soms ook: er ligt iets zwaars op een stoel).",
+   "doen": "Gordels om. Ligt er een tas op de stoel naast je, dan kan die het lampje ook laten branden.",
+   "doorrijden": "nadat",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><circle class=\"v\" cx=\"24\" cy=\"8.5\" r=\"4.5\"/><path d=\"M15 34v-12a6 6 0 0 1 6-6h6a6 6 0 0 1 6 6v12\"/><path d=\"M15 34h18v8\"/><path d=\"M10 12v30M38 12v30\"/><path d=\"M32 17L16 33\" stroke-width=\"4\"/></svg>"
+  },
+  {
+   "id": "airbag",
+   "naam": "Airbag",
+   "kleur": "rood",
+   "vorm": "een zittend poppetje met een bal ervoor (soms de letters SRS)",
+   "betekent": "Het airbagsysteem of de gordelspanners hebben een storing. Bij een ongeluk gaan ze dan mogelijk niet af.",
+   "doen": "Rijden kan, maar laat het snel nakijken. Een losgeschoten stekker onder een voorstoel is een bekende oorzaak.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><circle class=\"v\" cx=\"13\" cy=\"9\" r=\"4\"/><path d=\"M11 16v15h12v11\"/><path d=\"M11 16l9 7\"/><path d=\"M5 12v30\"/><circle class=\"v\" cx=\"33\" cy=\"21\" r=\"8\"/></svg>"
+  },
+  {
+   "id": "stuur",
+   "naam": "Stuurbekrachtiging",
+   "kleur": "rood",
+   "vorm": "een stuurwiel met een uitroepteken",
+   "betekent": "De stuurbekrachtiging werkt niet of maar deels. Sturen wordt zwaar, vooral bij lage snelheid.",
+   "doen": "Rijd rustig en houd rekening met veel meer kracht in bochten en bij parkeren. Laat het nakijken voor je verder gaat dan nodig.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ff3b30\"><circle cx=\"21\" cy=\"27\" r=\"14\"/><circle cx=\"21\" cy=\"27\" r=\"3.5\"/><path d=\"M7 27h10.5M24.5 27H35M21 30.5V41\"/><path d=\"M41 6v12\"/><circle class=\"v\" cx=\"41\" cy=\"23\" r=\"1.8\"/></svg>"
+  },
+  {
+   "id": "motor",
+   "naam": "Motorstoring (motorlampje)",
+   "kleur": "oranje",
+   "vorm": "een motorblok van opzij (soms met CHECK of de letters EPC)",
+   "betekent": "Het motormanagement heeft een storing opgeslagen: van een slecht sluitende tankdop tot een ontstekingsprobleem. Brandt hij continu, dan is het niet acuut. KNIPPERT hij, dan slaat de motor over en kan onverbrande brandstof de katalysator beschadigen.",
+   "doen": "Continu: rustig doorrijden en binnenkort laten uitlezen. Knippert hij: gas terug, geen hoge toerentallen, en zo snel mogelijk naar een garage. Met de adapter lees je hier zelf de foutcode uit.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M10 19h5v-4h8v-3h9v3h3l4 4h4v14h-4l-4 5H17l-4-4h-3z\"/><path d=\"M4 23v8M4 27h6\"/></svg>"
+  },
+  {
+   "id": "abs",
+   "naam": "ABS",
+   "kleur": "oranje",
+   "vorm": "de letters ABS in een cirkel",
+   "betekent": "Het antiblokkeersysteem werkt niet. De gewone remmen werken nog wel; bij een noodstop kunnen de wielen blokkeren.",
+   "doen": "Rijd voorzichtig, houd meer afstand, vooral op nat wegdek. Laat het nakijken. Brandt tegelijk het rode remlampje: stop.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><circle cx=\"24\" cy=\"24\" r=\"14\"/><text x=\"24\" y=\"28.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"900\" font-family=\"Arial,Helvetica,sans-serif\" class=\"t\">ABS</text><path d=\"M6 11a19 19 0 0 0 0 26M42 11a19 19 0 0 1 0 26\"/></svg>"
+  },
+  {
+   "id": "esp",
+   "naam": "Stabiliteitscontrole (ESP / ESC)",
+   "kleur": "oranje",
+   "vorm": "een auto met twee slingerende sporen erachter",
+   "betekent": "Knippert hij tijdens het rijden, dan grijpt het systeem in: normaal op glad wegdek. Brandt hij continu, dan staat het uit of is er een storing.",
+   "doen": "Knipperen: gas terug, rustig rijden. Continu: kijk of je hem per ongeluk hebt uitgezet (knop met hetzelfde pictogram en OFF). Anders laten nakijken.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M14 21l4-10h12l4 10v8H14z\"/><path d=\"M14 21h20\"/><circle class=\"v\" cx=\"18\" cy=\"25\" r=\"1.6\"/><circle class=\"v\" cx=\"30\" cy=\"25\" r=\"1.6\"/><path d=\"M18 32c-4 3 4 6 0 9s4 4 0 6M30 32c-4 3 4 6 0 9s4 4 0 6\"/></svg>"
+  },
+  {
+   "id": "banden",
+   "naam": "Bandenspanning",
+   "kleur": "oranje",
+   "vorm": "een doorsnede van een band (hoefijzervorm) met een uitroepteken",
+   "betekent": "Eén of meer banden hebben te weinig spanning.",
+   "doen": "Kijk of een band zichtbaar zacht is; zo ja, niet doorrijden en wiel wisselen. Anders bij het eerstvolgende tankstation alle vier op spanning brengen (de waarden staan op een sticker in de deurstijl of de tankklep). Op sommige auto’s moet je het systeem daarna opnieuw instellen.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M9 12l2.5 22c.3 3 2 5 5 5h15c3 0 4.7-2 5-5L39 12\"/><path d=\"M15 39v4M21 39v4M27 39v4M33 39v4\"/><path d=\"M24 15v12\"/><circle class=\"v\" cx=\"24\" cy=\"32\" r=\"1.8\"/></svg>"
+  },
+  {
+   "id": "voorgloei",
+   "naam": "Voorgloeien (diesel)",
+   "kleur": "oranje",
+   "vorm": "een spiraaltje (twee of drie lusjes)",
+   "betekent": "Bij het starten: de gloeibougies warmen voor. Dat is normaal. Gaat hij tijdens het rijden branden of knipperen, dan heeft het motormanagement een storing.",
+   "doen": "Bij het starten: wacht tot hij uitgaat en start dan. Tijdens het rijden: rustig door en laten uitlezen.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M4 29h7c0-11 8-11 8 0s8 11 8 0 8-11 8 0h9\"/></svg>"
+  },
+  {
+   "id": "roetfilter",
+   "naam": "Roetfilter (DPF)",
+   "kleur": "oranje",
+   "vorm": "een rechthoek met puntjes erin, tussen twee buizen",
+   "betekent": "Het roetfilter zit vol en heeft een rit nodig om zichzelf schoon te branden. Komt vooral voor bij veel korte ritten.",
+   "doen": "Rijd, als het kan, een kwartier tot twintig minuten aaneengesloten buiten de bebouwde kom. Blijft hij branden of gaat de auto in noodloop: naar een garage.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><rect x=\"12\" y=\"13\" width=\"24\" height=\"22\" rx=\"3\"/><path d=\"M3 24h9M36 24h9\"/><g class=\"v\"><circle cx=\"18\" cy=\"19.5\" r=\"1.6\"/><circle cx=\"24\" cy=\"19.5\" r=\"1.6\"/><circle cx=\"30\" cy=\"19.5\" r=\"1.6\"/><circle cx=\"18\" cy=\"24\" r=\"1.6\"/><circle cx=\"24\" cy=\"24\" r=\"1.6\"/><circle cx=\"30\" cy=\"24\" r=\"1.6\"/><circle cx=\"18\" cy=\"28.5\" r=\"1.6\"/><circle cx=\"24\" cy=\"28.5\" r=\"1.6\"/><circle cx=\"30\" cy=\"28.5\" r=\"1.6\"/></g></svg>"
+  },
+  {
+   "id": "adblue",
+   "naam": "AdBlue",
+   "kleur": "oranje",
+   "vorm": "een druppel met een golfje, soms de letters AdBlue",
+   "betekent": "De AdBlue-tank raakt leeg (of het systeem heeft een storing).",
+   "doen": "Bijvullen, bij een tankstation of uit een can. Loopt de tank leeg, dan start de auto na het afzetten mogelijk niet meer.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M24 5S12 19 12 28a12 12 0 0 0 24 0C36 19 24 5 24 5z\"/><path d=\"M16.5 31c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0\"/></svg>"
+  },
+  {
+   "id": "automaat",
+   "naam": "Versnellingsbak",
+   "kleur": "oranje",
+   "vorm": "een tandwiel, soms met een uitroepteken of een thermometer",
+   "betekent": "De (automatische) versnellingsbak heeft een storing of is te warm. Vaak schakelt hij dan in een noodstand met maar een paar versnellingen.",
+   "doen": "Rijd rustig naar huis of een garage. Te warm (thermometer): stilstaan met de motor stationair tot hij uitgaat.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><circle cx=\"24\" cy=\"24\" r=\"11\"/><path d=\"M24 6v5M24 37v5M6 24h5M37 24h5M11.3 11.3l3.5 3.5M33.2 33.2l3.5 3.5M11.3 36.7l3.5-3.5M33.2 14.8l3.5-3.5\"/><path d=\"M24 18v7\"/><circle class=\"v\" cx=\"24\" cy=\"29.5\" r=\"1.6\"/></svg>"
+  },
+  {
+   "id": "vermogen",
+   "naam": "Vermogen beperkt (hybride / elektrisch)",
+   "kleur": "oranje",
+   "vorm": "een schildpad",
+   "betekent": "De auto beperkt het vermogen: het accupakket is (bijna) leeg, te koud of te warm, of er is een storing.",
+   "doen": "Rustig rijden, laden als dat kan. Blijft het zo met een volle accu: laten nakijken.",
+   "doorrijden": "voorzichtig",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M8 31a15 13 0 0 1 30 0z\"/><path d=\"M15 31l8-12 8 12M12 25h22\"/><path d=\"M38 28c2-3 7-3 7 0s-3 3-6 2\"/><path d=\"M13 31v5M33 31v5M5 31h3\"/></svg>"
+  },
+  {
+   "id": "brandstof",
+   "naam": "Brandstofreserve",
+   "kleur": "oranje",
+   "vorm": "een benzinepomp",
+   "betekent": "De tank is bijna leeg; meestal is er nog 40 tot 80 km over.",
+   "doen": "Tanken. Leegrijden kan bij een diesel de brandstofpomp beschadigen.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><rect x=\"8\" y=\"7\" width=\"20\" height=\"33\" rx=\"2\"/><rect x=\"12\" y=\"11\" width=\"12\" height=\"9\" rx=\"1\"/><path d=\"M5 40h26\"/><path d=\"M28 17h4a3 3 0 0 1 3 3v11a3 3 0 0 0 6 0V16l-4-5\"/></svg>"
+  },
+  {
+   "id": "lamp",
+   "naam": "Verlichting defect",
+   "kleur": "oranje",
+   "vorm": "een lampje met een uitroepteken",
+   "betekent": "Een lamp van de buitenverlichting is kapot.",
+   "doen": "Kijk welke lamp het is en vervang hem. Met een kapotte remlicht- of koplamp rijden levert een boete op.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M14 22a9 9 0 1 1 13 8v4h-9v-4a9 9 0 0 1-4-8z\"/><path d=\"M18 38h9\"/><path d=\"M39 9v13\"/><circle class=\"v\" cx=\"39\" cy=\"27.5\" r=\"1.8\"/></svg>"
+  },
+  {
+   "id": "ruitensproeier",
+   "naam": "Ruitensproeiervloeistof",
+   "kleur": "oranje",
+   "vorm": "een voorruit met een sproeistraaltje",
+   "betekent": "Het reservoir van de ruitensproeiers is bijna leeg.",
+   "doen": "Bijvullen, in de winter met antivries.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M6 22c12-7 24-7 36 0l-5 16H11z\"/><path d=\"M24 36v-14M24 36c-2-6-7-10-12-11M24 36c2-6 7-10 12-11\" stroke-dasharray=\"2.5 3\"/></svg>"
+  },
+  {
+   "id": "onderhoud",
+   "naam": "Onderhoud",
+   "kleur": "oranje",
+   "vorm": "een steeksleutel (soms met SERVICE of een getal)",
+   "betekent": "Het onderhoud is aan de beurt, op tijd of op kilometers.",
+   "doen": "Plan een beurt. Het lampje moet de garage daarna terugzetten.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><path d=\"M31 6a9 9 0 0 0-9 11L7 32a3.5 3.5 0 0 0 5 5l15-15a9 9 0 0 0 11-9l-5 5-5-1-1-5z\"/></svg>"
+  },
+  {
+   "id": "service",
+   "naam": "Servicebeurt",
+   "kleur": "oranje",
+   "vorm": "het woord SERVICE, soms met een steeksleutel of een getal (dagen of km)",
+   "betekent": "De servicebeurt (olie en filters) staat binnenkort of nu op het programma. Het getal erbij zegt hoeveel dagen of kilometers nog.",
+   "doen": "Plan een servicebeurt. Na de beurt zet de garage de teller terug. Een overschreden service is geen storing, maar te laat olie verversen kost op den duur slijtage.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#ffb000\"><rect x=\"3\" y=\"15\" width=\"42\" height=\"18\" rx=\"4\"/><text x=\"24\" y=\"28\" text-anchor=\"middle\" font-size=\"8\" font-weight=\"900\" font-family=\"Arial,Helvetica,sans-serif\" class=\"t\">SERVICE</text></svg>"
+  },
+  {
+   "id": "koud",
+   "naam": "Motor nog koud",
+   "kleur": "info",
+   "vorm": "een blauwe thermometer",
+   "betekent": "De motor is nog niet op temperatuur.",
+   "doen": "Rustig rijden, geen hoge toerentallen tot hij uitgaat.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#2f7bff\"><path d=\"M24 5v19\"/><path d=\"M24 9h6M24 14h6M24 19h6\"/><circle class=\"v\" cx=\"24\" cy=\"28\" r=\"4.5\"/><path d=\"M5 37c3-3 5-3 8 0s5 3 8 0 5-3 8 0 5 3 8 0 5-3 6 0M5 43c3-3 5-3 8 0s5 3 8 0 5-3 8 0 5 3 8 0 5-3 6 0\"/></svg>"
+  },
+  {
+   "id": "grootlicht",
+   "naam": "Grootlicht",
+   "kleur": "info",
+   "vorm": "een blauwe lamp met rechte stralen",
+   "betekent": "Het grootlicht staat aan.",
+   "doen": "Dimmen bij tegemoetkomend verkeer of een voorligger.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#2f7bff\"><path d=\"M26 11c10 0 16 6 16 13s-6 13-16 13z\"/><path d=\"M4 14h16M4 20.5h16M4 27h16M4 33.5h16\"/></svg>"
+  },
+  {
+   "id": "cruise",
+   "naam": "Cruisecontrol",
+   "kleur": "info",
+   "vorm": "een snelheidsmeter met een pijltje",
+   "betekent": "De cruisecontrol staat aan of is ingeschakeld.",
+   "doen": "Niets; het is informatie.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#22c55e\"><path d=\"M8 33a16 16 0 1 1 32 0\"/><path d=\"M24 31l8-11\"/><circle class=\"v\" cx=\"24\" cy=\"32\" r=\"2.5\"/><path d=\"M12 22l3 2M24 15v4M36 22l-3 2\"/><path d=\"M14 40h20\"/></svg>"
+  },
+  {
+   "id": "mist",
+   "naam": "Mistlicht",
+   "kleur": "info",
+   "vorm": "een lamp met stralen door een golvende lijn",
+   "betekent": "De mistlamp staat aan (achter is hij vaak oranje).",
+   "doen": "Het mistachterlicht alleen bij zicht onder 50 meter; anders verblindt het je achterligger.",
+   "doorrijden": "ja",
+   "svg": "<svg class=\"pll-svg\" viewBox=\"0 0 48 48\" width=\"48\" height=\"48\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"color:#22c55e\"><path d=\"M27 11c10 0 15 6 15 13s-5 13-15 13z\"/><path d=\"M4 14l15 3M4 22l15 3M4 30l15 3\"/><path d=\"M12 8c3 4-3 8 0 12s-3 8 0 12-3 8 0 9\"/></svg>"
+  }
+ ]
+}

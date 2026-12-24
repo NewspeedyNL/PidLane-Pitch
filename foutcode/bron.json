@@ -1,39 +1,48 @@
 {
- "gegenereerd": "2026-11-14",
+ "gegenereerd": "2026-12-24",
  "codes": {
   "C0035": {
    "desc": "Wielsnelheidsensor linksvoor circuit",
    "body": "Sensor, bedrading of vuil op de sensorring — ABS kan uitvallen.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "C0040": {
    "desc": "Wielsnelheidsensor rechtsvoor circuit",
    "body": "Sensor, bedrading of vuil op de sensorring — ABS kan uitvallen.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "C0045": {
    "desc": "Wielsnelheidsensor linksachter circuit",
    "body": "Sensor, bedrading of vuil op de sensorring — ABS kan uitvallen.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "C0050": {
    "desc": "Wielsnelheidsensor rechtsachter circuit",
    "body": "Sensor, bedrading of vuil op de sensorring — ABS kan uitvallen.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0010": {
    "desc": "Nokkenas actuator circuit",
    "body": "VVT solenoïde of bedrading defect.",
    "sev": "high",
+   "onderdeel": "vvt",
+   "kost": [
+    80,
+    355
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Olieniveau en olieviscositeit controleren (verkeerde olie verstoort de nokkenasverstelling)",
@@ -47,11 +56,12 @@
    "desc": "Nokkenas te vroeg (intake B1)",
    "body": "VVT solenoïde, oliepeil of kettingspanning.",
    "sev": "high",
+   "onderdeel": "vvt",
+   "kost": [
+    80,
+    355
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Olieniveau en olieviscositeit controleren (verkeerde olie verstoort de nokkenasverstelling)",
@@ -65,11 +75,12 @@
    "desc": "Nokkenas te laat (intake B1)",
    "body": "VVT solenoïde of camshaft positie sensor.",
    "sev": "high",
+   "onderdeel": "vvt",
+   "kost": [
+    80,
+    355
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Olieniveau en olieviscositeit controleren (verkeerde olie verstoort de nokkenasverstelling)",
@@ -83,11 +94,12 @@
    "desc": "Krukas/nokkenas verhouding fout",
    "body": "Kettingrek, timing of sensor defect.",
    "sev": "high",
+   "onderdeel": "vvt",
+   "kost": [
+    80,
+    355
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Olieniveau en olieviscositeit controleren (verkeerde olie verstoort de nokkenasverstelling)",
@@ -101,11 +113,12 @@
    "desc": "Brandstofdruk te laag",
    "body": "Brandstofpomp, filter of drukregelaar defect.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": {
-    "kost": [
-     150,
-     1200
-    ],
     "wie": "Garage",
     "stappen": [
      "Brandstoffilter controleren (diesel: water afvoeren)",
@@ -118,11 +131,12 @@
    "desc": "Brandstofdruk te hoog",
    "body": "Drukregelaar defect of retourleiding geblokkeerd.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": {
-    "kost": [
-     150,
-     1200
-    ],
     "wie": "Garage",
     "stappen": [
      "Brandstoffilter controleren (diesel: water afvoeren)",
@@ -135,11 +149,12 @@
    "desc": "MAF sensor circuit probleem",
    "body": "MAF sensor defect of verbindingsprobleem.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -153,11 +168,12 @@
    "desc": "MAF circuit buiten bereik",
    "body": "Vuile MAF, luchtfilter verstopt of vacuümlek.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -171,11 +187,12 @@
    "desc": "MAF circuit laag signaal",
    "body": "MAF sensor of bedrading defect.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -189,11 +206,12 @@
    "desc": "MAF circuit hoog signaal",
    "body": "MAF sensor of bedrading defect.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -207,11 +225,12 @@
    "desc": "Luchtmassameter (MAF) storing met tussenpozen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -225,11 +244,12 @@
    "desc": "Inlaatspruitstukdruk/luchtdruk (MAP/BARO) circuitstoring",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -243,11 +263,12 @@
    "desc": "MAP-sensor bereik/prestatie",
    "body": "Inlaatdruksensor, slang of vacuümlek.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -261,11 +282,12 @@
    "desc": "MAP-sensor laag signaal",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -279,11 +301,12 @@
    "desc": "MAP-sensor hoog signaal",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -297,11 +320,12 @@
    "desc": "Inlaatspruitstukdruk/luchtdruk (MAP/BARO) storing met tussenpozen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "maf",
+   "kost": [
+    60,
+    285
+   ],
    "plan": {
-    "kost": [
-     0,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Luchtfilter en luchtinlaat controleren op scheuren of losse slangen",
@@ -315,11 +339,12 @@
    "desc": "Inlaatlucht temp sensor",
    "body": "IAT sensor of bedrading defect.",
    "sev": "low",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -332,11 +357,12 @@
    "desc": "Inlaatluchttemperatuursensor laag signaal",
    "body": "IAT-sensor of bedrading.",
    "sev": "low",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -349,11 +375,12 @@
    "desc": "Inlaatluchttemperatuursensor hoog signaal",
    "body": "IAT-sensor, stekker los of bedrading.",
    "sev": "low",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -366,11 +393,12 @@
    "desc": "Koelwater temp sensor circuit",
    "body": "ECT sensor of bedrading defect.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -383,11 +411,12 @@
    "desc": "Koelwater temp buiten bereik",
    "body": "ECT sensor of thermostaat probleem.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -400,11 +429,12 @@
    "desc": "Koelvloeistoftemperatuursensor laag signaal",
    "body": "ECT-sensor of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -417,11 +447,12 @@
    "desc": "Koelvloeistoftemperatuursensor hoog signaal",
    "body": "ECT-sensor, stekker los of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -434,11 +465,12 @@
    "desc": "Koelvloeistoftemperatuur storing met tussenpozen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     40,
-     200
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker van de temperatuursensor controleren op corrosie",
@@ -451,41 +483,67 @@
    "desc": "Gasklepstandsensor A bereik/prestatie",
    "body": "Gasklephuis of sensor.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0122": {
    "desc": "Gasklepstandsensor A laag signaal",
    "body": "Sensor of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0123": {
    "desc": "Gasklepstandsensor A hoog signaal",
    "body": "Sensor of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0125": {
    "desc": "Koelvloeistof te koud voor gesloten regeling",
    "body": "Thermostaat of temperatuursensor.",
    "sev": "low",
+   "onderdeel": "thermostaat",
+   "kost": [
+    130,
+    490
+   ],
    "plan": null
   },
   "P0126": {
    "desc": "Koelvloeistof te koud voor stabiel bedrijf (thermostaat?)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0128": {
    "desc": "Koelant temp te laag",
    "body": "Thermostaat vast open of defect.",
    "sev": "low",
+   "onderdeel": "thermostaat",
+   "kost": [
+    130,
+    490
+   ],
    "plan": {
-    "kost": [
-     120,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Koelvloeistofpeil controleren",
@@ -498,11 +556,12 @@
    "desc": "O2 sensor circuit B1S1",
    "body": "Lambda sensor voor-kat defect.",
    "sev": "med",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -516,11 +575,12 @@
    "desc": "O2 sensor laag voltage B1S1",
    "body": "Lambda sensor of vacuümlek.",
    "sev": "med",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -534,11 +594,12 @@
    "desc": "O2 sensor hoog voltage B1S1",
    "body": "Lambda sensor of rijk mengsel.",
    "sev": "med",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -552,11 +613,12 @@
    "desc": "O2 sensor traag B1S1",
    "body": "Lambda sensor versleten of vergiftigd.",
    "sev": "med",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -570,11 +632,12 @@
    "desc": "Lambdasonde circuit geen activiteit (bank 1, sensor 1)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -588,11 +651,12 @@
    "desc": "Lambdasondeverwarming circuit B1S1",
    "body": "Verwarmingselement van de sonde, zekering of bedrading.",
    "sev": "med",
+   "onderdeel": "lambdaverwarming",
+   "kost": [
+    75,
+    355
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -606,11 +670,12 @@
    "desc": "O2 sensor circuit B1S2",
    "body": "Lambda sensor na-kat defect.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -624,11 +689,12 @@
    "desc": "Lambdasonde laag voltage B1S2",
    "body": "Sonde achter de katalysator, of een uitlaatlek.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -642,11 +708,12 @@
    "desc": "Lambdasonde hoog voltage B1S2",
    "body": "Sonde achter de katalysator of bedrading.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -660,11 +727,12 @@
    "desc": "Lambdasonde traag B1S2",
    "body": "Verouderde sonde achter de katalysator.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Uitlaat vóór de sensor controleren op lekkage",
@@ -678,11 +746,12 @@
    "desc": "Lambdasonde circuit geen activiteit (bank 1, sensor 2)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Zekering van de sensorverwarming controleren",
@@ -695,11 +764,12 @@
    "desc": "O2 sensor verwarming B1S2",
    "body": "Verwarmingselement lambda sensor defect.",
    "sev": "med",
+   "onderdeel": "lambdaverwarming",
+   "kost": [
+    75,
+    355
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Zekering van de sensorverwarming controleren",
@@ -712,11 +782,12 @@
    "desc": "Lambdasonde spanning te laag (bank 1, sensor 3)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Zekering van de sensorverwarming controleren",
@@ -729,11 +800,12 @@
    "desc": "Lambdasonde spanning te hoog (bank 1, sensor 3)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Zekering van de sensorverwarming controleren",
@@ -746,11 +818,12 @@
    "desc": "Lambdasonde circuit geen activiteit (bank 1, sensor 3)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": {
-    "kost": [
-     100,
-     350
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Zekering van de sensorverwarming controleren",
@@ -763,77 +836,133 @@
    "desc": "Lambdasonde spanning te laag (bank 2, sensor 1)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": null
   },
   "P0152": {
    "desc": "Lambdasonde spanning te hoog (bank 2, sensor 1)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": null
   },
   "P0154": {
    "desc": "Lambdasonde circuit geen activiteit (bank 2, sensor 1)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": null
   },
   "P0155": {
    "desc": "Lambdasondeverwarming circuit B2S1",
    "body": "Verwarmingselement van de sonde of bedrading.",
    "sev": "med",
+   "onderdeel": "lambdaverwarming",
+   "kost": [
+    75,
+    355
+   ],
    "plan": null
   },
   "P0157": {
    "desc": "Lambdasonde spanning te laag (bank 2, sensor 2)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P0158": {
    "desc": "Lambdasonde spanning te hoog (bank 2, sensor 2)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P0160": {
    "desc": "Lambdasonde circuit geen activiteit (bank 2, sensor 2)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P0161": {
    "desc": "Lambdasondeverwarming circuit B2S2",
    "body": "Verwarmingselement van de sonde of bedrading.",
    "sev": "med",
+   "onderdeel": "lambdaverwarming",
+   "kost": [
+    75,
+    355
+   ],
    "plan": null
   },
   "P0163": {
    "desc": "Lambdasonde spanning te laag (bank 2, sensor 3)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P0164": {
    "desc": "Lambdasonde spanning te hoog (bank 2, sensor 3)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P0166": {
    "desc": "Lambdasonde circuit geen activiteit (bank 2, sensor 3)",
    "body": "Sonde, stekker of bedrading; een uitlaatlek vóór de sonde geeft hetzelfde beeld.",
    "sev": "low",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P0170": {
    "desc": "Brandstofcorrectie buiten bereik (bank 1)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -847,11 +976,12 @@
    "desc": "Systeem te mager (bank 1)",
    "body": "Vacuümlek, MAF vuil, brandstofpomp zwak of injector verstopt.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -865,11 +995,12 @@
    "desc": "Systeem te rijk (bank 1)",
    "body": "Lekkende injector, defecte O2 sensor of hoge brandstofdruk.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -883,11 +1014,12 @@
    "desc": "Brandstofcorrectie buiten bereik (bank 2)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -901,11 +1033,12 @@
    "desc": "Systeem te mager (bank 2)",
    "body": "Zelfde als P0171 maar bank 2.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -919,11 +1052,12 @@
    "desc": "Systeem te rijk (bank 2)",
    "body": "Zelfde als P0172 maar bank 2.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -937,11 +1071,12 @@
    "desc": "Brandstofsamenstellingssensor (ethanol) circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -955,11 +1090,12 @@
    "desc": "Brandstofsamenstellingssensor (ethanol) circuit bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -973,11 +1109,12 @@
    "desc": "Brandstofsamenstellingssensor (ethanol) signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage (sissend geluid)",
@@ -991,137 +1128,243 @@
    "desc": "Brandstoftemperatuursensor A circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0181": {
    "desc": "Brandstoftemperatuursensor A circuit bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0182": {
    "desc": "Brandstoftemperatuursensor A signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0183": {
    "desc": "Brandstoftemperatuursensor A signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0184": {
    "desc": "Brandstoftemperatuursensor A storing met tussenpozen",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0185": {
    "desc": "Brandstoftemperatuursensor B circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0186": {
    "desc": "Brandstoftemperatuursensor B circuit bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0187": {
    "desc": "Brandstoftemperatuursensor B signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0188": {
    "desc": "Brandstoftemperatuursensor B signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0190": {
    "desc": "Raildruksensor circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0192": {
    "desc": "Raildruksensor signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0193": {
    "desc": "Raildruksensor signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0194": {
    "desc": "Raildruksensor storing met tussenpozen",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0195": {
    "desc": "Olietemperatuursensor storing",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0196": {
    "desc": "Olietemperatuursensor bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0197": {
    "desc": "Olietemperatuursensor te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0198": {
    "desc": "Olietemperatuursensor te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0201": {
    "desc": "Injector circuit cilinder 1",
    "body": "Injector, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0202": {
    "desc": "Injector circuit cilinder 2",
    "body": "Injector, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0203": {
    "desc": "Injector circuit cilinder 3",
    "body": "Injector, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0204": {
    "desc": "Injector circuit cilinder 4",
    "body": "Injector, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0213": {
    "desc": "Koudstartinjector 1 storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": null,
+   "kost": [
+    50,
+    800
+   ],
    "plan": {
-    "kost": [
-     50,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "Stop met rijden en laat de motor afkoelen — doorrijden kan de motor beschadigen",
@@ -1135,11 +1378,12 @@
    "desc": "Koudstartinjector 2 storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": null,
+   "kost": [
+    50,
+    800
+   ],
    "plan": {
-    "kost": [
-     50,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "Stop met rijden en laat de motor afkoelen — doorrijden kan de motor beschadigen",
@@ -1153,11 +1397,12 @@
    "desc": "Afslagklep motor storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": [
+    50,
+    800
+   ],
    "plan": {
-    "kost": [
-     50,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "Stop met rijden en laat de motor afkoelen — doorrijden kan de motor beschadigen",
@@ -1171,11 +1416,12 @@
    "desc": "Motor oververhitting",
    "body": "Koelvloeistofpeil, waterpomp, thermostaat of radiateur.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": [
+    50,
+    800
+   ],
    "plan": {
-    "kost": [
-     50,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "Stop met rijden en laat de motor afkoelen — doorrijden kan de motor beschadigen",
@@ -1189,341 +1435,617 @@
    "desc": "Gasklep/pedaalpositiesensor B circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0221": {
    "desc": "Gasklepstandsensor B bereik/prestatie",
    "body": "Gasklephuis of sensor.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0222": {
    "desc": "Gasklepstandsensor B laag signaal",
    "body": "Sensor of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0223": {
    "desc": "Gasklepstandsensor B hoog signaal",
    "body": "Sensor of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0224": {
    "desc": "Gasklep/pedaalpositiesensor B storing met tussenpozen",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0225": {
    "desc": "Gasklep/pedaalpositiesensor C circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0226": {
    "desc": "Gasklep/pedaalpositiesensor C circuit bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0227": {
    "desc": "Gasklep/pedaalpositiesensor C signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0228": {
    "desc": "Gasklep/pedaalpositiesensor C signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P0230": {
    "desc": "Brandstofpomp, primair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0231": {
    "desc": "Brandstofpomp, secundair circuit te laag",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0232": {
    "desc": "Brandstofpomp, secundair circuit te hoog",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0233": {
    "desc": "Brandstofpomp, secundair circuit storing met tussenpozen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0234": {
    "desc": "Turbo overdruk",
    "body": "Wastegate, laaddrukregelaar of vacuümslang.",
    "sev": "high",
+   "onderdeel": "turbo",
+   "kost": [
+    760,
+    2015
+   ],
    "plan": null
   },
   "P0251": {
    "desc": "Doseerregeling inspuitpomp A storing (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0252": {
    "desc": "Doseerregeling inspuitpomp A bereik/werking (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0253": {
    "desc": "Doseerregeling inspuitpomp A te laag (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0254": {
    "desc": "Doseerregeling inspuitpomp A te hoog (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0255": {
    "desc": "Doseerregeling inspuitpomp A storing met tussenpozen (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0256": {
    "desc": "Doseerregeling inspuitpomp B storing (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0257": {
    "desc": "Doseerregeling inspuitpomp B bereik/werking (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0258": {
    "desc": "Doseerregeling inspuitpomp B te laag (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0260": {
    "desc": "Doseerregeling inspuitpomp B storing met tussenpozen (nok/rotor/injector)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "brandstofdruk",
+   "kost": [
+    255,
+    2410
+   ],
    "plan": null
   },
   "P0261": {
    "desc": "Injectorcircuit cilinder 1 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0262": {
    "desc": "Injectorcircuit cilinder 1 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0263": {
    "desc": "Cilinder 1 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0264": {
    "desc": "Injectorcircuit cilinder 2 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0265": {
    "desc": "Injectorcircuit cilinder 2 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0266": {
    "desc": "Cilinder 2 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0267": {
    "desc": "Injectorcircuit cilinder 3 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0268": {
    "desc": "Injectorcircuit cilinder 3 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0270": {
    "desc": "Injectorcircuit cilinder 4 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0271": {
    "desc": "Injectorcircuit cilinder 4 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0272": {
    "desc": "Cilinder 4 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0273": {
    "desc": "Injectorcircuit cilinder 5 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0274": {
    "desc": "Injectorcircuit cilinder 5 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0275": {
    "desc": "Cilinder 5 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0276": {
    "desc": "Injectorcircuit cilinder 6 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0277": {
    "desc": "Injectorcircuit cilinder 6 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0278": {
    "desc": "Cilinder 6 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0280": {
    "desc": "Injectorcircuit cilinder 7 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0281": {
    "desc": "Cilinder 7 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0282": {
    "desc": "Injectorcircuit cilinder 8 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0283": {
    "desc": "Injectorcircuit cilinder 8 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0284": {
    "desc": "Cilinder 8 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0285": {
    "desc": "Injectorcircuit cilinder 9 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0286": {
    "desc": "Injectorcircuit cilinder 9 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0287": {
    "desc": "Cilinder 9 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0288": {
    "desc": "Injectorcircuit cilinder 10 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0290": {
    "desc": "Cilinder 10 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0291": {
    "desc": "Injectorcircuit cilinder 11 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0292": {
    "desc": "Injectorcircuit cilinder 11 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0293": {
    "desc": "Cilinder 11 levert te weinig bijdrage (balans)",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0294": {
    "desc": "Injectorcircuit cilinder 12 te laag",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0295": {
    "desc": "Injectorcircuit cilinder 12 te hoog",
    "body": "Injector, stekker of bedrading van die cilinder.",
    "sev": "high",
+   "onderdeel": "injector",
+   "kost": [
+    150,
+    655
+   ],
    "plan": null
   },
   "P0299": {
    "desc": "Te weinig laaddruk",
    "body": "Lek in de laadluchtleiding, wastegate of turbo.",
    "sev": "high",
+   "onderdeel": "turbo",
+   "kost": [
+    760,
+    2015
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Turbo- en intercoolerslangen controleren op scheuren of losse klemmen",
@@ -1537,11 +2059,12 @@
    "desc": "Willekeurige ontsteking gemist",
    "body": "Bougies, bobines, brandstofdruk of compressie controleren.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1555,11 +2078,12 @@
    "desc": "Cilinder 1 ontsteking gemist",
    "body": "Bougie, bobine of injector cilinder 1.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1573,11 +2097,12 @@
    "desc": "Cilinder 2 ontsteking gemist",
    "body": "Bougie, bobine of injector cilinder 2.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1591,11 +2116,12 @@
    "desc": "Cilinder 3 ontsteking gemist",
    "body": "Bougie, bobine of injector cilinder 3.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1609,11 +2135,12 @@
    "desc": "Cilinder 4 ontsteking gemist",
    "body": "Bougie, bobine of injector cilinder 4.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1627,11 +2154,12 @@
    "desc": "Cilinder 5 ontsteking gemist",
    "body": "Bougie, bobine of injector cilinder 5.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1645,11 +2173,12 @@
    "desc": "Cilinder 6 ontsteking gemist",
    "body": "Bougie, bobine of injector cilinder 6.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1663,11 +2192,12 @@
    "desc": "Cilinder 7 ontsteking gemist",
    "body": "Bougie, bobine of injector van cilinder 7.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1681,11 +2211,12 @@
    "desc": "Cilinder 8 ontsteking gemist",
    "body": "Bougie, bobine of injector van cilinder 8.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": {
-    "kost": [
-     80,
-     450
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Kijk welke cilinder misfire geeft (P0301 = cilinder 1, P0300 = wisselend)",
@@ -1699,77 +2230,133 @@
    "desc": "Misfire cilinder 10",
    "body": "Bougie, bobine of injector van die cilinder; doorrijden kan de katalysator beschadigen.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0311": {
    "desc": "Misfire cilinder 11",
    "body": "Bougie, bobine of injector van die cilinder; doorrijden kan de katalysator beschadigen.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0320": {
    "desc": "Toerentalsignaal ontsteking/verdeler storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0321": {
    "desc": "Toerentalsignaal ontsteking/verdeler bereik/werking",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0322": {
    "desc": "Toerentalsignaal ontsteking/verdeler geen signaal",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0323": {
    "desc": "Toerentalsignaal ontsteking/verdeler storing met tussenpozen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0325": {
    "desc": "Klopsensor 1 circuit (bank 1)",
    "body": "Klopsensor of bedrading.",
    "sev": "med",
+   "onderdeel": "klopsensor",
+   "kost": [
+    75,
+    410
+   ],
    "plan": null
   },
   "P0335": {
    "desc": "Krukaspositiesensor A circuit",
    "body": "CKP-sensor of bedrading — de motor kan afslaan of niet starten.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0336": {
    "desc": "Krukaspositiesensor A bereik/prestatie",
    "body": "CKP-sensor, vervuild of beschadigd triggerwiel.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0337": {
    "desc": "Krukassensor A signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0338": {
    "desc": "Krukassensor A signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0340": {
    "desc": "Nokkenas positie sensor circuit",
    "body": "CMP sensor of toonwiel defect.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": {
-    "kost": [
-     80,
-     250
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker en bedrading van de nokkenassensor nakijken",
@@ -1782,11 +2369,12 @@
    "desc": "Nokkenaspositiesensor A bereik/prestatie (bank 1)",
    "body": "CMP-sensor, of een verlopen distributie.",
    "sev": "med",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": {
-    "kost": [
-     80,
-     250
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Stekker en bedrading van de nokkenassensor nakijken",
@@ -1799,161 +2387,263 @@
    "desc": "Bobine, primair/secundair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0351": {
    "desc": "Bobine A primair/secundair circuit",
    "body": "Bobine of bedrading van cilinder 1.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0352": {
    "desc": "Bobine B primair/secundair circuit",
    "body": "Bobine of bedrading van cilinder 2.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0353": {
    "desc": "Bobine C primair/secundair circuit",
    "body": "Bobine of bedrading van cilinder 3.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0354": {
    "desc": "Bobine D primair/secundair circuit",
    "body": "Bobine of bedrading van cilinder 4.",
    "sev": "high",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0355": {
    "desc": "Bobine E, primair/secundair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0356": {
    "desc": "Bobine F, primair/secundair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0357": {
    "desc": "Bobine G, primair/secundair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0358": {
    "desc": "Bobine H, primair/secundair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0360": {
    "desc": "Bobine J, primair/secundair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0361": {
    "desc": "Bobine K, primair/secundair circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "ontsteking",
+   "kost": [
+    90,
+    335
+   ],
    "plan": null
   },
   "P0370": {
    "desc": "Hoge-resolutie referentiesignaal A storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0371": {
    "desc": "Hoge-resolutie referentiesignaal A te veel pulsen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0372": {
    "desc": "Hoge-resolutie referentiesignaal A te weinig pulsen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0373": {
    "desc": "Hoge-resolutie referentiesignaal A onregelmatige pulsen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0375": {
    "desc": "Hoge-resolutie referentiesignaal B storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0376": {
    "desc": "Hoge-resolutie referentiesignaal B te veel pulsen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0377": {
    "desc": "Hoge-resolutie referentiesignaal B te weinig pulsen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0378": {
    "desc": "Hoge-resolutie referentiesignaal B onregelmatige pulsen",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0380": {
    "desc": "Gloeibougie circuit A",
    "body": "Gloeibougie, gloeirelais of bedrading.",
    "sev": "med",
+   "onderdeel": "gloeibougie",
+   "kost": [
+    130,
+    430
+   ],
    "plan": null
   },
   "P0381": {
    "desc": "Gloeibougie-controlelampje, circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": "gloeibougie",
+   "kost": [
+    130,
+    430
+   ],
    "plan": null
   },
   "P0385": {
    "desc": "Krukassensor B circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0386": {
    "desc": "Krukassensor B circuit bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0387": {
    "desc": "Krukassensor B signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0388": {
    "desc": "Krukassensor B signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "krukas_nok",
+   "kost": [
+    75,
+    325
+   ],
    "plan": null
   },
   "P0400": {
    "desc": "EGR stroom probleem",
    "body": "EGR klep of leiding verstopt.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -1966,11 +2656,12 @@
    "desc": "EGR stroom te laag",
    "body": "EGR klep verstopt of defect.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -1983,11 +2674,12 @@
    "desc": "EGR-stroom te hoog",
    "body": "EGR-klep blijft open hangen.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -2000,11 +2692,12 @@
    "desc": "EGR-aansturing circuit",
    "body": "EGR-klep of bedrading.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -2017,11 +2710,12 @@
    "desc": "EGR bereik/prestatie",
    "body": "EGR-klep vervuild of positiesensor.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -2034,11 +2728,12 @@
    "desc": "EGR-sensor A signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -2051,11 +2746,12 @@
    "desc": "EGR-sensor A signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -2068,11 +2764,12 @@
    "desc": "EGR-sensor B signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "egr",
+   "kost": [
+    275,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     800
-    ],
     "wie": "Garage",
     "stappen": [
      "EGR-klep en leidingen laten controleren op vervuiling",
@@ -2085,17 +2782,23 @@
    "desc": "Secundaire luchtinjectie systeem",
    "body": "Luchtpomp, klep of relais.",
    "sev": "med",
+   "onderdeel": "secundairelucht",
+   "kost": [
+    200,
+    655
+   ],
    "plan": null
   },
   "P0411": {
    "desc": "Secundaire luchtinjectie onjuiste stroom",
    "body": "Luchtpomp of terugslagklep.",
    "sev": "med",
+   "onderdeel": "secundairelucht",
+   "kost": [
+    200,
+    655
+   ],
    "plan": {
-    "kost": [
-     200,
-     700
-    ],
     "wie": "Garage",
     "stappen": [
      "Zekering en relais van de secundaire luchtpomp controleren",
@@ -2108,47 +2811,60 @@
    "desc": "Omschakelklep secundaire lucht A circuitstoring",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0413": {
    "desc": "Omschakelklep secundaire lucht A circuit onderbroken",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0414": {
    "desc": "Omschakelklep secundaire lucht A circuit kortgesloten",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0415": {
    "desc": "Omschakelklep secundaire lucht B circuitstoring",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0416": {
    "desc": "Omschakelklep secundaire lucht B circuit onderbroken",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0417": {
    "desc": "Omschakelklep secundaire lucht B circuit kortgesloten",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0420": {
    "desc": "Katalysator efficiëntie laag B1",
    "body": "Versleten kat of defecte O2 sensor na-kat.",
    "sev": "med",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2162,11 +2878,12 @@
    "desc": "Opwarmkatalysator rendement te laag (bank 1)",
    "body": "Katalysator dicht bij de motor verouderd, of een lambdasonde wijkt af.",
    "sev": "med",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2180,11 +2897,12 @@
    "desc": "Hoofdkatalysator rendement te laag (bank 1)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2198,11 +2916,12 @@
    "desc": "Verwarmde katalysator rendement te laag (bank 1)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2216,11 +2935,12 @@
    "desc": "Verwarmde katalysator te koud (bank 1)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2234,11 +2954,12 @@
    "desc": "Katalysatortemperatuursensor bereik/werking (bank 1)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2252,11 +2973,12 @@
    "desc": "Katalysatortemperatuursensor signaal te laag (bank 1)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2270,11 +2992,12 @@
    "desc": "Katalysator efficiëntie laag B2",
    "body": "Zelfde als P0420 maar bank 2.",
    "sev": "med",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2288,11 +3011,12 @@
    "desc": "Voorkatalysator rendement te laag (bank 2)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2306,11 +3030,12 @@
    "desc": "Hoofdkatalysator rendement te laag (bank 2)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2324,11 +3049,12 @@
    "desc": "Verwarmde katalysator rendement te laag (bank 2)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2342,11 +3068,12 @@
    "desc": "Verwarmde katalysator te koud (bank 2)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2360,11 +3087,12 @@
    "desc": "Katalysatortemperatuursensor bereik/werking (bank 2)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2378,11 +3106,12 @@
    "desc": "Katalysatortemperatuursensor signaal te laag (bank 2)",
    "body": "Katalysator verouderd, of een lambdasonde die verkeerd meet.",
    "sev": "low",
+   "onderdeel": "kat",
+   "kost": [
+    305,
+    1155
+   ],
    "plan": {
-    "kost": [
-     150,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Eerst andere storingen oplossen (misfire of mengsel beschadigt de katalysator)",
@@ -2396,11 +3125,12 @@
    "desc": "Verdampingssysteem lek",
    "body": "Tankdop, EVAP systeem of leiding lek.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2414,11 +3144,12 @@
    "desc": "EVAP onjuiste spoelstroom",
    "body": "Spoelklep of slang.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2432,11 +3163,12 @@
    "desc": "EVAP systeem klein lek",
    "body": "Tankdop of EVAP leiding lek.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2450,11 +3182,12 @@
    "desc": "EVAP spoelklep circuit",
    "body": "Spoelklep of bedrading.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2468,11 +3201,12 @@
    "desc": "EVAP-spoelklep circuit onderbroken",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2486,11 +3220,12 @@
    "desc": "EVAP-spoelklep circuit kortgesloten",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2504,11 +3239,12 @@
    "desc": "EVAP ontluchtingsklep circuit",
    "body": "Ontluchtingsklep of koolstoffilter.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2522,11 +3258,12 @@
    "desc": "EVAP-ontluchtingsklep circuit onderbroken",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2540,11 +3277,12 @@
    "desc": "EVAP-ontluchtingsklep circuit kortgesloten",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2558,11 +3296,12 @@
    "desc": "EVAP-druksensor storing",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2576,11 +3315,12 @@
    "desc": "EVAP-druksensor bereik/werking",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2594,11 +3334,12 @@
    "desc": "EVAP-druksensor signaal te laag",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2612,11 +3353,12 @@
    "desc": "EVAP-druksensor signaal te hoog",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2630,11 +3372,12 @@
    "desc": "EVAP-druksensor storing met tussenpozen",
    "body": "Dampopvang van de tank: klep, slang of tankdop.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2648,11 +3391,12 @@
    "desc": "EVAP systeem groot lek",
    "body": "Tankdop los, slang af of purge klep defect.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2666,11 +3410,12 @@
    "desc": "EVAP zeer klein lek",
    "body": "Tankdop, slang of koolstoffilter.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2684,11 +3429,12 @@
    "desc": "EVAP lek: tankdop los of ontbreekt",
    "body": "Tankdop vastdraaien of vervangen.",
    "sev": "low",
+   "onderdeel": "evap",
+   "kost": [
+    40,
+    275
+   ],
    "plan": {
-    "kost": [
-     0,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Tankdop controleren: goed dichtdraaien tot hij klikt, rubber niet gescheurd",
@@ -2702,119 +3448,198 @@
    "desc": "Brandstofniveausensor A circuit",
    "body": "Vlotter in de tank of bedrading.",
    "sev": "low",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0461": {
    "desc": "Brandstofniveausensor A bereik/prestatie",
    "body": "Vlotter in de tank hangt of geeft sprongen.",
    "sev": "low",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0462": {
    "desc": "Brandstofniveausensor A laag signaal",
    "body": "Vlotter of bedrading.",
    "sev": "low",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0463": {
    "desc": "Brandstofniveausensor A hoog signaal",
    "body": "Vlotter of bedrading.",
    "sev": "low",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0470": {
    "desc": "Uitlaatgasdruksensor storing",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0471": {
    "desc": "Uitlaatgasdruksensor bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0472": {
    "desc": "Uitlaatgasdruksensor te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0473": {
    "desc": "Uitlaatgasdruksensor te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0474": {
    "desc": "Uitlaatgasdruksensor storing met tussenpozen",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": null
   },
   "P0475": {
    "desc": "Uitlaatdrukregelklep storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0476": {
    "desc": "Uitlaatdrukregelklep bereik/werking",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0477": {
    "desc": "Uitlaatdrukregelklep te laag",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0478": {
    "desc": "Uitlaatdrukregelklep te hoog",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0480": {
    "desc": "Koelventilator 1 aansturing circuit",
    "body": "Ventilatorrelais, zekering of motor — kans op oververhitting.",
    "sev": "high",
+   "onderdeel": "koelventilator",
+   "kost": [
+    130,
+    555
+   ],
    "plan": null
   },
   "P0481": {
    "desc": "Koelventilator 2, stuurcircuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "koelventilator",
+   "kost": [
+    130,
+    555
+   ],
    "plan": null
   },
   "P0482": {
    "desc": "Koelventilator 3, stuurcircuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "koelventilator",
+   "kost": [
+    130,
+    555
+   ],
    "plan": null
   },
   "P0483": {
    "desc": "Koelventilator, plausibiliteitscontrole storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "koelventilator",
+   "kost": [
+    130,
+    555
+   ],
    "plan": null
   },
   "P0484": {
    "desc": "Koelventilator, overstroom in circuit",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "high",
+   "onderdeel": "koelventilator",
+   "kost": [
+    130,
+    555
+   ],
    "plan": null
   },
   "P0500": {
    "desc": "Snelheidssensor voertuig A",
    "body": "Snelheidssensor of ABS-signaal.",
    "sev": "med",
+   "onderdeel": "sensor",
+   "kost": [
+    55,
+    305
+   ],
    "plan": {
-    "kost": [
-     50,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Gasklephuis reinigen",
@@ -2827,11 +3652,12 @@
    "desc": "Stationairregeling",
    "body": "Stationairklep of gasklephuis vervuild.",
    "sev": "med",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": {
-    "kost": [
-     50,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Gasklephuis reinigen",
@@ -2844,11 +3670,12 @@
    "desc": "Stationair toerental lager dan verwacht",
    "body": "Gasklephuis vervuild of vacuümlek.",
    "sev": "low",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": {
-    "kost": [
-     50,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Gasklephuis reinigen",
@@ -2861,11 +3688,12 @@
    "desc": "Stationair toerental hoger dan verwacht",
    "body": "Vacuümlek of gasklephuis.",
    "sev": "low",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": {
-    "kost": [
-     50,
-     300
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Gasklephuis reinigen",
@@ -2878,65 +3706,96 @@
    "desc": "Oliedruksensor of -schakelaar circuit",
    "body": "Sensor of bedrading.",
    "sev": "med",
+   "onderdeel": "oliedruk",
+   "kost": [
+    45,
+    235
+   ],
    "plan": null
   },
   "P0521": {
    "desc": "Oliedruksensor bereik/prestatie",
    "body": "Sensor, oliepeil of oliepomp.",
    "sev": "med",
+   "onderdeel": "oliedruk",
+   "kost": [
+    45,
+    235
+   ],
    "plan": null
   },
   "P0522": {
    "desc": "Oliedruksensor laag signaal",
    "body": "Sensor of bedrading — controleer eerst het oliepeil.",
    "sev": "med",
+   "onderdeel": "oliedruk",
+   "kost": [
+    45,
+    235
+   ],
    "plan": null
   },
   "P0523": {
    "desc": "Oliedruksensor hoog signaal",
    "body": "Sensor of bedrading.",
    "sev": "med",
+   "onderdeel": "oliedruk",
+   "kost": [
+    45,
+    235
+   ],
    "plan": null
   },
   "P0524": {
    "desc": "Motoroliedruk te laag",
    "body": "Oliepeil, oliepomp of lagerslijtage — stop met rijden als het lampje brandt.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0550": {
    "desc": "Stuurbekrachtiging druksensor circuitstoring",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0551": {
    "desc": "Stuurbekrachtiging druksensor circuit bereik/werking",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0552": {
    "desc": "Stuurbekrachtiging druksensor signaal te laag",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0553": {
    "desc": "Stuurbekrachtiging druksensor signaal te hoog",
    "body": "Sensor, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0560": {
    "desc": "Systeemspanning probleem",
    "body": "Accu of alternator probleem.",
    "sev": "med",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -2950,11 +3809,12 @@
    "desc": "Boordspanning instabiel",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -2968,11 +3828,12 @@
    "desc": "Systeemspanning te laag",
    "body": "Accu zwak of alternator ladt niet.",
    "sev": "high",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -2986,11 +3847,12 @@
    "desc": "Systeemspanning te hoog",
    "body": "Spanningsregelaar in alternator defect.",
    "sev": "high",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -3004,11 +3866,12 @@
    "desc": "Cruise control, signaal aan storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -3022,11 +3885,12 @@
    "desc": "Cruise control, signaal uit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -3040,11 +3904,12 @@
    "desc": "Cruise control, signaal hervatten storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -3058,11 +3923,12 @@
    "desc": "Cruise control, signaal instellen storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": "accu",
+   "kost": [
+    120,
+    405
+   ],
    "plan": {
-    "kost": [
-     0,
-     500
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Accupolen controleren op corrosie en vast zitten",
@@ -3076,107 +3942,167 @@
    "desc": "Remschakelaar A (cruise control) circuitstoring",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0572": {
    "desc": "Remschakelaar A (cruise control) signaal te laag",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0573": {
    "desc": "Remschakelaar A (cruise control) signaal te hoog",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0600": {
    "desc": "Seriële communicatieverbinding storing",
    "body": "Regeleenheid zelf, of de voeding en de verbinding ernaartoe.",
    "sev": "med",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0601": {
    "desc": "Regeleenheid: geheugen checksumfout",
    "body": "Software of de regeleenheid zelf.",
    "sev": "high",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0602": {
    "desc": "Regeleenheid: programmeerfout",
    "body": "Regeleenheid zelf, of de voeding en de verbinding ernaartoe.",
    "sev": "med",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0603": {
    "desc": "Regeleenheid: KAM-geheugenfout",
    "body": "Accu is los geweest of de regeleenheid.",
    "sev": "med",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0604": {
    "desc": "Regeleenheid: werkgeheugen (RAM) defect",
    "body": "Regeleenheid zelf, of de voeding en de verbinding ernaartoe.",
    "sev": "high",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0605": {
    "desc": "Regeleenheid: programmageheugen (ROM) defect",
    "body": "Regeleenheid zelf, of de voeding en de verbinding ernaartoe.",
    "sev": "high",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0606": {
    "desc": "Regeleenheid: processorfout",
    "body": "De regeleenheid zelf, of een voedings- of massaprobleem.",
    "sev": "high",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0608": {
    "desc": "Regeleenheid, snelheidsuitgang A storing",
    "body": "Regeleenheid zelf, of de voeding en de verbinding ernaartoe.",
    "sev": "low",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P0620": {
    "desc": "Dynamo, stuurcircuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "dynamo",
+   "kost": [
+    255,
+    860
+   ],
    "plan": null
   },
   "P0641": {
    "desc": "Sensorreferentiespanning A circuit",
    "body": "Kortsluiting in een sensor op de 5V-lijn.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0651": {
    "desc": "Sensorreferentiespanning B circuit",
    "body": "Kortsluiting in een sensor op de 5V-lijn.",
    "sev": "high",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0654": {
    "desc": "Toerentaluitgang, circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0655": {
    "desc": "Controlelampje motor te heet, circuit Malfucntion",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "low",
+   "onderdeel": null,
+   "kost": null,
    "plan": null
   },
   "P0700": {
    "desc": "Transmissie besturing fout",
    "body": "TCM fout — zie ook transmissie codes.",
    "sev": "high",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3189,11 +4115,12 @@
    "desc": "Automaatregeling bereik/werking",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3206,11 +4133,12 @@
    "desc": "Automaatregeling elektrisch",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3223,11 +4151,12 @@
    "desc": "Koppelingsschakelaar, circuit storing",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3240,11 +4169,12 @@
    "desc": "Keuzestandsensor (PRNDL) circuit",
    "body": "Keuzeschakelaar van de bak of bedrading.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3257,11 +4187,12 @@
    "desc": "Keuzehendelsensor (PRNDL), circuit bereik/werking",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3274,11 +4205,12 @@
    "desc": "Keuzehendelsensor (PRNDL), circuit signaal te laag",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3291,11 +4223,12 @@
    "desc": "Keuzehendelsensor (PRNDL), circuit signaal te hoog",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3308,11 +4241,12 @@
    "desc": "Ingangs/turbine speed sensor",
    "body": "Speed sensor of bedrading defect.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3325,11 +4259,12 @@
    "desc": "Uitgangs speed sensor",
    "body": "Speed sensor of bedrading defect.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3342,11 +4277,12 @@
    "desc": "Uitgaande-asturensensor automaat bereik/werking",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3359,11 +4295,12 @@
    "desc": "Uitgaande-asturensensor automaat geen signaal",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3376,11 +4313,12 @@
    "desc": "Uitgaande-asturensensor automaat storing met tussenpozen",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3393,11 +4331,12 @@
    "desc": "Remschakelaar B (koppelomvormer) signaal te hoog",
    "body": "Onderdeel, stekker of bedrading.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3410,11 +4349,12 @@
    "desc": "Toerentalsignaal naar de automaat storing",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3427,11 +4367,12 @@
    "desc": "Toerentalsignaal naar de automaat bereik/werking",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3444,11 +4385,12 @@
    "desc": "Toerentalsignaal naar de automaat geen signaal",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3461,11 +4403,12 @@
    "desc": "Verkeerde overbrengingsverhouding",
    "body": "Slip in de bak, olie of hydrauliek.",
    "sev": "high",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3478,11 +4421,12 @@
    "desc": "Versnelling 1: verkeerde overbrengingsverhouding",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3495,11 +4439,12 @@
    "desc": "Versnelling 2: verkeerde overbrengingsverhouding",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3512,11 +4457,12 @@
    "desc": "Versnelling 3: verkeerde overbrengingsverhouding",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3529,11 +4475,12 @@
    "desc": "Versnelling 4: verkeerde overbrengingsverhouding",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3546,11 +4493,12 @@
    "desc": "Versnelling 5: verkeerde overbrengingsverhouding",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3563,11 +4511,12 @@
    "desc": "Koppelomvormer-lockup blijft open",
    "body": "Lockup-klep of olie van de bak.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3580,11 +4529,12 @@
    "desc": "Lock-up koppelomvormer, circuit blijft aan",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3597,11 +4547,12 @@
    "desc": "Lock-up koppelomvormer, circuit elektrisch",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3614,11 +4565,12 @@
    "desc": "Lock-up koppelomvormer, circuit storing met tussenpozen",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3631,11 +4583,12 @@
    "desc": "Schakelmagneetventiel A",
    "body": "Magneetventiel of bedrading van de bak.",
    "sev": "high",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3648,11 +4601,12 @@
    "desc": "Schakelmagneet A werking of blijft uit",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3665,11 +4619,12 @@
    "desc": "Schakelmagneet A blijft aan",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3682,11 +4637,12 @@
    "desc": "Schakelmagneet A elektrisch",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3699,11 +4655,12 @@
    "desc": "Schakelmagneet A storing met tussenpozen",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3716,11 +4673,12 @@
    "desc": "Schakelmagneet B storing",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3733,11 +4691,12 @@
    "desc": "Schakelmagneet B werking of blijft uit",
    "body": "Automatische bak: magneetklep, sensor, bedrading of olie.",
    "sev": "med",
+   "onderdeel": "automaat",
+   "kost": [
+    185,
+    1010
+   ],
    "plan": {
-    "kost": [
-     100,
-     2500
-    ],
     "wie": "Garage",
     "stappen": [
      "Versnellingsbakolie controleren (peil, kleur, geur)",
@@ -3750,11 +4709,12 @@
    "desc": "Roetfilter rendement te laag (bank 1)",
    "body": "Roetfilter beschadigd of drukverschilsensor.",
    "sev": "med",
+   "onderdeel": "swirl",
+   "kost": [
+    355,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     700
-    ],
     "wie": "Garage",
     "stappen": [
      "Stekker en vacuümslang van de inlaatklepverstelling nakijken",
@@ -3767,11 +4727,12 @@
    "desc": "Inlaatspruitstukkleppen blijven open (bank 1)",
    "body": "Spruitstukkleppen of hun aansturing.",
    "sev": "low",
+   "onderdeel": "swirl",
+   "kost": [
+    355,
+    1115
+   ],
    "plan": {
-    "kost": [
-     150,
-     700
-    ],
     "wie": "Garage",
     "stappen": [
      "Stekker en vacuümslang van de inlaatklepverstelling nakijken",
@@ -3784,77 +4745,133 @@
    "desc": "Brandstoftrim na katalysator te mager (bank 1)",
    "body": "Uitlaatlek vóór de achterste sonde, of een sonde wijkt af.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P2097": {
    "desc": "Brandstoftrim na katalysator te rijk (bank 1)",
    "body": "Sonde wijkt af, of te rijk mengsel.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P2098": {
    "desc": "Brandstoftrim na katalysator te mager (bank 2)",
    "body": "Uitlaatlek vóór de achterste sonde, of een sonde wijkt af.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P2099": {
    "desc": "Brandstoftrim na katalysator te rijk (bank 2)",
    "body": "Sonde wijkt af, of te rijk mengsel.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P2101": {
    "desc": "Gasklepmotor circuit bereik/prestatie",
    "body": "Gasklephuis of bedrading — de motor kan in noodloop gaan.",
    "sev": "high",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P2107": {
    "desc": "Gasklepaansturing: processorfout",
    "body": "Regeleenheid of gasklephuis — noodloop.",
    "sev": "high",
+   "onderdeel": "ecu",
+   "kost": [
+    405,
+    1510
+   ],
    "plan": null
   },
   "P2111": {
    "desc": "Gasklep blijft open hangen",
    "body": "Gasklephuis vervuild of defect.",
    "sev": "high",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P2112": {
    "desc": "Gasklep blijft dicht hangen",
    "body": "Gasklephuis vervuild of defect.",
    "sev": "high",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P2119": {
    "desc": "Gasklephuis bereik/prestatie",
    "body": "Gasklephuis vervuild of defect — noodloop mogelijk.",
    "sev": "high",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P2135": {
    "desc": "Gasklepstandsensor A/B correlatie",
    "body": "Gasklephuis of bedrading.",
    "sev": "high",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P2138": {
    "desc": "Gaspedaalsensor D/E correlatie",
    "body": "Gaspedaal of bedrading.",
    "sev": "high",
+   "onderdeel": "gasklep",
+   "kost": [
+    150,
+    605
+   ],
    "plan": null
   },
   "P2187": {
    "desc": "Systeem te mager stationair (bank 1)",
    "body": "Vacuümlek of ontluchting carter.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage",
@@ -3867,11 +4884,12 @@
    "desc": "Systeem te rijk stationair (bank 1)",
    "body": "Injector lekt of spoelklep blijft open.",
    "sev": "med",
+   "onderdeel": "vacuumlek",
+   "kost": [
+    60,
+    375
+   ],
    "plan": {
-    "kost": [
-     50,
-     400
-    ],
     "wie": "Zelf of garage",
     "stappen": [
      "Vacuümslangen en inlaat controleren op lekkage",
@@ -3884,35 +4902,56 @@
    "desc": "Lambdasonde blijft mager B1S1",
    "body": "Sonde of vacuümlek.",
    "sev": "med",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": null
   },
   "P2196": {
    "desc": "Lambdasonde blijft rijk B1S1",
    "body": "Sonde of te rijk mengsel.",
    "sev": "med",
+   "onderdeel": "lambdavoor",
+   "kost": [
+    95,
+    355
+   ],
    "plan": null
   },
   "P2270": {
    "desc": "Lambdasonde blijft mager B1S2",
    "body": "Sonde achter de katalysator of uitlaatlek.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P2271": {
    "desc": "Lambdasonde blijft rijk B1S2",
    "body": "Sonde achter de katalysator.",
    "sev": "med",
+   "onderdeel": "lambdaachter",
+   "kost": [
+    90,
+    305
+   ],
    "plan": null
   },
   "P242F": {
    "desc": "Roetfilter: asophoping",
    "body": "Roetfilter vol met as — regeneratie helpt niet meer.",
    "sev": "med",
+   "onderdeel": "roetfilter",
+   "kost": [
+    855,
+    2810
+   ],
    "plan": {
-    "kost": [
-     0,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Een rit van 20 min boven 2500 tpm op de snelweg (regeneratie)",
@@ -3925,11 +4964,12 @@
    "desc": "Roetfilter: roetophoping",
    "body": "Roetfilter vol — regeneratie nodig.",
    "sev": "med",
+   "onderdeel": "roetfilter",
+   "kost": [
+    855,
+    2810
+   ],
    "plan": {
-    "kost": [
-     0,
-     1500
-    ],
     "wie": "Garage",
     "stappen": [
      "Een rit van 20 min boven 2500 tpm op de snelweg (regeneratie)",
@@ -3942,11 +4982,12 @@
    "desc": "CAN bus communicatie fout",
    "body": "CAN bus bedrading of module defect.",
    "sev": "high",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",
@@ -3959,11 +5000,12 @@
    "desc": "Communicatiebus uitgeschakeld (bus off)",
    "body": "CAN-bedrading, kortsluiting of een regeleenheid.",
    "sev": "high",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",
@@ -3976,11 +5018,12 @@
    "desc": "Communicatie PCM verloren",
    "body": "PCM voeding of CAN bus probleem.",
    "sev": "high",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",
@@ -3993,11 +5036,12 @@
    "desc": "Communicatie TCM verloren",
    "body": "TCM of CAN bus probleem.",
    "sev": "high",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",
@@ -4010,11 +5054,12 @@
    "desc": "Geen communicatie met ABS",
    "body": "ABS-regeleenheid, voeding of CAN-bedrading.",
    "sev": "high",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",
@@ -4027,11 +5072,12 @@
    "desc": "Geen communicatie met carrosseriemodule (BCM)",
    "body": "BCM, voeding of CAN-bedrading.",
    "sev": "med",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",
@@ -4044,11 +5090,12 @@
    "desc": "Geen communicatie met airbagmodule",
    "body": "Airbagmodule, voeding of CAN-bedrading.",
    "sev": "high",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",
@@ -4061,11 +5108,12 @@
    "desc": "Geen communicatie met instrumentenpaneel",
    "body": "Instrumentenpaneel, voeding of CAN-bedrading.",
    "sev": "med",
+   "onderdeel": "communicatie",
+   "kost": [
+    50,
+    370
+   ],
    "plan": {
-    "kost": [
-     0,
-     600
-    ],
     "wie": "Garage",
     "stappen": [
      "Accuspanning controleren — lage spanning geeft vaak communicatiecodes",

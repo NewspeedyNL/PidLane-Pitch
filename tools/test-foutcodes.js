@@ -1,21 +1,26 @@
 #!/usr/bin/env node
 /* ══════════════════════════════════════════════════════════════════
-   tools/test-foutcodes.js — klopt /foutcode/ met zijn bron? (14-11-2026)
+   tools/test-foutcodes.js — kloppen de zoekpagina's met hun bron?
+   (14-11-2026; sinds 24-12-2026 ook /lampje/, /kosten/, /klacht/, /gids/)
    ──────────────────────────────────────────────────────────────────
    WAT HIER ROOD HOORT TE WORDEN
-     • een pagina die met de hand is aangepast, of een bron.json die is
+     • een pagina die met de hand is aangepast, of een bron die is
        bijgewerkt zonder de pagina's opnieuw te bouwen (uit de pas);
-     • een codepagina die niet meer in de bron staat (blijft anders eeuwig
-       in Google);
-     • tekst uit de bron die als HTML in de pagina komt (geen escaping);
-     • een link naar een code zonder pagina, een canonical die niet klopt,
-       een sitemap die de gewone pagina's kwijtraakt.
+     • een pagina die niet meer bij de bron hoort (blijft anders in Google);
+     • een dode interne link, een dubbele titel, een canonical die niet klopt;
+     • tekst uit de bron die als HTML in de pagina komt;
+     • een bedrag zonder "indicatie, geen offerte";
+     • gevaarlijk advies: een rood stoplampje of te lage oliedruk waarbij
+       de pagina zegt dat doorrijden kan.
    Draaien:  node tools/test-foutcodes.js     (exit 0 = goed)
    ══════════════════════════════════════════════════════════════════ */
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const F = require('./foutcodes.js');
+const T = require('./teksten.js');
+const Gids = require('./gids.js');
+const B = require('./blad.js');
 
 const W = path.join(__dirname, '..');
 let n = 0, fout = 0;
@@ -24,55 +29,87 @@ function toets(naam, waar, uitleg) {
   if (waar) console.log('  ok    ' + naam);
   else { fout++; console.log('  FOUT  ' + naam + (uitleg ? ' — ' + uitleg : '')); }
 }
+const leeg = (naam, xs) => toets(naam, xs.length === 0, xs.length + 'x: ' + xs.slice(0, 5).join('; '));
 const lees = (f) => fs.readFileSync(path.join(W, f), 'utf8');
+const bestaat = (f) => fs.existsSync(path.join(W, f)) && fs.statSync(path.join(W, f)).isFile();
 
-console.log('\n1. De pagina\'s horen bij foutcode/bron.json');
-const bron = JSON.parse(lees(F.MAP + '/bron.json'));
-const codes = Object.keys(bron.codes);
+console.log('\n1. De pagina\'s horen bij de bron');
+const bron = JSON.parse(lees(F.MAP + '/bron.json')), gids = JSON.parse(lees(F.GIDSBRON));
+const codes = Object.keys(bron.codes), uit = F.paginas(bron, gids, lees('consument.html')), P = Object.keys(uit);
 toets('de bron heeft codes (' + codes.length + ')', codes.length > 100);
 toets('elke code heeft de vorm van een OBD2-code', codes.every((k) => /^[PCBU][0-9A-F]{4}$/.test(k)));
-const uit = F.bouw(bron, lees('consument.html'), lees('sitemap.xml'));
-const anders = Object.keys(uit).filter((p) => !fs.existsSync(path.join(W, p)) || lees(p) !== uit[p]);
-toets('alles is opnieuw te bouwen tot precies wat er staat', anders.length === 0, anders.slice(0, 5).join(', ') + ' — draai: node tools/foutcodes.js --snapshot');
-const los = fs.readdirSync(path.join(W, F.MAP)).filter((f) => f.endsWith('.html') && !uit[F.MAP + '/' + f]);
-toets('geen pagina\'s van codes die niet meer in de bron staan', los.length === 0, los.join(', '));
+leeg('alles is opnieuw te bouwen tot precies wat er staat (anders: node tools/foutcodes.js --snapshot)', P.filter((p) => !bestaat(p) || lees(p) !== uit[p]));
+leeg('geen pagina\'s die niet meer bij de bron horen', F.verouderd(uit, (m) => fs.readdirSync(path.join(W, m))));
+toets('  tegenproef: een vreemd bestand valt op', F.verouderd(uit, () => ['P9999.html']).length === 1 + Gids.MAPPEN.length);
 
-console.log('\n2. Elke pagina');
-let fouten = [];
-codes.forEach((k) => {
-  const h = uit[F.MAP + '/' + k + '.html'];
-  if ((h.match(/<h1\b/g) || []).length !== 1) fouten.push(k + ': geen of meer dan één h1');
-  if (h.indexOf('<link rel="canonical" href="' + F.SITE + '/' + F.MAP + '/' + k + '">') < 0) fouten.push(k + ': canonical');
-  if (!new RegExp('<title>' + k + ': ').test(h)) fouten.push(k + ': titel');
-  const ld = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(h);
-  try { const j = JSON.parse(ld[1]); if (j['@type'] !== 'FAQPage' || j.mainEntity.length < 2) fouten.push(k + ': FAQ'); }
-  catch (e) { fouten.push(k + ': JSON-LD onleesbaar'); }
-  (h.match(/href="\/foutcode\/([^"]+)"/g) || []).forEach((m) => {
-    const doel = m.slice(16, -1);
-    if (doel && !bron.codes[doel]) fouten.push(k + ': link naar ' + doel + ' zonder pagina');
-  });
-  if (/href="(?!https?:|mailto:|\/|#)/.test(h)) fouten.push(k + ': relatieve link (werkt niet vanuit /foutcode/)');
+console.log('\n2. Elke pagina (' + P.length + ')');
+const fouten = [], dood = [], titels = {}, omschrijvingen = {}, ids = [];
+/* Bestaat het doel van een interne link? "/x" mag x.html zijn (GitHub Pages). */
+function doelBestaat(url) {
+  const u = url.replace(/[?#].*$/, '').slice(1);
+  return u === '' || (u.endsWith('/') ? bestaat(u + 'index.html') : bestaat(u) || bestaat(u + '.html'));
+}
+P.forEach((p) => {
+  const h = uit[p], url = F.SITE + F.adres(p);
+  if ((h.match(/<h1\b/g) || []).length !== 1) fouten.push(p + ': geen of meer dan één h1');
+  if (h.indexOf('<link rel="canonical" href="' + url + '">') < 0) fouten.push(p + ': canonical');
+  const t = /<title>([^<]+)<\/title>/.exec(h)[1], o = /<meta name="description" content="([^"]+)"/.exec(h)[1];
+  (titels[t] = titels[t] || []).push(p); (omschrijvingen[o] = omschrijvingen[o] || []).push(p);
+  if (o.replace(/&[^;]+;/g, "'").length > 160) fouten.push(p + ': omschrijving te lang');
+  if (/undefined|\[object|NaN|\[\[/.test(h.replace(/<script[\s\S]*?<\/script>/g, ''))) fouten.push(p + ': onaf stuk tekst');
+  try {
+    const g = JSON.parse(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(h)[1])['@graph'], kruim = g.find((x) => x['@type'] === 'BreadcrumbList');
+    if (kruim.itemListElement[kruim.itemListElement.length - 1].item !== url) fouten.push(p + ': kruimelpad eindigt ergens anders');
+    if (!p.endsWith('index.html') && !(g.find((x) => x['@type'] === 'FAQPage').mainEntity.length >= 2)) fouten.push(p + ': te weinig vragen');
+  } catch (e) { fouten.push(p + ': JSON-LD onleesbaar'); }
+  if (/href="(?!https?:|mailto:|data:image|\/|#)/.test(h)) fouten.push(p + ': relatieve link (werkt niet vanuit een submap)');
+  (h.match(/href="\/[^"]*"/g) || []).forEach((m) => { if (!doelBestaat(m.slice(6, -1))) dood.push(p + ' → ' + m.slice(6, -1)); });
+  if (/€\d/.test(h) && !/een indicatie, geen offerte/.test(h)) ids.push(p);
 });
-toets('één h1, canonical, titel, FAQ-gegevens en alleen links die bestaan', fouten.length === 0, fouten.slice(0, 5).join('; '));
+leeg('één h1, canonical, omschrijving, kruimelpad en vragen', fouten);
+leeg('geen dode interne links', dood);
+toets('  tegenproef: een dode link valt op', !doelBestaat('/lampje/bestaat-niet') && doelBestaat('/lampje/motorlampje'));
+leeg('elke titel is uniek', Object.values(titels).filter((x) => x.length > 1).map(String));
+leeg('elke omschrijving is uniek', Object.values(omschrijvingen).filter((x) => x.length > 1).map(String));
+leeg('elke pagina met een bedrag zegt dat het een indicatie is', ids);
+leeg('elke codetitel begint met de code', codes.filter((k) => !new RegExp('<title>' + k + ': ').test(uit[F.MAP + '/' + k + '.html'])));
 toets('de index noemt elke code', codes.every((k) => uit[F.MAP + '/index.html'].indexOf('href="/foutcode/' + k + '"') >= 0));
-toets('geen prijzen zonder uitleg: elke kostenregel zegt dat het een indicatie is',
-  codes.every((k) => !/€\d/.test(uit[F.MAP + '/' + k + '.html']) || /een indicatie, geen offerte/.test(uit[F.MAP + '/' + k + '.html'])));
 
-console.log('\n3. Escaping en opbouw');
-const kwaad = { desc: '<img src=x onerror=alert(1)>', body: '"</script><script>alert(2)</script>', sev: 'high', plan: { kost: [1, 2], wie: 'Garage', stappen: ['<b>stap</b>'] } };
-const h = F.codePagina('P0001', kwaad, { P0001: kwaad }, F.sjabloon(lees('consument.html')));
+console.log('\n3. De eigen teksten passen op de app');
+const alle = F.verbeterd(bron.codes, gids), ken = (id) => gids.lampjes.some((l) => l.id === id);
+leeg('elke code in teksten.js bestaat', [].concat(Object.keys(T.CORRECTIE), Object.keys(T.STOP), Object.keys(T.VERDIEPING), T.VEEL,
+  ...Object.values(T.LAMPJE).map((x) => x.codes), ...Object.values(T.KLACHT).map((x) => x.codes)).filter((k) => !bron.codes[k]));
+leeg('elk lampje en elke klacht bestaat in de app', Object.keys(T.LAMPJE).filter((x) => !ken(x)).concat(Object.keys(T.KLACHT).filter((x) => !gids.klachten[x])));
+leeg('elk onderdeel uit de app heeft symptomen', Object.keys(gids.kosten).filter((x) => !(T.SYMPTOMEN[x] || []).length));
+leeg('elk onderdeel heeft een kostenpagina, behalve de verzamelnamen', Object.keys(gids.kosten).filter((x) => !Gids.kostenPagina(x) && !['sensor', 'communicatie'].includes(x)));
+toets('geen bedragen in teksten.js: die komen uit de app', !/€|\beuro\b/.test(lees('tools/teksten.js')));
+toets('P2002 krijgt het roetfilterplan, niet dat van de inlaatkleppen', alle.P2002.onderdeel === 'roetfilter' && alle.P2002.plan.stappen[0] === alle.P2463.plan.stappen[0]);
+
+console.log('\n4. Veilig advies');
+leeg('een lampje met "niet doorrijden" zegt dat ook op zijn pagina', Object.keys(T.LAMPJE).filter((id) => gids.lampjes.find((l) => l.id === id).doorrijden === 'nee')
+  .filter((id) => !/fc-high"><b>Niet doorrijden</.test(uit['lampje/' + T.LAMPJE[id].slug + '.html'])));
+toets('olie, koelvloeistof en rem horen daarbij', ['olie', 'koelwater', 'rem'].every((id) => gids.lampjes.find((l) => l.id === id).doorrijden === 'nee'));
+leeg('codes in STOP zeggen "niet doorrijden"', Object.keys(T.STOP).filter((k) => !new RegExp('Doorrijden met ' + k + '\\? Niet doorrijden').test(uit[F.MAP + '/' + k + '.html'])));
+
+console.log('\n5. Escaping en opbouw');
+const kwaad = { desc: '<img src=x onerror=alert(1)>', body: '"</script><script>alert(2)</script>', sev: 'high', onderdeel: null, kost: [1, 2], plan: { wie: 'Garage', stappen: ['<b>stap</b>'] } };
+const h = F.codePagina('P0001', { P0001: kwaad }, gids, B.sjabloon(lees('consument.html')));
 toets('tekst uit de bron komt niet als HTML in de pagina', h.indexOf('<img src=x') < 0 && h.indexOf('<b>stap</b>') < 0 && (h.match(/<script/g) || []).length === 2, (h.match(/<script/g) || []).length + ' scripts');
+toets('een gidslink wordt een link, de rest niet', Gids.metLinks('<b> [[/foutcode/P0420|P0420]]') === '&lt;b&gt; <a href="/foutcode/P0420">P0420</a>' && Gids.metLinks('[[javascript:x|y]]').indexOf('<a') < 0);
 toets('P0420: generiek, emissieregeling', F.opbouw('P0420').generiek && /emissie/.test(F.opbouw('P0420').regels[2][1]));
 toets('P1234: fabrikantcode', !F.opbouw('P1234').generiek && /fabrikant/.test(F.opbouw('P1234').regels[1][1]));
 toets('U0100: netwerk', /Netwerk/.test(F.opbouw('U0100').regels[0][1]));
+toets('afkortingen worden uitgeschreven', F.gewoon('O2 sensor traag B1S1') === 'Lambdasonde traag (bank 1, sensor 1)' && F.gewoon('Cilinder 5 ontsteking gemist') === 'Cilinder 5 slaat over');
 
-console.log('\n4. De sitemap');
-const sm = uit['sitemap.xml'];
-['/', '/consument.html', '/zakelijk.html', '/pidlane-help.html', '/foutcode/', '/foutcode/P0420'].forEach((p) =>
-  toets('staat erin: ' + p, sm.indexOf('<loc>' + F.SITE + p + '</loc>') >= 0));
-toets('elke code één keer', codes.every((k) => sm.split('<loc>' + F.SITE + '/foutcode/' + k + '</loc>').length === 2));
+console.log('\n6. De sitemap');
+const sm = lees('sitemap.xml'), paden = P.map(F.adres);
+['/', '/consument.html', '/zakelijk.html', '/pidlane-help.html'].concat(paden).filter((p) => sm.split('<loc>' + F.SITE + p + '</loc>').length !== 2)
+  .forEach((p) => toets('precies één keer in de sitemap: ' + p, false));
+toets('niets anders dan bestaande pagina\'s', (sm.match(/<loc>/g) || []).length === paden.length + 4);
+const twee = F.sitemap(sm, paden, new Set(['/foutcode/P0420']), '2099-01-01');
+toets('alleen een gewijzigde pagina krijgt een nieuwe datum', (twee.match(/2099-01-01/g) || []).length === 1 && twee.indexOf('/foutcode/P0420</loc><lastmod>2099-01-01') > 0);
 toets('robots.txt wijst naar de sitemap', /Sitemap: https:\/\/pidlane\.nl\/sitemap\.xml/.test(lees('robots.txt')));
-toets('de site linkt naar /foutcode/ (index, particulier, zakelijk)', ['index.html', 'consument.html', 'zakelijk.html'].every((f) => lees(f).indexOf('href="/foutcode/">Foutcodes') >= 0));
+leeg('de site linkt naar alle vijf de onderdelen', ['index.html', 'consument.html', 'zakelijk.html'].filter((f) => !['foutcode', 'lampje', 'klacht', 'kosten', 'gids'].every((m) => lees(f).indexOf('href="/' + m + '/"') >= 0)));
 
 console.log('\n' + (fout ? fout + ' van ' + n + ' FOUT' : n + ' toetsen, allemaal goed'));
 process.exit(fout ? 1 : 0);
