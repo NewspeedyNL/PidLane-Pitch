@@ -22,9 +22,9 @@
 // /foutcode/p0420 → /foutcode/P0420 (GitHub Pages is hoofdlettergevoelig); een
 // code zonder pagina gaat naar de zoekpagina, die zegt wat er wél over te zeggen is.
 (function () {
-  var m = /^\/foutcode\/([pcbu][0-3][0-9a-f]{3})(\.html)?\/?$/i.exec(location.pathname);
+  var m = /^\/foutcode\/([pcbu][0-3o][0-9a-fo]{3})(\.html|[-:]?[0-9a-f]{2})?\/?$/i.exec(decodeURIComponent(location.pathname));
   if (!m) return;
-  var code = m[1].toUpperCase();
+  var code = m[1][0].toUpperCase() + m[1].slice(1).toUpperCase().replace(/O/g, '0');
   location.replace(m[1] !== code || m[2] || /\/$/.test(location.pathname) ? '/foutcode/' + code : '/foutcode/?q=' + code);
 })();
 </script>

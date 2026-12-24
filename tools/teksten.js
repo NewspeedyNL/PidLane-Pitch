@@ -11,6 +11,7 @@
 /* Waar het plan of onderdeel van de app niet bij de code past. plan: 'als:<code>'
    neemt het plan van een andere code over; null = geen plan. */
 const CORRECTIE = {
+  P0500: { plan: null }, // de app geeft hier het plan voor stationair toerental (gasklephuis)
   P2002: { plan: 'als:P2463', onderdeel: 'roetfilter' },          // roetfilter, app geeft het plan van de inlaatkleppen
   P0565: { plan: null, onderdeel: null }, P0566: { plan: null, onderdeel: null },   // cruisecontrol, app geeft het accuplan
   P0567: { plan: null, onderdeel: null }, P0568: { plan: null, onderdeel: null },
@@ -63,8 +64,29 @@ const SYMPTOMEN = {
   sensor: ['Motorlampje brandt, vaak zonder duidelijke klacht', 'Slechter starten of een hoger verbruik', 'Soms noodloop: de motor rekent dan met een vervangwaarde']
 };
 
-/* Extra uitleg bij veelvoorkomende codes. kop = in gewone taal, voor titel en h1. */
+/* Extra uitleg bij veelvoorkomende codes. kop = in gewone taal, voor titel en h1;
+   zonder kop blijft de titel zoals hij was. */
 const VERDIEPING = {
+  P0010: { uitleg: 'De motor kan de inlaatnokkenas verdraaien met een elektrisch bediende olieklep. P0010 gaat over de stroomkring van die klep: hij krijgt geen goede aansturing. Bij P0011 beweegt de nokkenas zelf verkeerd.', valkuil: 'Begin bij de stekker van de klep, want daar loopt geregeld olie in. Meet daarna de klep door. Een nieuwe distributieketting is bij alleen deze code zelden de eerste stap.' },
+  P0088: { uitleg: 'De druk in de brandstofrail is hoger dan de motorcomputer vraagt. De drukregelaar laat dan te weinig brandstof terugstromen, of de druksensor meet verkeerd.', valkuil: 'Laat de druk echt meten voordat er een pomp in gaat. Werk hier niet zelf aan de leidingen: bij diesels en direct ingespoten benzinemotoren staat er gevaarlijk hoge druk op.' },
+  P0134: { uitleg: 'De voorste lambdasonde geeft geen wisselend signaal. De sonde blijft koud, er zit een draadbreuk, of hij is versleten. De motor regelt het mengsel dan op een vaste waarde.', valkuil: 'Staat P0135 er ook bij, zoek dan eerst bij de verwarming van de sonde: een koude sonde geeft geen signaal. Zekering en stekker zijn sneller nagekeken dan de sonde vervangen.' },
+  P0136: { uitleg: 'Het gaat om de sonde ná de katalysator op bank 1. De motorcomputer vindt zijn signaal onbetrouwbaar. Deze sonde bewaakt vooral de katalysator, dus je merkt er rijdend meestal weinig van.', valkuil: 'Kijk eerst naar de kabel onder de auto: die hangt laag en lijdt onder pekel, steenslag en een hete uitlaat. Let er ook op dat je de goede sonde vervangt: sensor 2 is de achterste.' },
+  P0140: { uitleg: 'De achterste lambdasonde geeft geen signaal meer. Dat komt door een breuk in de kabel, een losse stekker of een versleten sonde.', valkuil: 'Staat P0141 er ook bij, dan werkt de verwarming van dezelfde sonde niet. Zoek dan eerst bij de zekering en de voeding.' },
+  P0183: { uitleg: 'De motorcomputer ziet bij de brandstoftemperatuursensor een te hoge spanning. Dat betekent meestal een onderbroken draad of een losse stekker, niet dat de brandstof te heet is.', valkuil: 'Is er net een brandstoffilter vervangen of aan de brandstofleiding gewerkt? Controleer dan eerst of de stekker weer goed vastzit.' },
+  P0201: { uitleg: 'De motorcomputer kan de injector van cilinder 1 niet goed aansturen. Het gaat om de stroomkring: de injector zelf, de stekker of de draad ernaartoe.', valkuil: 'Komt er tegelijk P0301 (cilinder 1 slaat over), dan is de injector de logische oorzaak en hoef je niet eerst bougies te vervangen.' },
+  P0270: { uitleg: 'De stroomkring van de injector van cilinder 4 geeft een te lage waarde. Vaak maakt een draad kortsluiting met massa of is de injector inwendig defect.', valkuil: 'Zoek op waar cilinder 4 zit: niet elk merk telt vanaf dezelfde kant. Na het vervangen van een injector moet zijn code bij veel diesels worden ingeleerd.' },
+  P0411: { uitleg: 'Vlak na een koude start blaast een pompje extra lucht in de uitlaat, zodat de katalysator snel warm wordt. De auto meet dat er te weinig of te veel lucht doorkomt.', valkuil: 'Luister bij een koude start: hoor je de pomp geen minuut zoemen, begin dan bij zekering en relais. Zit er water in de pomp, dan is de terugslagklep vaak de echte oorzaak.' },
+  P0450: { uitleg: 'De sensor die de druk in het benzinedampsysteem van de tank meet, geeft geen goed signaal. Het gaat dus om de sensor of zijn bedrading, en niet meteen om een lek.', valkuil: 'Een nieuwe tankdop lost deze code meestal niet op. Die hoort bij P0442 en P0455, de codes voor een lek.' },
+  P0452: { uitleg: 'De druksensor van het benzinedampsysteem geeft een te lage spanning. Dat wijst op kortsluiting met massa, een probleem in de voeding of een defecte sensor.', valkuil: 'Vervang niet meteen de tankdop. Laat eerst de stekker en de voedingsspanning van de sensor meten; die zit vaak bij de tank en heeft last van vocht.' },
+  P0453: { uitleg: 'De druksensor van het benzinedampsysteem geeft een te hoge spanning. Meestal is er een draad onderbroken, zit de stekker los of is de sensor defect.', valkuil: 'Is er net aan de tank of de brandstofpomp gewerkt? Kijk dan eerst of de stekker weer vastzit en of er geen slang geknikt is.' },
+  P0471: { uitleg: 'De druksensor in de uitlaat geeft wel een signaal, maar de waarde past niet bij het toerental en de belasting. Bij diesels gebruikt de auto die druk onder meer voor turbo, EGR of roetfilter.', valkuil: 'Het leidinkje of slangetje naar de sensor raakt verstopt met roet of scheurt. Maak dat eerst schoon of vervang het, anders komt de code met een nieuwe sensor gewoon terug.' },
+  P0500: { uitleg: 'De motorcomputer krijgt geen betrouwbare rijsnelheid. Op veel auto\'s komt die van de ABS-sensoren bij de wielen, op oudere auto\'s van een sensor op de versnellingsbak.', valkuil: 'Brandt het ABS-lampje ook? Lees dan eerst het ABS uit. Een kapotte wielsensor of vuile sensorring kan beide lampjes laten branden.' },
+  P0560: { uitleg: 'De motorcomputer ziet een voedingsspanning die niet klopt. Dat kan de accu of dynamo zijn, maar ook een slechte massa of een aansluiting die net los is geweest.', valkuil: 'Is de accu pas leeg geweest of vervangen? Wis de code dan één keer en kijk of hij terugkomt. Zo niet, dan was dat de oorzaak.' },
+  P0568: { uitleg: 'De cruisecontrol krijgt van de knop “instellen” geen goed signaal. De motor zelf heeft er geen last van; de cruisecontrol kan uitvallen.', valkuil: 'Bekijk eerst de hendel of de knoppen op het stuur. Werken de claxon of andere stuurknoppen ook niet, dan kan het contactspoel achter het stuur de oorzaak zijn. Daar zit de airbag bij: laat dat aan een garage over.' },
+  P0715: { uitleg: 'De automaat meet hoe snel de ingaande as draait. Dat signaal ontbreekt of klopt niet, waardoor de bak hard schakelt of in één versnelling blijft staan.', valkuil: 'Laat eerst de stekker op de bak bekijken op olie en corrosie. Bij sommige bakken zit de sensor in de regelunit zelf, en dan is een losse sensor niet te vervangen.' },
+  P0751: { uitleg: 'Schakelmagneet A stuurt de oliedruk voor het schakelen. De bak schakelt niet zoals gevraagd: de magneet klemt, de olie is vuil of er blijft een klep hangen.', valkuil: 'Laat het oliepeil en de kleur van de olie beoordelen voordat iemand de bak openmaakt. Bij verse, schone olie is de magneet of zijn bedrading waarschijnlijker.' },
+  P2101: { uitleg: 'De motor die de gasklep beweegt, doet niet wat de motorcomputer vraagt. De auto beperkt dan meestal het vermogen: de noodloop.', valkuil: 'Een vervuilde gasklep kan klemmen, en reinigen helpt dan soms. Duw de klep niet met je vinger open terwijl het contact aanstaat. Na reinigen of vervangen moet de gasklep vaak opnieuw worden ingeleerd.' },
+  P2135: { uitleg: 'In het gasklephuis zitten twee sensoren die elkaar controleren. Ze geven waarden die niet bij elkaar passen, en dan beperkt de auto voor de zekerheid het vermogen.', valkuil: 'Beweeg bij draaiende motor voorzichtig aan de stekker van het gasklephuis. Verandert het toerental of komt de code terug, dan zit het in de stekker of de kabel en niet in de klep.' },
   P0011: { kop: 'nokkenas staat te vroeg (inlaat, bank 1)', uitleg: 'De motor kan de inlaatnokkenas een paar graden verdraaien met oliedruk. Hij vroeg om een andere stand dan hij terugmeet: de nokkenas blijft te vroeg staan.', valkuil: 'Begin bij de olie. Een te laag peil, oude olie of de verkeerde viscositeit laat het magneetventiel hangen, en dat is veel goedkoper dan de versteller zelf.' },
   P0016: { kop: 'krukas en nokkenas lopen niet gelijk (bank 1)', uitleg: 'De krukas- en nokkenassensor geven signalen die niet meer bij elkaar passen. Dat kan een sensor zijn, maar ook een uitgerekte distributieketting of een versprongen riem.', valkuil: 'Ratelt de motor bij een koude start, rijd dan niet door. Springt de distributie over, dan raken kleppen en zuigers elkaar.' },
   P0087: { kop: 'brandstofdruk te laag', uitleg: 'De druk in de brandstofrail haalt de gevraagde waarde niet, meestal op het moment dat je flink gas geeft.', valkuil: 'Een verstopt brandstoffilter geeft precies dezelfde code als een versleten pomp. Vervang nooit een hogedrukpomp zonder dat het filter en de lagedrukkant zijn nagemeten.' },
@@ -102,6 +124,37 @@ const VERDIEPING = {
   P242F: { kop: 'roetfilter vol met as', uitleg: 'Roet verbrandt bij een regeneratie, as niet. Die as blijft achter en vult het filter in de loop van de jaren.', valkuil: 'Een lange rit op de snelweg helpt hier niet: daarmee verdwijnt roet, geen as. Het filter moet eruit om gereinigd of vervangen te worden.' },
   P2463: { kop: 'roetfilter te vol met roet', uitleg: 'Er zit meer roet in het filter dan de auto tijdens het rijden kan verbranden. Dat gebeurt vooral bij veel korte ritten.', valkuil: 'Zoek ook waarom het regenereren mislukt. Een kapotte thermostaat, een EGR-klep die hangt of een slechte sensor houdt het schoonbranden tegen.' },
   U0100: { kop: 'geen communicatie met de motorcomputer', uitleg: 'Andere regelapparaten in de auto krijgen geen antwoord van de motorcomputer. De oorzaak is vaak een voeding, massa of stekker, en soms een zwakke accu.', valkuil: 'Laat eerst de accuspanning en de zekeringen nakijken. Een motorcomputer is zelden echt kapot.' }
+};
+/* Merken waarmee mensen deze code in Google zoeken (Search Console, 24-12-2026), hier en daar aangevuld. Geen uitspraak over hoe vaak een merk de storing heeft. */
+const MERKEN = {
+  P0134: 'Opel, Ford, Volvo, Peugeot of Citroën',
+  P0136: 'Fiat, Opel, Suzuki, Peugeot, Citroën, Renault, Kia, Nissan of Mini',
+  P0141: 'Opel, Peugeot, Citroën, Toyota, Mazda, Daihatsu of Volkswagen',
+  P2101: 'Peugeot, Citroën, Volkswagen, Seat, Volvo, Kia, Suzuki of Mitsubishi',
+  P242F: 'Renault, Peugeot, Opel, Mercedes, Volvo of Toyota',
+  P0471: 'Renault, Volvo, Seat, Skoda of BMW',
+  P0568: 'Skoda, Seat of Volkswagen',
+  P0715: 'Fiat of Renault',
+  P0500: 'Peugeot of Renault',
+  P0562: 'Citroën, Peugeot of Volkswagen',
+  P0135: 'Renault, Peugeot of Opel',
+  P0560: 'Opel of Renault',
+  P2135: 'Opel, Peugeot of Volkswagen',
+  P0270: 'Peugeot, Renault of Opel',
+  P0472: 'Renault of Volvo',
+  P2196: 'Peugeot of Opel',
+  P0116: 'Opel of Fiat',
+  P0352: 'Volvo of Citroën',
+  P0380: 'Opel of Renault',
+  P0411: 'Skoda, Seat of Volkswagen',
+  P0441: 'Fiat of Volkswagen',
+  P0087: 'Volkswagen, Opel of Ford',
+  P0263: 'Opel of Renault',
+  P0444: 'Peugeot of Citroën',
+  P0183: 'Mercedes of Opel',
+  P2097: 'Volkswagen of Seat',
+  P0701: 'Nissan of Renault',
+  P0470: 'Peugeot of Renault',
 };
 const VEEL = ['P0420', 'P0171', 'P0300', 'P0301', 'P0299', 'P0401', 'P0128', 'P0101', 'P0455', 'P0016', 'P0087', 'P0340', 'P2002', 'P2463', 'P0562', 'P0700', 'P0135', 'P0507', 'U0100', 'P0430'];
 
@@ -253,6 +306,23 @@ const GIDS = {
     vragen: [['Is een foutcode wissen gevaarlijk?', 'Nee, de auto rijdt er niet anders door. Je raakt wel de gegevens kwijt die nodig zijn om de oorzaak te vinden, dus bewaar eerst de uitlezing.'], ['Hoe lang duurt het voor de zelftests weer klaar zijn?', 'Dat verschilt per auto. Reken op meerdere ritten verspreid over een paar dagen, met een koude start, stadsverkeer en een stuk snelweg.']],
     bronnen: [], ook: ['/foutcode/', '/gids/motorlampje-apk', '/gids/auto-zelf-uitlezen', '/lampje/motorlampje'] },
 
+  'foutcode-toevoeging': { titel: 'Foutcode met extra cijfers, zoals P0134-5E of P242F-97', kort: 'Foutcode met extra cijfers', h1: 'Foutcode met extra cijfers of letters', oms: 'Staat er P0134-5E, P0136-00 of P242F97 in je uitlezing? Wat de laatste twee tekens van een foutcode betekenen, met een lijst van veelgebruikte toevoegingen.',
+    lead: 'Een foutcode heeft vijf tekens, zoals P0134. Zie je er nog twee achter, zoals P0134-5E of P242F97, dan zegt dat extra stukje hoe het onderdeel de fout in ging.',
+    blok: [
+      ['h', 'Zo lees je de code'],
+      ['ul', ['De eerste vijf tekens zijn de foutcode zelf. Die zoek je op in de [[/foutcode/|lijst met foutcodes]]', 'De laatste twee tekens zijn de toevoeging, ook wel het fouttype', 'Uitleesapps schrijven het verschillend: P0136-00, P0136:00 en P013600 zijn dezelfde melding', 'DTC betekent gewoon foutcode, van het Engelse diagnostic trouble code']],
+      ['h', 'Veelgebruikte toevoegingen'],
+      ['p', 'Veel merken gebruiken de internationale lijst. Daarin staat onder meer:'],
+      ['ul', ['00: geen verdere informatie', '11: kortsluiting naar massa', '12: kortsluiting naar de plus', '13: onderbroken stroomkring, zoals een draadbreuk of losse stekker', '14: kortsluiting naar massa of onderbroken', '15: kortsluiting naar de plus of onderbroken', '16: spanning te laag', '17: spanning te hoog', '1C: spanning buiten het toegestane bereik', '29: signaal ongeldig', '31: geen signaal', '49: inwendige elektronische fout', '62: twee signalen komen niet overeen', '64: het signaal is niet geloofwaardig', '96: inwendig defect van het onderdeel', '97: werking belemmerd of verstopt, bekend van [[/foutcode/P242F|P242F bij een vol roetfilter]]']],
+      ['h', 'Niet elk merk gebruikt deze lijst'],
+      ['p', 'Sommige merken hebben een eigen lijst. Zo zie je bij Opel toevoegingen als 5E, 52 en 0A die niet in het rijtje hierboven staan. De eerste vijf tekens blijven dan wel gewoon geldig; voor het laatste stukje heb je de merkgegevens nodig.'],
+      ['h', 'Wat heb je eraan?'],
+      ['p', 'Het scheelt zoekwerk. Bij 13 begin je bij de stekker en de kabel, bij 96 is het onderdeel zelf verdacht. Geef de code dus altijd compleet door aan de garage.'],
+      ['p', 'Let ook op de letter O. Foutcodes gebruiken het cijfer nul: PO134 bestaat niet, P0134 wel.']
+    ],
+    vragen: [['Wat betekent 00 achter een foutcode?', 'Dat er geen extra informatie over het soort fout is. P0136-00 is dus gewoon P0136.'], ['Is P0134-5E een andere storing dan P0134?', 'Nee, het is dezelfde foutcode. De toevoeging geeft extra informatie en verschilt soms per merk.']],
+    bronnen: [['https://gearsmagazine.com/magazine/where-did-those-extra-numbers-come-from-a-look-at-7-digit-dtc-diagnosis/', 'Gears Magazine: 7 digit DTC diagnosis'], ['https://saemobilus.sae.org/standards/j2012da_202510-digital-annex-diagnostic-trouble-code-definitions-failure-type-byte-definitions', 'SAE J2012DA: officiële lijst (betaald)']],
+    ook: ['/foutcode/', '/gids/auto-zelf-uitlezen', '/gids/foutcode-wissen', '/foutcode/P242F'] },
   'auto-zelf-uitlezen': { titel: 'Auto zelf uitlezen met je telefoon: dit heb je nodig', kort: 'Auto zelf uitlezen', h1: 'Auto zelf uitlezen met je telefoon', oms: 'Lees je auto zelf uit met een OBD2-adapter en een app: welke adapter, waar de aansluiting zit, stap voor stap, en wat je er niet mee ziet.',
     lead: 'Met een OBD2-adapter en een app op je telefoon lees je in een paar minuten de foutcodes van je auto uit. Je hoeft er niets voor open te schroeven.',
     blok: [
@@ -318,4 +388,4 @@ const KOSTEN = {
 /* Verdenking uit het onderzoek van de app → kostenpagina. */
 const VERDENKING_KOSTEN = { valselucht: 'vacuumlek', maf: 'luchtmassameter', brandstofdruk: 'brandstofpomp', injector: 'injector', misfire: 'bobine-bougies', lambda: 'lambdasonde', kat: 'katalysator', thermostaat: 'thermostaat', koeling: 'koelventilator', accu: 'accu', laad: 'dynamo', turbo: 'turbo', egr: 'egr-klep', dpf: 'roetfilter', distributie: 'distributieketting' };
 
-module.exports = { CORRECTIE, STOP, SYMPTOMEN, VERDIEPING, VEEL, LAMPJE, KLACHT, GIDS, KOSTEN, VERDENKING_KOSTEN, APKBRON };
+module.exports = { MERKEN, CORRECTIE, STOP, SYMPTOMEN, VERDIEPING, VEEL, LAMPJE, KLACHT, GIDS, KOSTEN, VERDENKING_KOSTEN, APKBRON };
