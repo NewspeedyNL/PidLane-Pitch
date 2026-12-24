@@ -329,7 +329,7 @@ const GIDS = {
       ['h', 'Wat heb je nodig?'],
       ['ul', ['Een auto met OBD2. In Europa geldt dat voor nieuwe benzineauto\'s sinds 2001 en diesels sinds 2004', 'Een OBD2-adapter met Bluetooth', 'Een telefoon met een uitleesapp. PidLane werkt op Android; op een computer kan het in Chrome']],
       ['h', 'Welke OBD2-adapter kies je?'],
-      ['p', 'De goedkoopste adapters zijn vaak kopieën die traag zijn of een deel van de opdrachten niet kennen. Voor foutcodes werkt dat soms, voor live meten is het frustrerend. PidLane is onder meer getest met:'],
+      ['p', 'De goedkoopste adapters zijn vaak kopieën die traag zijn of een deel van de opdrachten niet kennen. Voor foutcodes werkt dat soms, voor live meten is het frustrerend. Een slechte kopie kan zelfs de communicatie in de auto verstoren, waardoor er ineens meerdere lampjes gaan branden. PidLane is onder meer getest met:'],
       ['ul', ['Vgate iCar Pro BT 3.0: betaalbaar en prima voor foutcodes, wat trager bij live meten', 'Vgate vLinker MC+: sneller, goede prijs-kwaliteitverhouding', 'OBDLink MX+: de snelste en stabielste van de drie, en de duurste']],
       ['p', 'Let op de soort Bluetooth. PidLane gebruikt Bluetooth Classic. Een adapter die alleen Bluetooth Low Energy (BLE) heeft, werkt niet in de webversie.'],
       ['h', 'Stap voor stap'],
@@ -338,7 +338,7 @@ const GIDS = {
       ['p', 'De OBD2-norm gaat over de motor en de uitstoot. Airbag, ABS en comfortfuncties zitten in aparte regelapparaten, die vaak alleen met merkgerichte apparatuur te lezen zijn. En een foutcode wijst een systeem aan, geen onderdeel: hij zegt waar je moet zoeken.'],
       ['h', 'Laat de adapter niet altijd zitten'],
       ['p', 'Een adapter gebruikt ook stroom als de auto uitstaat, en een onbeveiligde Bluetooth-adapter is door anderen te vinden. Haal hem eruit als je klaar bent.']],
-    vragen: [['Kan uitlezen kwaad voor mijn auto?', 'Uitlezen is alleen lezen en verandert niets. Wissen is de enige actie die iets aanpast: die gooit de opgeslagen codes weg.'], ['Kan ik een elektrische auto uitlezen?', 'Beperkt. Elektrische auto\'s hoeven niet aan dezelfde OBD-uitstootregels te voldoen, dus wat je ziet verschilt sterk per merk.']],
+    vragen: [['Kan uitlezen kwaad voor mijn auto?', 'Met een goede adapter niet: uitlezen verandert niets, alleen wissen gooit de opgeslagen codes weg. Een slechte adapter kan wel storing geven. Probeer een nieuwe adapter daarom eerst als je stilstaat. Gaan er lampjes branden, haal hem er dan uit en gebruik hem niet meer.'], ['Kan ik een elektrische auto uitlezen?', 'Beperkt. Elektrische auto\'s hoeven niet aan dezelfde OBD-uitstootregels te voldoen, dus wat je ziet verschilt sterk per merk.']],
     bronnen: [['/pidlane-help.html', 'Handleiding van PidLane, met de geteste adapters'], ['https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:31998L0069', 'Richtlijn 98/69/EG: invoering van OBD in Europa']], ook: ['/foutcode/', '/gids/foutcode-wissen', '/gids/tweedehands-auto-uitlezen', '/lampje/'] },
 
   'tweedehands-auto-uitlezen': { titel: 'Tweedehands auto uitlezen vóór de koop: hier let je op', kort: 'Tweedehands auto uitlezen', h1: 'Tweedehands auto uitlezen vóór de koop', oms: 'Lees een occasion uit voordat je koopt. Zo zie je verborgen storingen en of er net foutcodes zijn gewist. Met checklist voor bij de verkoper.',
