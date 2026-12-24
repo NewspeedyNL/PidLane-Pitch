@@ -77,7 +77,7 @@ toets('de index noemt elke code', codes.every((k) => uit[F.MAP + '/index.html'].
 
 console.log('\n3. De eigen teksten passen op de app');
 const alle = F.verbeterd(bron.codes, gids), ken = (id) => gids.lampjes.some((l) => l.id === id);
-leeg('elke code in teksten.js bestaat', [].concat(Object.keys(T.CORRECTIE), Object.keys(T.STOP), Object.keys(T.VERDIEPING), T.VEEL,
+leeg('elke code in teksten.js bestaat', [].concat(Object.keys(T.CORRECTIE), Object.keys(T.STOP), Object.keys(T.VERDIEPING), Object.keys(T.MERKEN), T.VEEL,
   ...Object.values(T.LAMPJE).map((x) => x.codes), ...Object.values(T.KLACHT).map((x) => x.codes)).filter((k) => !bron.codes[k]));
 leeg('elk lampje en elke klacht bestaat in de app', Object.keys(T.LAMPJE).filter((x) => !ken(x)).concat(Object.keys(T.KLACHT).filter((x) => !gids.klachten[x])));
 leeg('elk onderdeel uit de app heeft symptomen', Object.keys(gids.kosten).filter((x) => !(T.SYMPTOMEN[x] || []).length));
@@ -101,7 +101,15 @@ toets('P1234: fabrikantcode', !F.opbouw('P1234').generiek && /fabrikant/.test(F.
 toets('U0100: netwerk', /Netwerk/.test(F.opbouw('U0100').regels[0][1]));
 toets('afkortingen worden uitgeschreven', F.gewoon('O2 sensor traag B1S1') === 'Lambdasonde traag (bank 1, sensor 1)' && F.gewoon('Cilinder 5 ontsteking gemist') === 'Cilinder 5 slaat over');
 
-console.log('\n6. De sitemap');
+console.log('\n6. Codes met een toevoeging of een letter O');
+const kale = new Function('return ' + /function kaleCode\(q\) \{[\s\S]*?\n  \}/.exec(lees('pl.js'))[0])();
+const gevallen = { 'P0134-5E': 'P0134', 'p242f97': 'P242F', 'PO321': 'P0321', 'P0136:00': 'P0136', 'P0420': 'P0420', 'turbo': 'TURBO', 'P042': 'P042' };
+leeg('de zoekbalk haalt de code eruit', Object.keys(gevallen).filter((k) => kale(k) !== gevallen[k]).map((k) => k + ' → ' + kale(k)));
+const spring = (pad) => { let naar = null; new Function('location', /<script>([\s\S]*?)<\/script>\s*<\/body>/.exec(lees('404.html'))[1])({ pathname: pad, replace: (u) => { naar = u; } }); return naar; };
+const paden404 = { '/foutcode/p0420': '/foutcode/P0420', '/foutcode/P0134-5E': '/foutcode/P0134', '/foutcode/PO134': '/foutcode/P0134', '/foutcode/P1351': '/foutcode/?q=P1351', '/iets': null };
+leeg('de 404-pagina stuurt goed door, zonder lus', Object.keys(paden404).filter((k) => spring(k) !== paden404[k]).map((k) => k + ' → ' + spring(k)));
+
+console.log('\n7. De sitemap');
 const sm = lees('sitemap.xml'), paden = P.map(F.adres);
 ['/', '/consument.html', '/zakelijk.html', '/pidlane-help.html'].concat(paden).filter((p) => sm.split('<loc>' + F.SITE + p + '</loc>').length !== 2)
   .forEach((p) => toets('precies één keer in de sitemap: ' + p, false));

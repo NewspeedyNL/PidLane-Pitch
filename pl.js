@@ -290,8 +290,13 @@ const HL = (function () {
   const rij = $$('a', alles).map(a => ({ a, code: $('b', a).textContent, tekst: a.textContent.toLowerCase() }));
   const SYSTEEM = { P: 'de motor of versnellingsbak', C: 'het onderstel (remmen, ABS, stuur)', B: 'de carrosserie (airbag, comfort, verlichting)', U: 'de communicatie tussen regelapparaten' };
   function p(tekst) { const x = document.createElement('p'); x.textContent = tekst; return x; }
+  // "PO134", "P0134-5E" en "P242F97" → de vijf tekens van de foutcode zelf
+  function kaleCode(q) {
+    const c = q.toUpperCase().replace(/[^A-Z0-9]/g, ''), m = /^([PCBU])([0-3O][0-9A-FO]{3})([0-9A-F]{2})?$/.exec(c);
+    return m ? m[1] + m[2].replace(/O/g, '0') : c;
+  }
   function zoek(ga) {
-    const q = inp.value.trim(), code = q.toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const q = inp.value.trim(), code = kaleCode(q);
     uit.replaceChildren(); if (q.length < 2) return;
     const raak = rij.find(r => r.code === code);
     if (raak && ga) { location.href = raak.a.getAttribute('href'); return; }

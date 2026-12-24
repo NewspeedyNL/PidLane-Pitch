@@ -79,7 +79,7 @@ const GEWOON = [
 function gewoon(desc) {
   return B.hoofdletter(GEWOON.reduce((s, r) => s.replace(r[0], r[1]), String(desc)));
 }
-function kopVan(code, r) { return T.VERDIEPING[code] ? B.hoofdletter(T.VERDIEPING[code].kop) : gewoon(r.desc); }
+function kopVan(code, r) { const v = T.VERDIEPING[code]; return v && v.kop ? B.hoofdletter(T.VERDIEPING[code].kop) : gewoon(r.desc); }
 
 /* Voert de appmodules uit en geeft { codes: {...}, gids: {...} }. bronnen: [[naam, broncode]..]. */
 function uittreksel(bronnen, datum) {
@@ -171,6 +171,7 @@ function codePagina(code, alle, gids, s) {
   if (code[0] === 'P' && !lampjes.includes('motor')) lampjes.unshift('motor');
   const door = lampjes.map((id) => ['/lampje/' + T.LAMPJE[id].slug, '', T.LAMPJE[id].h1]).concat(kl);
   if (door.length) h += B.h2('Lampjes en klachten die hierbij passen') + B.linklijst(door);
+  if (ob.generiek) h += B.h2(code + ' per merk') + '    <p class="fc-tekst">' + esc(T.MERKEN[code] ? 'Of je nu een ' + T.MERKEN[code] + ' hebt: ' + code + ' betekent op elk merk hetzelfde.' : code + ' betekent op elk merk hetzelfde.') + ' Waar het onderdeel zit en wat het kost, verschilt wel. Staan er nog twee tekens achter, zoals ' + esc(code) + '-00? Lees dan <a href="/gids/foutcode-toevoeging">wat die toevoeging betekent</a>.</p>\n';
   h += B.h2('Zo is ' + code + ' opgebouwd') + B.feiten(ob.regels.concat([['Technische naam', r.desc]]));
   h += B.cta();
   const verwant = verwantVan(code, alle);
@@ -181,9 +182,9 @@ function codePagina(code, alle, gids, s) {
 
 function indexPagina(alle, s) {
   const n = Object.keys(alle).length, link = (k) => ['/' + MAP + '/' + k, k, kopVan(k, alle[k])];
-  let h = B.begin({ titel: 'Foutcode auto opzoeken: betekenis en kosten | PidLane', beschrijving: 'Zoek je foutcode op, zoals P0420 of P0171. ' + n + ' OBD2-foutcodes in gewone taal: wat hij betekent, of je mag doorrijden, wat je zelf doet en wat het kost.', url: SITE + '/' + MAP + '/', pad: [['/', 'PidLane'], ['/' + MAP + '/', 'Foutcodes']] }, s);
-  h += '    <p class="kick"><b>Foutcodes</b> uitleg in gewone taal</p>\n    <h1 class="d2 fc-h1">Foutcode <i>opzoeken</i></h1>\n';
-  h += '    <p class="lead">Brandt het motorlampje? Dan staat er een code in de motorcomputer. Typ de code, of een woord zoals <b>turbo</b> of <b>katalysator</b>.</p>\n';
+  let h = B.begin({ titel: 'OBD2-foutcodes: lijst met betekenis in het Nederlands', beschrijving: 'Zoek je foutcode op, zoals P0420 of P0171. ' + n + ' OBD2-foutcodes in gewone taal: wat hij betekent, of je mag doorrijden, wat je zelf doet en wat het kost.', url: SITE + '/' + MAP + '/', pad: [['/', 'PidLane'], ['/' + MAP + '/', 'Foutcodes']] }, s);
+  h += '    <p class="kick"><b>Foutcodes</b> uitleg in gewone taal</p>\n    <h1 class="d2 fc-h1">Foutcodes <i>opzoeken</i></h1>\n';
+  h += '    <p class="lead">Brandt het motorlampje? Dan staat er een code in de motorcomputer. Typ de code, of een woord zoals <b>turbo</b> of <b>katalysator</b>. Of blader door de lijst met alle ' + n + ' OBD2-foutcodes in het Nederlands.</p>\n';
   h += '    <form class="fc-zoek" id="fc-zoek" role="search"><label for="fc-c" class="sr">Foutcode of onderdeel</label><input id="fc-c" name="c" maxlength="30" placeholder="bijv. P0420" spellcheck="false" autocomplete="off"><button class="btn btn-p" type="submit">Zoek <span class="ar">→</span></button></form>\n    <div class="fc-uit" id="fc-uit" aria-live="polite"></div>\n';
   h += B.h2('Veelvoorkomende foutcodes') + B.linklijst(T.VEEL.filter((k) => alle[k]).map(link));
   h += B.h2('Geen code, wel een probleem?') + B.linklijst([['/lampje/', '', 'Welk lampje brandt er?'], ['/klacht/', '', 'Wat merk je aan de auto?'], ['/kosten/', '', 'Wat kost de reparatie?'], ['/gids/auto-zelf-uitlezen', '', 'Zelf de foutcode uitlezen']]);
