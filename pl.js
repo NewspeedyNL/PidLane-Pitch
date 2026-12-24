@@ -279,3 +279,35 @@ const HL = (function () {
   const io = new IntersectionObserver(es => { vis = es.some(e => e.isIntersecting); if (vis && !raf) raf = requestAnimationFrame(f); });
   [h, g].filter(Boolean).forEach(e => io.observe(e));
 })();
+
+// ── Foutcode zoeken (24-12-2026) ──
+// Op /foutcode/ zoekt hij in de lijst op de pagina: op code en op woord. Op
+// andere pagina's (de homepage) stuurt hij door naar /foutcode/?q=….
+(function () {
+  const f = $('#fc-zoek'); if (!f) return;
+  const inp = f.elements.c, uit = $('#fc-uit'), alles = $('#fc-alles');
+  if (!alles) { f.addEventListener('submit', e => { e.preventDefault(); const q = inp.value.trim(); location.href = '/foutcode/' + (q ? '?q=' + encodeURIComponent(q) : ''); }); return; }
+  const rij = $$('a', alles).map(a => ({ a, code: $('b', a).textContent, tekst: a.textContent.toLowerCase() }));
+  const SYSTEEM = { P: 'de motor of versnellingsbak', C: 'het onderstel (remmen, ABS, stuur)', B: 'de carrosserie (airbag, comfort, verlichting)', U: 'de communicatie tussen regelapparaten' };
+  function p(tekst) { const x = document.createElement('p'); x.textContent = tekst; return x; }
+  function zoek(ga) {
+    const q = inp.value.trim(), code = q.toUpperCase().replace(/[^A-Z0-9]/g, '');
+    uit.replaceChildren(); if (q.length < 2) return;
+    const raak = rij.find(r => r.code === code);
+    if (raak && ga) { location.href = raak.a.getAttribute('href'); return; }
+    const w = q.toLowerCase().split(/\s+/);
+    const ts = rij.filter(r => r.code.startsWith(code) || w.every(x => r.tekst.includes(x)));
+    if (ts.length) {
+      const ul = document.createElement('ul'); ul.className = 'fc-lijst';
+      ts.slice(0, 24).forEach(r => { const li = document.createElement('li'); li.append(r.a.cloneNode(true)); ul.append(li); });
+      uit.append(p(ts.length + (ts.length === 1 ? ' foutcode gevonden' : ' foutcodes gevonden') + (ts.length > 24 ? ', de eerste 24:' : ':')), ul);
+    } else if (/^[PCBU][0-3][0-9A-F]{3}$/.test(code)) {
+      const merk = code[1] === '1' || code[1] === '3';
+      uit.append(p(code + ' staat nog niet in deze lijst. De code gaat over ' + SYSTEEM[code[0]] + '. ' + (merk ? 'Het tweede teken wijst op een fabrikantcode: de betekenis verschilt per merk, dus zoek hem samen met je automerk.' : 'De PidLane-app geeft uitleg bij de code op basis van jouw auto.')));
+    } else uit.append(p('Niets gevonden. Een foutcode is een letter met vier tekens, zoals P0420. Je kunt ook zoeken op een woord, zoals turbo of lambdasonde.'));
+  }
+  inp.addEventListener('input', () => zoek(false));
+  f.addEventListener('submit', e => { e.preventDefault(); zoek(true); });
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) { inp.value = q.slice(0, 30); zoek(true); }
+})();

@@ -1,6 +1,6 @@
 # Tests van de website. Draait op elke PR en push naar main.
-# tools/test-foutcodes.js: kloppen de foutcodepagina's (/foutcode/) met
-# foutcode/bron.json, en zijn ze veilig en vindbaar opgebouwd?
+# tools/test-foutcodes.js: kloppen de zoekpagina's (/foutcode/, /lampje/,
+# /kosten/, /klacht/, /gids/) met hun bron, en zijn ze veilig en vindbaar?
 name: Tests
 on:
   pull_request:
@@ -15,5 +15,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --check tools/foutcodes.js
+      - run: for f in tools/*.js pl.js; do node --check "$f"; done
       - run: node tools/test-foutcodes.js

@@ -16,7 +16,17 @@
   <p class="kick" style="justify-content:center"><b>404</b> · NO DATA</p>
   <h1 class="d1" style="margin-top:20px">404</h1>
   <p>Deze pagina bestaat niet (meer). De motor draait gelukkig nog.</p>
-  <div class="cta" style="justify-content:center"><a class="btn btn-p" href="/">Naar pidlane.nl <span class="ar">→</span></a><a class="btn btn-l" href="/pidlane-help.html">Handleiding</a></div>
+  <div class="cta" style="justify-content:center"><a class="btn btn-p" href="/">Naar pidlane.nl <span class="ar">→</span></a><a class="btn btn-l" href="/foutcode/">Foutcode opzoeken</a><a class="btn btn-l" href="/pidlane-help.html">Handleiding</a></div>
 </div></main>
+<script>
+// /foutcode/p0420 → /foutcode/P0420 (GitHub Pages is hoofdlettergevoelig); een
+// code zonder pagina gaat naar de zoekpagina, die zegt wat er wél over te zeggen is.
+(function () {
+  var m = /^\/foutcode\/([pcbu][0-3][0-9a-f]{3})(\.html)?\/?$/i.exec(location.pathname);
+  if (!m) return;
+  var code = m[1].toUpperCase();
+  location.replace(m[1] !== code || m[2] || /\/$/.test(location.pathname) ? '/foutcode/' + code : '/foutcode/?q=' + code);
+})();
+</script>
 </body>
 </html>
