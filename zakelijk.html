@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PidLane voor autobedrijven — Weet wat u koopt, vóór u tekent</title>
 <meta name="description" content="PidLane leest elke occasion uit via de OBD2-poort en maakt er in 4 minuten een koopadvies van: kopen, onderhandelen of afzien. Met RDW-kentekencheck, tellerplausibiliteit, PDF-rapport en live meekijken op afstand.">
-<meta name="theme-color" content="#07080a">
+<meta name="theme-color" content="#0a1631">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:url" content="https://pidlane.nl/zakelijk.html">
@@ -20,7 +20,7 @@
 <meta name="twitter:description" content="OBD2-inkoopcontrole voor autobedrijven. Koopadvies in 4 minuten, live meekijken op afstand.">
 <meta name="twitter:image" content="https://pidlane.nl/og-image.png">
 <link rel="canonical" href="https://pidlane.nl/zakelijk.html">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%231fd189'/%3E%3Cstop offset='1' stop-color='%234fd6f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2307090d'/%3E%3Crect x='10' y='14' width='44' height='28' rx='9' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M16 28h9l4-8 6 15 4-7h9' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%231fd189'/%3E%3Cstop offset='1' stop-color='%234fd6f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230a1631'/%3E%3Crect x='10' y='14' width='44' height='28' rx='9' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M16 28h9l4-8 6 15 4-7h9' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -131,17 +131,16 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/letters/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="/pl.css">
 </head>
 <body>
 <a class="sr" href="#main">Naar de inhoud</a>
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="/" aria-label="PidLane, naar de homepage"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="34" rx="10" fill="none" stroke="#1fd189" stroke-width="4.5"/><path d="M14 30h10l4.5-9 7 17 4.5-8h10" fill="none" stroke="#ecebe6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg> PidLane</a>
-    <nav class="nav-l" aria-label="Hoofdmenu"><a href="/">Home</a><a href="/#hyperlane">Hyperlane</a><a href="consument.html">Particulier</a><a href="zakelijk.html" aria-current="page">Autobedrijf</a><a href="/foutcode/">Foutcodes</a><a href="pidlane-help.html">Handleiding</a></nav>
+    <a class="logo" href="/" aria-label="PidLane, naar de homepage"><img src="/img/icoon.webp" width="36" height="36" alt=""><span>Pid<span>Lane</span></span></a>
+    <nav class="nav-l" aria-label="Hoofdmenu"><a href="/">Home</a><a href="/#app">De app</a><a href="/#hyperlane">Hyperlane</a><a href="consument.html">Particulier</a><a href="zakelijk.html" aria-current="page">Autobedrijf</a><a href="/foutcode/">Foutcodes</a></nav>
     <a class="btn btn-p" href="#demo">Plan een demo</a>
     <button class="burg" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
   </div>
@@ -149,6 +148,11 @@
 
 <main id="main">
 <section class="sub">
+  <div class="weg" data-weg aria-hidden="true">
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/donker-staand.webp"><img src="/img/weg/donker-breed.webp" alt="" width="1920" height="1080"></picture>
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/licht-staand.webp"><img class="weg-l" src="/img/weg/licht-breed.webp" alt="" width="1920" height="1080"></picture>
+    <canvas></canvas>
+  </div>
   <div class="wrap sub-g">
     <div>
       <p class="kick rv"><b>OBD2</b> inkoopcontrole voor autobedrijven</p>
@@ -158,7 +162,7 @@
         <a class="btn btn-p" href="#demo">Plan een demo op uw terrein <span class="ar">→</span></a>
         <a class="btn btn-l" href="https://wa.me/31619071392" target="_blank" rel="noopener">WhatsApp ons</a>
       </div>
-      <div class="status rv"><span>Live meekijken op afstand</span><span>Elke gangbare OBD2-adapter</span><span>Demo binnen 48 uur</span></div>
+      <div class="status rv"><span>Live meekijken op afstand</span><span>Bluetooth-adapter van een paar tientjes</span><span>Demo binnen 48 uur</span></div>
     </div>
     <div class="scan rv" aria-label="Voorbeeld van een inkoopcontrole">
       <div class="scan-h"><span><b>●</b> RDW · kenteken herkend</span><span>werkplaats kijkt mee · <b>live</b></span></div>
@@ -192,7 +196,7 @@
 
 <section class="sec" id="werkwijze">
   <div class="wrap">
-    <p class="kick rv"><b>01</b> Zo werkt het</p>
+    <p class="kick rv">Zo werkt het</p>
     <div class="sec-h">
       <h2 class="d2 rv">Drie stappen. <i>Geen installatie, geen cursus.</i></h2>
       <p class="lead rv">Een app op een gewone Android-telefoon of -tablet, plus een OBD2-adapter van een paar tientjes. Iedereen op de zaak kan het na één keer voordoen.</p>
@@ -207,7 +211,7 @@
 
 <section class="sec ink2" id="meekijken">
   <div class="wrap">
-    <p class="kick rv"><b>02</b> Meekijken op afstand</p>
+    <p class="kick rv">Meekijken op afstand</p>
     <div class="sec-h">
       <h2 class="d2 rv">Uw inkoper staat bij de auto. <i>Uw beste monteur kijkt mee.</i></h2>
       <p class="lead rv">De auto staat bij een particulier in Breda, uw specialist zit in de werkplaats. Met één code ziet hij live dezelfde meters, vraagt hij zelf de foutcodes op en zet hij de sensoren aan die hij wil zien. Het oordeel valt samen, vóór er een bod ligt.</p>
@@ -222,7 +226,7 @@
           <div><small>Code</small><b style="font-size:20px">482 913 0275</b></div>
         </div>
       </div>
-      <div class="link"><svg viewBox="0 0 120 24" aria-hidden="true"><line x1="4" y1="12" x2="116" y2="12" stroke="rgba(236,235,230,.3)" stroke-dasharray="2 6"/><circle cx="60" cy="12" r="4" fill="#00ffd7"/></svg><span>alleen lezen<br><b>beveiligd</b></span></div>
+      <div class="link"><svg viewBox="0 0 120 24" aria-hidden="true"><line x1="4" y1="12" x2="116" y2="12" stroke="rgba(255,255,255,.3)" stroke-dasharray="2 6"/><circle cx="60" cy="12" r="4" fill="#5fdc9b"/></svg><span>alleen lezen<br><b>beveiligd</b></span></div>
       <div class="scr">
         <div class="scr-h"><span><b>Werkplaats</b> · meekijken</span><span>sessie 4 uur</span></div>
         <div class="scr-v" data-rm-m>
@@ -234,10 +238,10 @@
       </div>
     </div>
     <div class="vier">
-      <div class="rv"><span class="mono">01</span><h4>Code of QR delen</h4><p>De inkoper start het delen. Binnen seconden is de meekijker verbonden.</p></div>
-      <div class="rv"><span class="mono">02</span><h4>Live dezelfde meters</h4><p>Toerental, temperaturen, trims: wat de auto nú doet, op het eigen scherm. Zonder eigen adapter.</p></div>
-      <div class="rv"><span class="mono">03</span><h4>De meekijker stuurt mee</h4><p>Hij vraagt zelf de foutcodes op en zet extra sensoren aan. Die verschijnen meteen ook bij de auto.</p></div>
-      <div class="rv"><span class="mono">04</span><h4>Veilig by design</h4><p>Alleen kijken. Foutcodes wissen kan nooit op afstand, alleen door wie bij de auto staat.</p></div>
+      <div class="rv"><h4>Code of QR delen</h4><p>De inkoper start het delen. Binnen seconden is de meekijker verbonden.</p></div>
+      <div class="rv"><h4>Live dezelfde meters</h4><p>Toerental, temperaturen, trims: wat de auto nú doet, op het eigen scherm. Zonder eigen adapter.</p></div>
+      <div class="rv"><h4>De meekijker stuurt mee</h4><p>Hij vraagt zelf de foutcodes op en zet extra sensoren aan. Die verschijnen meteen ook bij de auto.</p></div>
+      <div class="rv"><h4>Veilig by design</h4><p>Alleen kijken. Foutcodes wissen kan nooit op afstand, alleen door wie bij de auto staat.</p></div>
     </div>
     <div class="status rv"><span>Inkoop bij een particulier</span><span>Inruil aan de balie</span><span>Tweede mening van een collega-vestiging</span><span>Meerdere mensen tegelijk</span><span>Import en veilingauto's</span></div>
   </div>
@@ -245,24 +249,24 @@
 
 <section class="sec paper" id="verzwijgt">
   <div class="wrap">
-    <p class="kick rv"><b>03</b> Waarom</p>
+    <p class="kick rv">Waarom</p>
     <div class="sec-h">
       <h2 class="d2 rv">Strak in de lak. <i>Maar van binnen?</i></h2>
       <p class="lead rv">Een occasion kan van alles verzwijgen: een misfire die alleen onder last optreedt, codes die vlak voor de verkoop zijn gewist, een teller die 60.000 km jonger doet. Aan de buitenkant ziet u het niet. De motorelektronica heeft het wél opgeslagen.</p>
     </div>
     <ol class="pijl">
-      <li class="rv"><span>01</span><h3>Motor</h3><p>Misfire op cilinder 3, alleen onder last. De code is pas gewist, maar de readiness-monitors verraden het.</p><code>P0303 · pending</code></li>
-      <li class="rv"><span>02</span><h3>Brandstofsysteem</h3><p>De lange trim compenseert structureel: het mengsel is te arm. Denk aan een vacuümlek of een injector.</p><code>+14,8 % · norm ±10</code></li>
-      <li class="rv"><span>03</span><h3>Koeling</h3><p>De motor komt traag op temperatuur. De thermostaat is verdacht, en dat is werk voor de werkplaats.</p><code>50 °C na 6 min</code></li>
-      <li class="rv"><span>04</span><h3>Kilometerstand</h3><p>De stand in de ECU naast de teller en de RDW-historie. Een onlogische sprong valt op vóór u betaalt.</p><code>88.427 · 88.412 · RDW ✓</code></li>
-      <li class="rv"><span>05</span><h3>Uitlaat &amp; katalysator</h3><p>Lambdasondes en katalysator-monitor: wat de APK-meting niet vertelt, ziet u in de sondewaarden.</p><code>monitor gereed ✓</code></li>
+      <li class="rv"><span>1</span><h3>Motor</h3><p>Misfire op cilinder 3, alleen onder last. De code is pas gewist, maar de readiness-monitors verraden het.</p><code>P0303 · pending</code></li>
+      <li class="rv"><span>2</span><h3>Brandstofsysteem</h3><p>De lange trim compenseert structureel: het mengsel is te arm. Denk aan een vacuümlek of een injector.</p><code>+14,8 % · norm ±10</code></li>
+      <li class="rv"><span>3</span><h3>Koeling</h3><p>De motor komt traag op temperatuur. De thermostaat is verdacht, en dat is werk voor de werkplaats.</p><code>50 °C na 6 min</code></li>
+      <li class="rv"><span>4</span><h3>Kilometerstand</h3><p>De stand in de ECU naast de teller en de RDW-historie. Een onlogische sprong valt op vóór u betaalt.</p><code>88.427 · 88.412 · RDW ✓</code></li>
+      <li class="rv"><span>5</span><h3>Uitlaat &amp; katalysator</h3><p>Lambdasondes en katalysator-monitor: wat de APK-meting niet vertelt, ziet u in de sondewaarden.</p><code>monitor gereed ✓</code></li>
     </ol>
   </div>
 </section>
 
 <section class="sec" id="controles">
   <div class="wrap">
-    <p class="kick rv"><b>04</b> Eén stekker, het hele bedrijf</p>
+    <p class="kick rv">Eén stekker, het hele bedrijf</p>
     <div class="sec-h">
       <h2 class="d2 rv">Voor inkoop, werkplaats <i>én verkoop.</i></h2>
       <p class="lead rv">Geen losse gadget, maar een vaste stap in uw werkproces. Elke fase heeft eigen controles, allemaal via dezelfde adapter en app.</p>
@@ -290,7 +294,7 @@
 
 <section class="sec paper" id="rapporten">
   <div class="wrap">
-    <p class="kick rv"><b>05</b> Voorbeeldrapporten</p>
+    <p class="kick rv">Voorbeeldrapporten</p>
     <div class="sec-h">
       <h2 class="d2 rv">Zo ziet vier minuten werk <i>eruit.</i></h2>
       <p class="lead rv">Het oordeel bovenaan, de bevindingen in gewone taal, het geld eronder. Als PDF bij het dossier, naar de klant geappt of als bijlage bij de koopovereenkomst.</p>
@@ -308,7 +312,7 @@
 
 <section class="sec" id="rekensom">
   <div class="wrap">
-    <p class="kick rv"><b>06</b> Rekensom</p>
+    <p class="kick rv">Rekensom</p>
     <h2 class="d2 rv" style="margin:34px 0 clamp(40px,5vw,64px)">Wat kost níet controleren <i>u per jaar?</i></h2>
     <div class="calc rv">
       <div>
@@ -330,13 +334,13 @@
 
 <section class="sec paper" id="eerlijk">
   <div class="wrap">
-    <p class="kick rv"><b>07</b> Eerlijk is eerlijk</p>
+    <p class="kick rv">Eerlijk is eerlijk</p>
     <h2 class="d2 rv" style="margin-top:34px">Liever geen oordeel <i>dan een verzonnen oordeel.</i></h2>
     <div class="vier">
-      <div class="rv"><span class="mono">01</span><h4>Geen vervanging van uw merkcomputer</h4><p>PidLane is de snelle poortwachter bij in- en verkoop. Na 4 minuten weet u of dieper, merkspecifiek onderzoek nodig is.</p></div>
-      <div class="rv"><span class="mono">02</span><h4>Elke uitspraak met de meting erbij</h4><p>U ziet altijd wáárom het rapport iets zegt. Meetfouten en uitschieters worden eruit gefilterd vóór de analyse.</p></div>
-      <div class="rv"><span class="mono">03</span><h4>Wat OBD2 niet ziet, staat op een lijstje</h4><p>Banden, lak en schokdempers zitten niet in de elektronica. Die komen in een handmatige checklist.</p></div>
-      <div class="rv"><span class="mono">04</span><h4>Eerst zien, zonder adapter</h4><p>De demostand simuleert een verbinding. U ziet elk scherm en een voorbeeldrapport, en er wordt niets opgeslagen.</p></div>
+      <div class="rv"><h4>Geen vervanging van uw merkcomputer</h4><p>PidLane is de snelle poortwachter bij in- en verkoop. Na 4 minuten weet u of dieper, merkspecifiek onderzoek nodig is.</p></div>
+      <div class="rv"><h4>Elke uitspraak met de meting erbij</h4><p>U ziet altijd wáárom het rapport iets zegt. Meetfouten en uitschieters worden eruit gefilterd vóór de analyse.</p></div>
+      <div class="rv"><h4>Wat OBD2 niet ziet, staat op een lijstje</h4><p>Bandenprofiel, lak en schokdempers zitten niet in de elektronica. Die komen in een handmatige checklist.</p></div>
+      <div class="rv"><h4>Eerst zien, zonder adapter</h4><p>De demostand simuleert een verbinding. U ziet elk scherm en een voorbeeldrapport, en er wordt niets opgeslagen.</p></div>
     </div>
     <p class="quote rv">"Het is gereedschap voor uw vakmanschap, geen vervanging ervan."<small>Zo is PidLane gebouwd, in Dordrecht, samen met Nederlandse autobedrijven.</small></p>
   </div>
@@ -345,7 +349,7 @@
 <section class="sec" id="regio">
   <div class="wrap twee">
     <div>
-      <p class="kick rv"><b>08</b> Regionaal · persoonlijk</p>
+      <p class="kick rv">Regionaal · persoonlijk</p>
       <h2 class="d2 rv" style="margin-top:34px">Gebouwd in de <i>Drechtsteden.</i></h2>
       <div class="status rv"><span>Pilot actief</span><span>Onboarding Q4</span><span>Wachtlijst</span></div>
     </div>
@@ -353,8 +357,8 @@
       <p class="lead rv">Geen anonieme buitenlandse tool. Ontwikkeld in Dordrecht, mét Nederlandse autobedrijven, op RDW-data en Nederlandse occasions. We rollen bewust regio voor regio uit, zodat iedereen onboarding op de eigen werkvloer krijgt.</p>
       <div class="pts rv" style="grid-template-columns:1fr;margin-top:32px">
         <p><b>Demo op uw locatie</b>in de Drechtsteden, Rijnmond en West-Brabant, of online voor de rest van Nederland.</p>
-        <p style="padding-left:0;border-left:0;border-top:1px solid var(--rule);margin-top:22px"><b>RDW-koppeling ingebouwd</b>Merk, model, APK en tellerhistorie automatisch in elk rapport.</p>
-        <p style="padding-left:0;border-left:0;border-top:1px solid var(--rule);margin-top:22px"><b>Nederlandstalige rapporten</b>Geschreven voor de balie en de brug, niet vertaald uit het Engels.</p>
+        <p><b>RDW-koppeling ingebouwd</b>Merk, model, APK en tellerhistorie automatisch in elk rapport.</p>
+        <p><b>Nederlandstalige rapporten</b>Geschreven voor de balie en de brug, niet vertaald uit het Engels.</p>
       </div>
     </div>
   </div>
@@ -419,7 +423,7 @@
 <footer>
   <div class="wrap">
     <div class="ft">
-      <div><a class="logo" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="34" rx="10" fill="none" stroke="#1fd189" stroke-width="4.5"/><path d="M14 30h10l4.5-9 7 17 4.5-8h10" fill="none" stroke="#ecebe6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg> PidLane</a><p>Your car talks. We translate. Gebouwd in Dordrecht, op RDW-data en Nederlandse auto's.</p></div>
+      <div><a class="logo" href="/" aria-label="PidLane"><img src="/img/icoon.webp" width="36" height="36" alt=""><span>Pid<span>Lane</span></span></a><p>Your car talks. We translate. Gebouwd in Dordrecht, op RDW-data en Nederlandse auto's.</p></div>
       <div><h5>App</h5><a href="https://play.google.com/store/apps/details?id=nl.pidlane.app" target="_blank" rel="noopener">Google Play</a><a href="https://app.pidlane.nl">Web-app</a><a href="pidlane-help.html">Handleiding</a></div>
       <div><h5>Storing?</h5><a href="/foutcode/">Foutcodes</a><a href="/lampje/">Dashboardlampjes</a><a href="/klacht/">Klachten</a><a href="/kosten/">Reparatiekosten</a><a href="/gids/">Gidsen</a></div>
       <div><h5>Voor wie</h5><a href="consument.html">Particulieren</a><a href="zakelijk.html">Autobedrijven</a></div>
@@ -430,7 +434,7 @@
 </footer>
 
 <div class="mbar" id="mbar" data-doel="demo">
-  <a class="btn btn-l" style="background:var(--ink)" href="https://wa.me/31619071392">WhatsApp</a>
+  <a class="btn btn-l" href="https://wa.me/31619071392">WhatsApp</a>
   <a class="btn btn-p" href="#demo">Plan een demo</a>
 </div>
 

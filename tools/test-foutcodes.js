@@ -117,6 +117,10 @@ toets('niets anders dan bestaande pagina\'s', (sm.match(/<loc>/g) || []).length 
 const twee = F.sitemap(sm, paden, new Set(['/foutcode/P0420']), '2099-01-01');
 toets('alleen een gewijzigde pagina krijgt een nieuwe datum', (twee.match(/2099-01-01/g) || []).length === 1 && twee.indexOf('/foutcode/P0420</loc><lastmod>2099-01-01') > 0);
 toets('robots.txt wijst naar de sitemap', /Sitemap: https:\/\/pidlane\.nl\/sitemap\.xml/.test(lees('robots.txt')));
+const hb = lees('pidlane-help.html');
+toets('de handleiding heeft geen knoppen of sprongen die alleen in de app werken', !/data-hulp/.test(hb));
+leeg('elke sprong in de handleiding bestaat', [...new Set((hb.match(/href="#[^"]+"/g) || []).map((x) => x.slice(7, -1)))].filter((i) => hb.indexOf('id="' + i + '"') < 0));
+leeg('elk beeld, elke film en letter op de site bestaat', ['index.html', 'consument.html', 'zakelijk.html', 'pidlane-help.html', '404.html'].reduce((a, f) => a.concat((lees(f).match(/(?:src|srcset|poster|href)="\/?(?:img|letters)\/[^"]+"/g) || []).map((x) => x.replace(/^[^"]*"\/?|"$/g, '')).filter((x) => !fs.existsSync(path.join(__dirname, '..', x))).map((x) => f + ' → ' + x)), []));
 leeg('de site linkt naar alle vijf de onderdelen', ['index.html', 'consument.html', 'zakelijk.html'].filter((f) => !['foutcode', 'lampje', 'klacht', 'kosten', 'gids'].every((m) => lees(f).indexOf('href="/' + m + '/"') >= 0)));
 
 console.log('\n' + (fout ? fout + ' van ' + n + ' FOUT' : n + ' toetsen, allemaal goed'));

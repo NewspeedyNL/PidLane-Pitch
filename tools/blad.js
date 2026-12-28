@@ -40,12 +40,11 @@ function begin(o, s) {
   const ld = gegevens(o);
   return '<!DOCTYPE html>\n<html lang="nl">\n<head>\n<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n' +
     '<title>' + esc(o.titel) + '</title>\n<meta name="description" content="' + esc(o.beschrijving) + '">\n' +
-    '<meta name="theme-color" content="#07080a">\n<meta property="og:type" content="article">\n<meta property="og:locale" content="nl_NL">\n' +
+    '<meta name="theme-color" content="#0a1631">\n<meta property="og:type" content="article">\n<meta property="og:locale" content="nl_NL">\n' +
     '<meta property="og:url" content="' + esc(o.url) + '">\n<meta property="og:site_name" content="PidLane">\n' +
     '<meta property="og:title" content="' + esc(o.titel) + '">\n<meta property="og:description" content="' + esc(o.beschrijving) + '">\n' +
     '<meta property="og:image" content="' + SITE + '/og-image.png">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="canonical" href="' + esc(o.url) + '">\n' + s.icoon + '\n' +
-    '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
-    '<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">\n' +
+    '<link rel="preload" href="/letters/figtree.woff2" as="font" type="font/woff2" crossorigin>\n' +
     '<link rel="stylesheet" href="/pl.css">\n' + (ld ? '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>\n' : '') +
     '</head>\n<body>\n<a class="sr" href="#main">Naar de inhoud</a>\n' + s.kop + '\n\n<main id="main">\n<section class="sub fc">\n  <div class="wrap fc-in">\n' +
     '    <nav class="fc-pad" aria-label="Kruimelpad">' + o.pad.map((p, i) => i < o.pad.length - 1 ? '<a href="' + p[0] + '">' + esc(p[1]) + '</a> / ' : '<span>' + esc(p[1]) + '</span>').join('') + '</nav>\n';
