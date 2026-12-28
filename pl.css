@@ -100,7 +100,7 @@ img,svg,video,canvas{display:block;max-width:100%}
 
 /* ═══════════ Hero ═══════════ */
 .hero{position:relative;min-height:min(100svh,980px);display:grid;align-items:center;overflow:hidden}
-.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center;padding-top:104px;padding-bottom:64px}
+.hero-in{position:relative;width:100%;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center;padding-top:104px;padding-bottom:64px}
 .hero h1{text-shadow:var(--schim)}
 .hero .lead{margin-top:24px;color:#eef2fa;max-width:44ch;text-shadow:var(--schim)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
