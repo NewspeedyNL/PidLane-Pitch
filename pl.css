@@ -701,3 +701,6 @@ footer{padding:56px 0 120px;font-size:16px;color:var(--mu)}
 .hb-form .btn{justify-self:start;grid-column:1/-1}
 .hb-form input,.hb-form select,.hb-form textarea{display:block;width:100%;margin-top:8px;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid var(--rule2);background:var(--ink);color:#fff;font:400 16.5px/1.4 var(--fd)}
 @media (max-width:760px){.hb-form{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(46px,6.4vw,92px)}
+.hero h1 i{display:block}
+#demo,#kan{scroll-margin-top:100px}

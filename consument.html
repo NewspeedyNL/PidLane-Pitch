@@ -40,7 +40,7 @@
   </div>
   <div class="wrap sub-g">
     <div>
-      <p class="kick rv"><b>Particulier</b> voor wie een auto koopt of heeft</p>
+      <p class="kick rv">Particulier: voor wie een auto koopt of heeft</p>
       <h1 class="d1 rv" style="font-size:clamp(44px,6.6vw,100px)">Koop je volgende auto <i>met zekerheid.</i></h1>
       <p class="lead rv">Een adapter in de auto, en PidLane vertelt in <strong>gewone taal</strong> wat de motor weet. Sta je bij een verkoper? Dan <strong>kijkt je eigen monteur live mee</strong>, waar hij ook zit.</p>
       <form class="kform rv" id="kform" autocomplete="off">
@@ -53,7 +53,7 @@
     <div class="rv">
       <div class="pg" id="pg">
         <div class="pg-demo"><span>DEMO · FICTIEVE METING</span><span>PIDLANE</span></div>
-        <div class="pg-car"><b id="pg-naam">Jouw auto</b><small id="pg-sub">vul hiernaast je kenteken in</small></div>
+        <div class="pg-car"><b id="pg-naam">Jouw auto</b><small id="pg-sub">vul je kenteken in</small></div>
         <div class="pg-tabs" role="tablist" aria-label="Onderdelen van de proef">
           <button class="on" role="tab" aria-selected="true" data-t="check">Check</button>
           <button role="tab" aria-selected="false" data-t="live">Live</button>
@@ -231,7 +231,7 @@
 (function(){
   const $=id=>document.getElementById(id);
   const body=$('pg-body');
-  let auto={naam:'Voorbeeldauto',sub:'vul hiernaast je kenteken in',soort:'benzine',kent:'',seed:7}, sc=1, tab='check', timers=[];
+  let auto={naam:'Voorbeeldauto',sub:'vul je kenteken in',soort:'benzine',kent:'',seed:7}, sc=1, tab='check', timers=[];
 
   // Uitkomsten per aandrijving. Alles hierin is verzonnen; de codes bestaan wel echt.
   const S={
