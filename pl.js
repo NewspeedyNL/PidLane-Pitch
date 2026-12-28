@@ -1,5 +1,5 @@
 // pl.js — gedrag van www.pidlane.nl (30-10-2026): navigatie, onthullen, de
-// Hyperlane-tunnel in de hero met een gesimuleerde rit, de scènekiezer, de
+// nachtweg, de rit door de app, eerst en nu, de scènekiezer, de
 // banden×weer-proef en de meekijk-demo. Elk blok zoekt zijn eigen element en
 // doet niets als dat er niet is, zodat elke pagina hetzelfde bestand laadt.
 'use strict';
@@ -32,123 +32,116 @@ const nl = (x, d) => x.toLocaleString('nl-NL', { minimumFractionDigits: d || 0, 
   els.forEach(e => io.observe(e));
 })();
 
-// ── Hyperlane in de hero ──
-// De tunnel is de shader uit pidlane-hyperlane.js (alleen de tunnel-tak, met
-// remmen, koud, warp en de golf bij opschakelen). De rit is gesimuleerd en
-// staat in RIT; stemming en kleur rekenen zoals stemming()/kleur() in de app.
-const HL = (function () {
-  const STOPS = [[0, [90, 200, 255]], [.35, [0, 255, 215]], [.6, [165, 95, 255]], [.82, [255, 165, 40]], [1, [255, 40, 70]]];
-  const klem = (v, a, b) => Math.max(a, Math.min(b, v));
-  function kleur(m) {
-    m = klem(m, 0, 1);
-    for (let i = 1; i < STOPS.length; i++) {
-      const a = STOPS[i - 1], b = STOPS[i];
-      if (m <= b[0]) { const t = (m - a[0]) / (b[0] - a[0]); return a[1].map((v, k) => v + (b[1][k] - v) * t); }
-    }
-    return STOPS[STOPS.length - 1][1].slice();
-  }
-  const stemming = (toeren, rood, gas) => klem(.65 * klem(toeren / rood, 0, 1) + .35 * klem(gas / 100, 0, 1), 0, 1);
-  const modus = m => m < .3 ? 'ECO' : m < .55 ? 'CRUISE' : m < .8 ? 'SPORT' : 'MAX';
-  // [t (s), km/h, gas %, scène]; na het einde loopt hij terug naar LUS
-  const RIT = [[0, 0, 0, 'koud'], [5, 28, 32, 'koud'], [11, 52, 24, 'rijden'], [14, 50, 10, 'rijden'], [16.8, 0, 0, 'remmen'],
-    [17, 0, 0, 'stil'], [20, 0, 0, 'stil'], [20.01, 0, 100, 'launch'], [24.4, 100, 100, 'launch'], [27, 122, 55, 'rijden'],
-    [30, 118, 32, 'cruise'], [40, 118, 32, 'cruise'], [44, 74, 12, 'rijden'], [48, 52, 24, 'rijden']];
-  const LUS = 11, EIND = 48, ROOD = 6500;
-  const VERS = [0, 16, 32, 52, 74, 98], RATIO = [0, 118, 66, 45, 34, 28, 24];
-  const SCENE = { koud: 'Motor koud', rijden: 'Rijden', remmen: 'Hard remmen', stil: 'Stilstand', launch: 'Launch 0–100', cruise: 'Cruise · zen' };
-  function staat(t, eerste) {
-    if (!eerste && t < LUS) t = LUS;
-    let i = 1; while (i < RIT.length - 1 && RIT[i][0] < t) i++;
-    const a = RIT[i - 1], b = RIT[i], f = klem((t - a[0]) / ((b[0] - a[0]) || 1), 0, 1);
-    const v = a[1] + (b[1] - a[1]) * f, gas = a[2] + (b[2] - a[2]) * f;
-    let g = 0; while (g < VERS.length - 1 && v > VERS[g + 1]) g++; g = v < 1 ? 0 : g + 1;
-    const toeren = g ? klem(850 + v * RATIO[g] * (.75 + gas / 400), 900, ROOD + 200) : 850 + gas * 20;
-    return { v, gas, toeren, g, scene: b[3] };
-  }
-  return { kleur, stemming, modus, staat, SCENE, LUS, EIND, ROOD };
-})();
-
-(function () {
-  const cv = $('canvas.tun'); if (!cv) return;
-  const hud = k => $('[data-hud="' + k + '"]');
-  const FS = 'precision highp float;uniform vec2 R;uniform float T,Z,E,W,B,K,F;uniform vec3 C1,C2;' +
-    'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}' +
-    'void main(){vec2 q=(gl_FragCoord.xy-.5*R)/R.y;q.x-=.18*R.x/R.y*step(1.2,R.x/R.y);vec2 p=q;' +
-    'float r=mix(length(p),max(abs(p.x)*.55,abs(p.y)),.7)+1e-3;float a=atan(p.y,p.x)/6.2831853;' +
-    'float z=.32/r*(1.+F*1.6)+Z;float fog=smoothstep(.02,.45,r);' +
-    'float lz=abs(fract(z)-.5),la=abs(fract(a*28.)-.5);' +
-    'float ring=exp(-pow(lz*(3.+55.*r),2.))*fog;float rad=exp(-pow(la*r*70.,2.))*fog*.55;' +
-    'vec2 cel=vec2(floor(a*56.),floor(z*3.+Z*2.));float s=step(.985-E*.05-F*.08,h(cel));float sz=fract(z*3.+Z*2.);' +
-    'float st=s*smoothstep(0.,.7,sz)*smoothstep(1.,.85,sz)*exp(-pow(abs(fract(a*56.)-.5)*r*90.,2.))*fog;' +
-    'float kern=.06/(r*r*30.+.25);' +
-    'vec3 c=C1*ring*(.35+E*.9)+C2*rad*(.25+E*.5)+mix(C2,vec3(1),.4)*st*(1.2+E*2.)+C2*kern*(.5+E);' +
-    'c+=mix(C2,vec3(1),.5)*exp(-pow((r-(.04+W*1.1))*22.,2.))*exp(-W*2.2)*1.6;' +
-    'float l=dot(c,vec3(.3,.5,.2));c=mix(c,vec3(l)*vec3(.75,.95,1.3),K*.65);' +
-    'c=mix(c,vec3(1.,.12,.16)*(l*1.6+.04),B*smoothstep(.15,-.45,q.y));c+=vec3(1.,.05,.1)*B*.35*smoothstep(-.25,-.65,q.y);' +
-    'c*=1.-.35*smoothstep(.6,1.2,length(q));gl_FragColor=vec4(c*min(1.,T*.6),1.);}';
-  let gl = null, U = {};
-  try { gl = cv.getContext('webgl', { antialias: false, alpha: false }); } catch (e) { console.warn('pl: geen WebGL', e); }
-  if (gl) {
-    try {
-      const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); return o; };
-      const pr = gl.createProgram();
-      gl.attachShader(pr, sh(gl.VERTEX_SHADER, 'attribute vec2 v;void main(){gl_Position=vec4(v,0,1);}'));
-      gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr); gl.useProgram(pr);
-      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-      const loc = gl.getAttribLocation(pr, 'v'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-      'R T Z E W B K F C1 C2'.split(' ').forEach(n => U[n] = gl.getUniformLocation(pr, n));
-    } catch (e) { console.warn('pl: shader faalt, val terug op het stilstaande beeld', e); gl = null; }
-  }
-  if (!gl) { cv.hidden = true; const alt = $('.tun-alt'); if (alt) alt.hidden = false; }
+// ── De nachtweg: echte lichten over het berekende beeld ──
+// Het beeld (tools/weg.py) en deze lichten gebruiken dezelfde kijkhoek, dus een
+// lampje volgt precies de bocht van de weg. [breedte, hoogte, horizon, f].
+const WEG = { breed: [2400, 1350, 675, 1400], staand: [1080, 2400, 1236, 900] };
+$$('[data-weg]').forEach(doos => {
+  const cv = $('canvas', doos), img = $('img', doos), c = cv && cv.getContext('2d');
+  if (RM || !c) return;
+  const trap = (a, b, x) => { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const bocht = z => .5 + 30.6 * Math.sin(Math.min(z, 420) / 88 - .25) * trap(5, 150, z);
+  const H0 = 7.5, VER = 330;
+  let M = WEG.breed, k = 1, ox = 0, oy = 0, dpr = 1, zicht = false, raf = 0, vorig = 0;
   function maat() {
-    if (!gl) return;
-    const k = Math.min(devicePixelRatio || 1, 1.5) * (innerWidth < 700 ? .6 : .75);
-    cv.width = Math.round(cv.clientWidth * k); cv.height = Math.round(cv.clientHeight * k);
-    gl.viewport(0, 0, cv.width, cv.height);
+    const b = doos.clientWidth, h = doos.clientHeight;
+    M = matchMedia('(max-aspect-ratio:3/4)').matches ? WEG.staand : WEG.breed;
+    k = Math.max(b / M[0], h / M[1]);
+    const p = getComputedStyle(img).objectPosition.split(' ').map(v => parseFloat(v) / 100);
+    ox = (b - M[0] * k) * p[0]; oy = (h - M[1] * k) * p[1];
+    dpr = Math.min(devicePixelRatio || 1, 1.5); cv.width = b * dpr; cv.height = h * dpr;
   }
-  addEventListener('resize', maat); maat();
-
-  let t0 = performance.now(), eerste = true, rit = 0, z = 0, gOud = 0, golf = 9, launch0 = null, launchT = null, zicht = true, raf = 0, vorig = t0;
-  const sm = { m: 0, B: 0, K: 1, F: 0, c: HL.kleur(0) };
-  function hudZet(s, m, t) {
-    const set = (k, v) => { const e = hud(k); if (e) e.textContent = v; };
-    set('v', nl(s.v)); set('toeren', nl(Math.round(s.toeren / 10) * 10));
-    set('koel', nl(Math.min(90, 38 + (eerste ? t : 30) * 2.6)));
-    set('modus', HL.modus(m)); set('gear', s.g ? String(s.g) : 'N');
-    let sc = HL.SCENE[s.scene] || '';
-    if (s.scene === 'launch') sc += ' · ' + nl(launchT != null ? launchT : (t - launch0 || 0), 1) + ' s';
-    set('scene', sc);
-    const h = $('.hud'); if (h) { h.style.setProperty('--hm', (m * 100).toFixed(1) + '%'); h.style.setProperty('--hc', 'rgb(' + sm.c.map(Math.round).join(',') + ')'); }
-  }
-  function frame(nu) {
+  const punt = (u, h, z) => [ox + k * (M[0] / 2 + M[3] * (u + bocht(z)) / z), oy + k * (M[2] + (H0 - h) * M[3] / z)];
+  const nieuw = (a, z) => {
+    a.rood = Math.random() < .5;
+    const baan = [2, 4.9, 8][Math.floor(Math.random() * 3)];
+    a.u = (a.rood ? baan : -baan) + (Math.random() - .5) * .5;
+    a.v = a.rood ? 26 + Math.random() * 16 : 34 + Math.random() * 20;
+    a.z = z != null ? z : a.rood ? 5 : VER;
+    return a;
+  };
+  const autos = Array.from({ length: innerWidth < 700 ? 9 : 15 }, () => nieuw({}, 6 + Math.random() * VER));
+  function beeld(nu) {
     const dt = Math.min(.05, (nu - vorig) / 1000); vorig = nu;
-    rit += dt; if (rit > HL.EIND) { rit = HL.LUS; eerste = false; }
-    const t = rit, s = HL.staat(t, eerste);
-    if (s.scene === 'launch') { if (launch0 == null) { launch0 = t; launchT = null; } if (s.v >= 99.5 && launchT == null) launchT = t - launch0; }
-    else { launch0 = null; if (s.scene !== 'rijden') launchT = null; }
-    if (s.g > gOud && gOud > 0) golf = 0; gOud = s.g; golf += dt;
-    const m = HL.stemming(s.toeren, HL.ROOD, s.gas), a = 1 - Math.exp(-dt * 3);
-    sm.m += (m - sm.m) * a; sm.c = HL.kleur(sm.m);
-    sm.B += ((s.scene === 'remmen' ? 1 : 0) - sm.B) * a; sm.K += ((s.scene === 'koud' ? 1 : 0) - sm.K) * a * .6;
-    sm.F += ((s.scene === 'launch' ? 1 : 0) - sm.F) * a;
-    z += dt * (.06 + s.v / 140);
-    if (gl) {
-      const c2 = sm.c.map(v => v / 255), c1 = c2.map(v => v * .55);
-      gl.uniform2f(U.R, cv.width, cv.height); gl.uniform1f(U.T, (nu - t0) / 1000); gl.uniform1f(U.Z, z);
-      gl.uniform1f(U.E, Math.min(1, s.v / 160)); gl.uniform1f(U.W, golf); gl.uniform1f(U.B, sm.B); gl.uniform1f(U.K, sm.K);
-      gl.uniform1f(U.F, sm.F); gl.uniform3fv(U.C1, c1); gl.uniform3fv(U.C2, c2);
-      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.globalCompositeOperation = 'source-over'; c.clearRect(0, 0, cv.width, cv.height);
+    c.globalCompositeOperation = 'lighter'; c.lineCap = 'round';
+    for (const a of autos) {
+      a.z += (a.rood ? a.v : -a.v) * dt;
+      if (a.z < 4 || a.z > VER) nieuw(a);
+      const ver = trap(VER, VER * .6, a.z), staart = a.rood ? -9 : 9;
+      const kleur = (rood, wit, d) => 'rgba(' + (a.rood ? rood : wit) + ',' + (d * ver).toFixed(3) + ')';
+      for (const s of [-.72, .72]) {
+        const p = punt(a.u + s, .7, a.z), dik = Math.max(.9, .11 * M[3] * k / a.z);
+        let vo = p;
+        for (let i = 1; i <= 6; i++) {
+          const q = punt(a.u + s, .7, Math.max(3.5, a.z + staart * i / 6));
+          c.strokeStyle = kleur('255,60,44', '235,242,255', .5 * (1 - i / 7));
+          c.lineWidth = dik; c.beginPath(); c.moveTo(vo[0], vo[1]); c.lineTo(q[0], q[1]); c.stroke();
+          vo = q;
+        }
+        const r = Math.min(60, dik * 5), g = c.createRadialGradient(p[0], p[1], 0, p[0], p[1], r);
+        g.addColorStop(0, kleur('255,150,120', '255,255,255', 1));
+        g.addColorStop(.25, kleur('255,50,40', '210,228,255', .45));
+        g.addColorStop(1, 'rgba(0,0,0,0)');
+        c.fillStyle = g; c.fillRect(p[0] - r, p[1] - r, 2 * r, 2 * r);
+      }
     }
-    hudZet(s, sm.m, t);
-    if (!RM && zicht && !document.hidden) raf = requestAnimationFrame(frame); else raf = 0;
+    raf = zicht && !document.hidden ? requestAnimationFrame(beeld) : 0;
   }
-  function start() { if (!raf && !RM) { vorig = performance.now(); raf = requestAnimationFrame(frame); } }
-  if (RM) { rit = 34; eerste = false; t0 -= 5000; sm.K = 0; sm.m = .4; vorig = performance.now() - 16; frame(performance.now()); return; }
-  new IntersectionObserver(es => { zicht = es[0].isIntersecting; if (zicht) start(); }).observe(cv);
+  const start = () => { if (!raf && zicht && !document.hidden) { vorig = performance.now(); raf = requestAnimationFrame(beeld); } };
+  addEventListener('resize', maat); maat();
+  new IntersectionObserver(es => { zicht = es[es.length - 1].isIntersecting; start(); }).observe(doos);
   document.addEventListener('visibilitychange', start);
-  start();
+});
+
+// ── De telefoon kantelt een beetje mee met de muis ──
+(function () {
+  const el = $('.kantel');
+  if (!el || RM || !matchMedia('(hover:hover)').matches) return;
+  addEventListener('pointermove', e => {
+    el.style.setProperty('--kx', (e.clientX / innerWidth * 2 - 1).toFixed(3));
+    el.style.setProperty('--ky', (e.clientY / innerHeight * 2 - 1).toFixed(3));
+  }, { passive: true });
 })();
+
+// ── De rit door de app: het scherm en de ring volgen de stap in beeld ──
+(function () {
+  const pod = $('.podium'), st = $$('.stap');
+  if (!pod || !st.length) return;
+  const N = 72, tel = document.createElement('div'); tel.className = 'tel';
+  let ring = '<svg viewBox="0 0 400 400">';
+  for (let i = 0; i < N; i++) ring += '<line x1="200" y1="8" x2="200" y2="24" transform="rotate(' + i * 360 / N + ' 200 200)"/>';
+  pod.innerHTML = ring + '</svg>'; pod.append(tel);
+  const beelden = st.map(s => { const i = $('img', s).cloneNode(); i.alt = ''; i.loading = 'eager'; return i; });
+  const streep = $$('line', pod);
+  let nu = -1, wacht = 0;
+  function upd() {
+    wacht = 0;
+    const q = pod.parentElement.getBoundingClientRect();
+    if (!pod.offsetParent || q.top > innerHeight * 1.5 || q.bottom < -200) return;
+    const m = innerHeight / 2, r = st.map(s => s.getBoundingClientRect());
+    let n = 0; r.forEach((x, i) => { if (x.top < m) n = i; });
+    if (n !== nu) {
+      if (nu < 0) tel.append(...beelden);   // pas laden als de telefoon bijna in beeld is
+      nu = n;
+      st.forEach((s, i) => s.classList.toggle('aan', i === n));
+      beelden.forEach((b, i) => b.classList.toggle('aan', i === n));
+      pod.style.setProperty('--k', getComputedStyle(st[n]).getPropertyValue('--k'));
+    }
+    const deel = (m - r[0].top) / (r[r.length - 1].bottom - r[0].top);
+    streep.forEach((l, i) => l.classList.toggle('aan', i / N < deel));
+  }
+  const vraag = () => { if (!wacht) wacht = requestAnimationFrame(upd); };
+  addEventListener('scroll', vraag, { passive: true }); addEventListener('resize', vraag); vraag();
+})();
+
+// ── Eerst en nu ──
+$$('.veeg').forEach(v => {
+  const inp = $('input', v);
+  const zet = () => { v.style.setProperty('--p', inp.value + '%'); v.style.setProperty('--n', inp.value / 100); };
+  inp.addEventListener('input', zet); zet();
+});
 
 // ── Video's alleen afspelen als ze in beeld zijn (en nooit bij minder beweging) ──
 (function () {
@@ -241,7 +234,7 @@ const HL = (function () {
   let stap = 0;
   function verhaal() {
     stap++;
-    if (stap === 1) regel('Meekijker verbonden via <b>code 306 188</b>');
+    if (stap === 1) regel('Meekijker verbonden via <b>code 482 913</b>');
     if (stap === 2) { regel('Volgt nu ook: <b>lange brandstoftrim</b>');
       sets.forEach(set => { if ($('[data-k="ltft"]', set)) return; const d = document.createElement('div'); d.className = 'new'; d.dataset.k = 'ltft'; d.innerHTML = '<small>Lange trim %</small><b>—</b>'; set.appendChild(d); }); }
     if (stap === 3) regel('Foutcodes opgevraagd: <b>P0171</b> systeem te arm', 'rd');

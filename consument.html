@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PidLane voor particulieren — Koop je volgende auto met zekerheid</title>
 <meta name="description" content="Lees een auto uit via de OBD2-poort en krijg in gewone taal te horen wat de motor weet. Sta je bij een verkoper? Laat je eigen monteur live meekijken. Probeer het nu met je eigen kenteken.">
-<meta name="theme-color" content="#07080a">
+<meta name="theme-color" content="#0a1631">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:url" content="https://pidlane.nl/consument.html">
@@ -15,19 +15,17 @@
 <meta property="og:image" content="https://pidlane.nl/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://pidlane.nl/consument.html">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%231fd189'/%3E%3Cstop offset='1' stop-color='%234fd6f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2307090d'/%3E%3Crect x='10' y='14' width='44' height='28' rx='9' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M16 28h9l4-8 6 15 4-7h9' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%231fd189'/%3E%3Cstop offset='1' stop-color='%234fd6f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230a1631'/%3E%3Crect x='10' y='14' width='44' height='28' rx='9' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M16 28h9l4-8 6 15 4-7h9' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="/letters/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="/pl.css">
 </head>
 <body>
 <a class="sr" href="#main">Naar de inhoud</a>
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="/" aria-label="PidLane, naar de homepage"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="34" rx="10" fill="none" stroke="#1fd189" stroke-width="4.5"/><path d="M14 30h10l4.5-9 7 17 4.5-8h10" fill="none" stroke="#ecebe6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg> PidLane</a>
-    <nav class="nav-l" aria-label="Hoofdmenu"><a href="/">Home</a><a href="/#hyperlane">Hyperlane</a><a href="consument.html" aria-current="page">Particulier</a><a href="zakelijk.html">Autobedrijf</a><a href="/foutcode/">Foutcodes</a><a href="pidlane-help.html">Handleiding</a></nav>
+    <a class="logo" href="/" aria-label="PidLane, naar de homepage"><img src="/img/icoon.webp" width="36" height="36" alt=""><span>Pid<span>Lane</span></span></a>
+    <nav class="nav-l" aria-label="Hoofdmenu"><a href="/">Home</a><a href="/#app">De app</a><a href="/#hyperlane">Hyperlane</a><a href="consument.html" aria-current="page">Particulier</a><a href="zakelijk.html">Autobedrijf</a><a href="/foutcode/">Foutcodes</a></nav>
     <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=nl.pidlane.app" target="_blank" rel="noopener">Download</a>
     <button class="burg" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
   </div>
@@ -35,9 +33,14 @@
 
 <main id="main">
 <section class="sub" id="probeer">
+  <div class="weg" data-weg aria-hidden="true">
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/donker-staand.webp"><img src="/img/weg/donker-breed.webp" alt="" width="1920" height="1080"></picture>
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/licht-staand.webp"><img class="weg-l" src="/img/weg/licht-breed.webp" alt="" width="1920" height="1080"></picture>
+    <canvas></canvas>
+  </div>
   <div class="wrap sub-g">
     <div>
-      <p class="kick rv"><b>Particulier</b> voor wie een auto koopt of heeft</p>
+      <p class="kick rv">Particulier: voor wie een auto koopt of heeft</p>
       <h1 class="d1 rv" style="font-size:clamp(44px,6.6vw,100px)">Koop je volgende auto <i>met zekerheid.</i></h1>
       <p class="lead rv">Een adapter in de auto, en PidLane vertelt in <strong>gewone taal</strong> wat de motor weet. Sta je bij een verkoper? Dan <strong>kijkt je eigen monteur live mee</strong>, waar hij ook zit.</p>
       <form class="kform rv" id="kform" autocomplete="off">
@@ -50,7 +53,7 @@
     <div class="rv">
       <div class="pg" id="pg">
         <div class="pg-demo"><span>DEMO · FICTIEVE METING</span><span>PIDLANE</span></div>
-        <div class="pg-car"><b id="pg-naam">Jouw auto</b><small id="pg-sub">vul hiernaast je kenteken in</small></div>
+        <div class="pg-car"><b id="pg-naam">Jouw auto</b><small id="pg-sub">vul je kenteken in</small></div>
         <div class="pg-tabs" role="tablist" aria-label="Onderdelen van de proef">
           <button class="on" role="tab" aria-selected="true" data-t="check">Check</button>
           <button role="tab" aria-selected="false" data-t="live">Live</button>
@@ -73,7 +76,7 @@
 
 <section class="sec" id="meekijken">
   <div class="wrap">
-    <p class="kick rv"><b>01</b> Meekijken op afstand</p>
+    <p class="kick rv">Meekijken op afstand</p>
     <div class="sec-h">
       <h2 class="d2 rv">Jij staat bij de verkoper. <i>Je monteur kijkt mee.</i></h2>
       <p class="lead rv">Je hoeft zelf niets van auto's te weten. Steek de adapter erin, geef je vaste garage of die handige buurman een code, en hij ziet op zijn eigen telefoon of computer live wat de motor doet. Terwijl jij daar nog staat.</p>
@@ -88,7 +91,7 @@
           <div><small>Code</small><b style="font-size:20px">715 204 9936</b></div>
         </div>
       </div>
-      <div class="link"><svg viewBox="0 0 120 24" aria-hidden="true"><line x1="4" y1="12" x2="116" y2="12" stroke="rgba(236,235,230,.3)" stroke-dasharray="2 6"/><circle cx="60" cy="12" r="4" fill="#00ffd7"/></svg><span>alleen lezen<br><b>beveiligd</b></span></div>
+      <div class="link"><svg viewBox="0 0 120 24" aria-hidden="true"><line x1="4" y1="12" x2="116" y2="12" stroke="rgba(255,255,255,.3)" stroke-dasharray="2 6"/><circle cx="60" cy="12" r="4" fill="#5fdc9b"/></svg><span>alleen lezen<br><b>beveiligd</b></span></div>
       <div class="scr">
         <div class="scr-h"><span><b>Jouw garage</b> · kijkt mee</span><span>sessie 4 uur</span></div>
         <div class="scr-v" data-rm-m>
@@ -100,29 +103,29 @@
       </div>
     </div>
     <div class="vier">
-      <div class="rv"><span class="mono">01</span><h4>Adapter erin</h4><p>Bij de verkoper, in de OBD2-poort onder het stuur. Contact aan, PidLane verbindt vanzelf.</p></div>
-      <div class="rv"><span class="mono">02</span><h4>Deel de code</h4><p>Stuur de 10-cijferige code, de link of de QR-code naar je monteur. Via WhatsApp, of lees hem voor aan de telefoon.</p></div>
-      <div class="rv"><span class="mono">03</span><h4>Hij ziet wat jij ziet</h4><p>Live meters, foutcodes en de sensoren die hij extra wil zien. Zelf heeft hij geen adapter nodig.</p></div>
-      <div class="rv"><span class="mono">04</span><h4>Jij beslist</h4><p>Met een vakman aan de lijn die de meting heeft gezien. Hij kan alleen kijken, niets veranderen.</p></div>
+      <div class="rv"><h4>Adapter erin</h4><p>Bij de verkoper, in de OBD2-poort onder het stuur. Contact aan, PidLane verbindt vanzelf.</p></div>
+      <div class="rv"><h4>Deel de code</h4><p>Stuur de 10-cijferige code, de link of de QR-code naar je monteur. Via WhatsApp, of lees hem voor aan de telefoon.</p></div>
+      <div class="rv"><h4>Hij ziet wat jij ziet</h4><p>Live meters, foutcodes en de sensoren die hij extra wil zien. Zelf heeft hij geen adapter nodig.</p></div>
+      <div class="rv"><h4>Jij beslist</h4><p>Met een vakman aan de lijn die de meting heeft gezien. Hij kan alleen kijken, niets veranderen.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec paper" id="zo-werkt-het">
   <div class="wrap">
-    <p class="kick rv"><b>02</b> Wat je nodig hebt</p>
+    <p class="kick rv">Wat je nodig hebt</p>
     <h2 class="d2 rv" style="margin:34px 0 clamp(40px,5vw,64px)">Drie dingen. <i>Die je waarschijnlijk al bijna hebt.</i></h2>
     <div class="start">
-      <div class="rv"><span class="mono"><span>01</span><span>± € 30</span></span><h3>Een OBD2-adapter</h3><p>Een Bluetooth-adapter van een paar tientjes. Getest met de Vgate iCar Pro BT 3.0 en de OBDLink MX+; kies liever geen naamloze kopie: die kan haperen en in het ergste geval storingen in de auto geven.</p></div>
-      <div class="rv"><span class="mono"><span>02</span><span>app of Chrome</span></span><h3>Een Android-telefoon</h3><p>Met de app, of gewoon in Chrome. Op een iPhone kan het uitlezen helaas niet; meekijken kan je monteur wél op elk toestel.</p></div>
-      <div class="rv"><span class="mono"><span>03</span><span>vanaf ± 2001</span></span><h3>Een auto met OBD2</h3><p>Vrijwel elke benzineauto vanaf 2001 en diesel vanaf 2004. Hybride en elektrisch hebben eigen controles.</p></div>
+      <div class="rv"><span class="mono"><span></span><span>± € 30</span></span><h3>Een OBD2-adapter</h3><p>Een Bluetooth-adapter van een paar tientjes. Getest met de Vgate iCar Pro BT 3.0 en de OBDLink MX+; kies liever geen naamloze kopie: die kan haperen en in het ergste geval storingen in de auto geven.</p></div>
+      <div class="rv"><span class="mono"><span></span><span>app of Chrome</span></span><h3>Een Android-telefoon</h3><p>Met de app, of gewoon in Chrome. Op een iPhone kan het uitlezen helaas niet; meekijken kan je monteur wél op elk toestel.</p></div>
+      <div class="rv"><span class="mono"><span></span><span>vanaf ± 2001</span></span><h3>Een auto met OBD2</h3><p>Vrijwel elke benzineauto vanaf 2001 en diesel vanaf 2004. Hybride en elektrisch hebben eigen controles.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="nieuw">
   <div class="wrap">
-    <p class="kick rv"><b>03</b> Nieuw in de app</p>
+    <p class="kick rv">Nieuw in de app</p>
     <div class="sec-h">
       <h2 class="d2 rv">Ook na de aankoop <i>blijft hij meekijken.</i></h2>
       <p class="lead rv">Hyperlane op het dashboard, de vier banden in één venster, een winterkaart die het weer naast je auto legt, en een conditiescore die zakt als je onderhoud uitstelt, met de reden erbij.</p>
@@ -132,17 +135,17 @@
       <figcaption class="film-cap"><span><b>Hyperlane</b> · launch 0–100, de tijd telt live mee</span><a href="/#hyperlane">Alle elf scènes →</a></figcaption>
     </figure>
     <div class="vier">
-      <div class="rv"><span class="mono">HYPERLANE</span><h4>Een dashboard dat meerijdt</h4><p>Neon-tunnel, ringen die meekantelen en een kleur die je rijstijl leest.</p></div>
-      <div class="rv"><span class="mono">BANDEN</span><h4>Vier banden in één venster</h4><p>Druk en temperatuur, en welke band achterloopt op de rest. Op auto's die het via OBD geven.</p></div>
-      <div class="rv"><span class="mono">WINTER</span><h4>Weer vooruit</h4><p>"Vannacht −4 °C en je hebt zomervloeistof." Plaats uit een lijst, geen locatie.</p></div>
-      <div class="rv"><span class="mono">CONDITIE</span><h4>Score met een reden</h4><p>Je auto vergeleken met zichzelf, rit na rit. Te weinig ritten? Dan zegt hij dat.</p></div>
+      <div class="rv"><span class="mono">Hyperlane</span><h4>Een dashboard dat meerijdt</h4><p>Neon-tunnel, ringen die meekantelen en een kleur die je rijstijl leest.</p></div>
+      <div class="rv"><span class="mono">Banden</span><h4>Vier banden in één venster</h4><p>Druk en temperatuur, en welke band achterloopt op de rest. Op auto's die het via OBD geven.</p></div>
+      <div class="rv"><span class="mono">Winter</span><h4>Weer vooruit</h4><p>"Vannacht −4 °C en je hebt zomervloeistof." Plaats uit een lijst, geen locatie.</p></div>
+      <div class="rv"><span class="mono">Conditie</span><h4>Score met een reden</h4><p>Je auto vergeleken met zichzelf, rit na rit. Te weinig ritten? Dan zegt hij dat.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="kan" style="padding-top:0">
   <div class="wrap">
-    <p class="kick rv"><b>04</b> Wat het kan</p>
+    <p class="kick rv">Wat het kan</p>
     <div class="sec-h"><h2 class="d2 rv">Van "wat betekent dat lampje?" <i>tot een complete koopcheck.</i></h2></div>
     <div class="fl">
       <div class="rv"><span class="tag">oordeel</span><h4>Check mijn auto</h4><p>Eén oordeel bovenaan, rood, oranje of groen, met drie vervolgstappen. De volledige uitlezing staat eronder voor wie het wil zien.</p></div>
@@ -162,13 +165,13 @@
 
 <section class="sec paper" id="eerlijk">
   <div class="wrap">
-    <p class="kick rv"><b>05</b> Eerlijk is eerlijk</p>
+    <p class="kick rv">Eerlijk is eerlijk</p>
     <h2 class="d2 rv" style="margin-top:34px">Geen monteur in je broekzak. <i>Wel een goede eerste blik.</i></h2>
     <div class="vier">
-      <div class="rv"><span class="mono">01</span><h4>Een monteur blijft de baas</h4><p>PidLane vertelt wat de elektronica weet en wat dat waarschijnlijk betekent. Een afwijking laat je door een vakman bevestigen voor je gaat repareren.</p></div>
-      <div class="rv"><span class="mono">02</span><h4>Wat de motor niet weet, zeggen we niet</h4><p>Roest en schokdempers zitten niet in de elektronica. Daar maken we niets van, en de app zegt het er eerlijk bij.</p></div>
-      <div class="rv"><span class="mono">03</span><h4>Je chassisnummer blijft van jou</h4><p>Het VIN verlaat je telefoon nooit onbewerkt: het wordt eerst gepseudonimiseerd. Op deze website staan geen trackingcookies.</p></div>
-      <div class="rv"><span class="mono">04</span><h4>Eerst zien, dan beginnen</h4><p>De app heeft een demostand die een verbinding nabootst, net als de proef hierboven. Er wordt dan niets opgeslagen.</p></div>
+      <div class="rv"><h4>Een monteur blijft de baas</h4><p>PidLane vertelt wat de elektronica weet en wat dat waarschijnlijk betekent. Een afwijking laat je door een vakman bevestigen voor je gaat repareren.</p></div>
+      <div class="rv"><h4>Wat de motor niet weet, zeggen we niet</h4><p>Roest en schokdempers zitten niet in de elektronica. Daar maken we niets van, en de app zegt het er eerlijk bij.</p></div>
+      <div class="rv"><h4>Je chassisnummer blijft van jou</h4><p>Het VIN verlaat je telefoon nooit onbewerkt: het wordt eerst gepseudonimiseerd. Op deze website staan geen trackingcookies.</p></div>
+      <div class="rv"><h4>Eerst zien, dan beginnen</h4><p>De app heeft een demostand die een verbinding nabootst, net als de proef hierboven. Er wordt dan niets opgeslagen.</p></div>
     </div>
 
     <div class="twee" style="margin-top:clamp(80px,10vw,130px)" id="vragen">
@@ -187,7 +190,11 @@
 </section>
 
 <section class="slot" id="download">
-  <img src="img/hl/cruise.webp" alt="" loading="lazy" width="1280" height="547">
+  <div class="weg" data-weg aria-hidden="true">
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/donker-staand.webp"><img src="/img/weg/donker-breed.webp" alt="" width="1920" height="1080"></picture>
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/licht-staand.webp"><img class="weg-l" src="/img/weg/licht-breed.webp" alt="" width="1920" height="1080"></picture>
+    <canvas></canvas>
+  </div>
   <div class="wrap">
     <h2 class="d1 rv">De volgende auto <i>vertelt je alles.</i></h2>
     <p class="lead rv">Maak een account, probeer de demostand of check alvast een kenteken. Een adapter heb je pas nodig als je echt gaat uitlezen.</p>
@@ -203,7 +210,7 @@
 <footer>
   <div class="wrap">
     <div class="ft">
-      <div><a class="logo" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="34" rx="10" fill="none" stroke="#1fd189" stroke-width="4.5"/><path d="M14 30h10l4.5-9 7 17 4.5-8h10" fill="none" stroke="#ecebe6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg> PidLane</a><p>Your car talks. We translate. Gebouwd in Dordrecht, op RDW-data en Nederlandse auto's.</p></div>
+      <div><a class="logo" href="/" aria-label="PidLane"><img src="/img/icoon.webp" width="36" height="36" alt=""><span>Pid<span>Lane</span></span></a><p>Your car talks. We translate. Gebouwd in Dordrecht, op RDW-data en Nederlandse auto's.</p></div>
       <div><h5>App</h5><a href="https://play.google.com/store/apps/details?id=nl.pidlane.app" target="_blank" rel="noopener">Google Play</a><a href="https://app.pidlane.nl">Web-app</a><a href="pidlane-help.html">Handleiding</a></div>
       <div><h5>Storing?</h5><a href="/foutcode/">Foutcodes</a><a href="/lampje/">Dashboardlampjes</a><a href="/klacht/">Klachten</a><a href="/kosten/">Reparatiekosten</a><a href="/gids/">Gidsen</a></div>
       <div><h5>Voor wie</h5><a href="consument.html">Particulieren</a><a href="zakelijk.html">Autobedrijven</a></div>
@@ -214,7 +221,7 @@
 </footer>
 
 <div class="mbar" id="mbar" data-doel="download">
-  <a class="btn btn-l" style="background:var(--ink)" href="https://app.pidlane.nl">Web-app</a>
+  <a class="btn btn-l" href="https://app.pidlane.nl">Web-app</a>
   <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=nl.pidlane.app" target="_blank" rel="noopener">Google Play</a>
 </div>
 
@@ -224,7 +231,7 @@
 (function(){
   const $=id=>document.getElementById(id);
   const body=$('pg-body');
-  let auto={naam:'Voorbeeldauto',sub:'vul hiernaast je kenteken in',soort:'benzine',kent:'',seed:7}, sc=1, tab='check', timers=[];
+  let auto={naam:'Voorbeeldauto',sub:'vul je kenteken in',soort:'benzine',kent:'',seed:7}, sc=1, tab='check', timers=[];
 
   // Uitkomsten per aandrijving. Alles hierin is verzonnen; de codes bestaan wel echt.
   const S={

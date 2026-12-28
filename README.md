@@ -28,3 +28,19 @@ node tools/test-foutcodes.js                # draait ook in CI (.github/workflow
 Commit daarna de vijf mappen, `tools/bron-gids.json` en `sitemap.xml`. Niet met
 de hand in een gegenereerde pagina werken: de test wordt dan rood. Ook een
 wijziging in de kop of voet van `consument.html` vraagt om `--snapshot`.
+
+
+## Uiterlijk en beelden
+
+De site volgt het uiterlijk van de app (`pl.css`, sinds app 3.7). Niets komt uit
+een ontwerpprogramma; na een wijziging in de app maak je de beelden opnieuw:
+
+```
+node tools/opname.js schermen meters film   # app-schermen en de film in de kop
+node tools/og.js                            # het deelplaatje og-image.png
+node tools/handleiding.js                   # pidlane-help.html, uit de handleiding van de app
+python3 tools/weg.py licht                  # de nachtweg (ook: donker)
+```
+
+De Hyperlane-beelden (`img/hl/`) komen uit `PidLane/marketing/hyperlane/`.
+`pidlane-help.html` bewerk je niet met de hand.
