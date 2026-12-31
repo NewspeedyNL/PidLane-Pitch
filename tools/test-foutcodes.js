@@ -111,17 +111,24 @@ leeg('de 404-pagina stuurt goed door, zonder lus', Object.keys(paden404).filter(
 
 console.log('\n7. De sitemap');
 const sm = lees('sitemap.xml'), paden = P.map(F.adres);
-['/', '/consument.html', '/zakelijk.html', '/pidlane-help.html'].concat(paden).filter((p) => sm.split('<loc>' + F.SITE + p + '</loc>').length !== 2)
+['/', '/consument.html', '/zakelijk.html', '/iphone.html', '/pidlane-help.html'].concat(paden).filter((p) => sm.split('<loc>' + F.SITE + p + '</loc>').length !== 2)
   .forEach((p) => toets('precies één keer in de sitemap: ' + p, false));
-toets('niets anders dan bestaande pagina\'s', (sm.match(/<loc>/g) || []).length === paden.length + 4);
+toets('niets anders dan bestaande pagina\'s', (sm.match(/<loc>/g) || []).length === paden.length + 5);
 const twee = F.sitemap(sm, paden, new Set(['/foutcode/P0420']), '2099-01-01');
 toets('alleen een gewijzigde pagina krijgt een nieuwe datum', (twee.match(/2099-01-01/g) || []).length === 1 && twee.indexOf('/foutcode/P0420</loc><lastmod>2099-01-01') > 0);
 toets('robots.txt wijst naar de sitemap', /Sitemap: https:\/\/pidlane\.nl\/sitemap\.xml/.test(lees('robots.txt')));
 const hb = lees('pidlane-help.html');
 toets('de handleiding heeft geen knoppen of sprongen die alleen in de app werken', !/data-hulp/.test(hb));
 leeg('elke sprong in de handleiding bestaat', [...new Set((hb.match(/href="#[^"]+"/g) || []).map((x) => x.slice(7, -1)))].filter((i) => hb.indexOf('id="' + i + '"') < 0));
-leeg('elk beeld, elke film en letter op de site bestaat', ['index.html', 'consument.html', 'zakelijk.html', 'pidlane-help.html', '404.html'].reduce((a, f) => a.concat((lees(f).match(/(?:src|srcset|poster|href)="\/?(?:img|letters)\/[^"]+"/g) || []).map((x) => x.replace(/^[^"]*"\/?|"$/g, '')).filter((x) => !fs.existsSync(path.join(__dirname, '..', x))).map((x) => f + ' → ' + x)), []));
-leeg('de site linkt naar alle vijf de onderdelen', ['index.html', 'consument.html', 'zakelijk.html'].filter((f) => !['foutcode', 'lampje', 'klacht', 'kosten', 'gids'].every((m) => lees(f).indexOf('href="/' + m + '/"') >= 0)));
+leeg('elk beeld, elke film en letter op de site bestaat', ['index.html', 'consument.html', 'zakelijk.html', 'iphone.html', 'pidlane-help.html', '404.html'].reduce((a, f) => a.concat((lees(f).match(/(?:src|srcset|poster|href)="\/?(?:img|letters)\/[^"]+"/g) || []).map((x) => x.replace(/^[^"]*"\/?|"$/g, '')).filter((x) => !fs.existsSync(path.join(__dirname, '..', x))).map((x) => f + ' → ' + x)), []));
+leeg('de site linkt naar alle vijf de onderdelen', ['index.html', 'consument.html', 'zakelijk.html', 'iphone.html'].filter((f) => !['foutcode', 'lampje', 'klacht', 'kosten', 'gids'].every((m) => lees(f).indexOf('href="/' + m + '/"') >= 0)));
+
+console.log('\n8. De iPhone-pagina');
+const ip = lees('iphone.html'), tel = (re) => (ip.match(re) || []).length;
+toets('elke stap heeft een beeld', tel(/<button type="button" data-i="\d"/g) === 6 && tel(/class="ip-s s\d"/g) === 6);
+toets('noemt Bluefy, IOS-Vlink en wat niet werkt', /Bluefy/.test(ip) && /IOS-Vlink/.test(ip) && /MX\+/.test(ip) && /BT 3\.0/.test(ip));
+leeg('de site zegt nergens meer dat uitlezen op een iPhone niet kan', ['index.html', 'consument.html', 'zakelijk.html'].filter((f) => /uitlezen van de auto nog niet|iPhone kan het uitlezen helaas niet/.test(lees(f))));
+leeg('home en Particulier wijzen naar de iPhone-pagina', ['index.html', 'consument.html'].filter((f) => lees(f).indexOf('href="/iphone.html"') < 0));
 
 console.log('\n' + (fout ? fout + ' van ' + n + ' FOUT' : n + ' toetsen, allemaal goed'));
 process.exit(fout ? 1 : 0);
