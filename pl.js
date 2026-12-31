@@ -309,3 +309,32 @@ $$('.veeg').forEach(v => {
   const q = new URLSearchParams(location.search).get('q');
   if (q) { inp.value = q.slice(0, 30); zoek(true); }
 })();
+
+// ── iphone.html: de zes stappen, vanzelf of met de knoppen ──
+(function () {
+  const ip = $('#ip');
+  if (!ip) return;
+  const sch = $$('.ip-s', ip), li = $$('.ip-l li', ip), bus = $$('.ip-bus i', ip), spl = $('.ip-spl', ip), tekst = $('.ip-bed p', ip);
+  const DUUR = 5500;
+  let i = -1, speelt = !RM, zicht = false, klok = 0;
+  function plan() { clearTimeout(klok); if (speelt && zicht) klok = setTimeout(() => toon(i + 1), DUUR); }
+  function toon(n) {
+    i = (n + sch.length) % sch.length;
+    sch.forEach((s, k) => s.classList.toggle('aan', k === i));
+    li.forEach((l, k) => { l.classList.toggle('aan', k === i); const b = $('button', l); if (k === i) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+    bus[0].classList.toggle('aan', i === 1 || i === 5);   // auto ↔ adapter
+    bus[1].classList.toggle('aan', i >= 4);               // adapter ↔ iPhone
+    tekst.textContent = (i + 1) + ' van ' + sch.length + ' · ' + $('b', li[i]).textContent;
+    plan();
+  }
+  function speel(aan) { speelt = aan; spl.textContent = aan ? '❚❚' : '▶'; spl.setAttribute('aria-label', aan ? 'Animatie pauzeren' : 'Animatie afspelen'); plan(); }
+  // Wie zelf een stap kiest, wil hem lezen: dan loopt hij niet door.
+  const kies = n => { speel(false); toon(n); };
+  $('.ip-vor', ip).addEventListener('click', () => kies(i - 1));
+  $('.ip-vol', ip).addEventListener('click', () => kies(i + 1));
+  spl.addEventListener('click', () => speel(!speelt));
+  li.forEach((l, k) => $('button', l).addEventListener('click', () => kies(k)));
+  speel(speelt); toon(0);
+  if (!('IntersectionObserver' in window)) { zicht = true; plan(); return; }
+  new IntersectionObserver(e => { const z = e[0].isIntersecting; if (z && !zicht && speelt) { zicht = true; toon(i); } zicht = z; plan(); }, { threshold: .3 }).observe($('.ip-tel', ip));
+})();

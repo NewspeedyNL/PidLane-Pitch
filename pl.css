@@ -704,3 +704,83 @@ footer{padding:56px 0 120px;font-size:16px;color:var(--mu)}
 .hero h1{font-size:clamp(46px,6.4vw,92px)}
 .hero h1 i{display:block}
 #demo,#kan{scroll-margin-top:100px}
+
+/* ═══════════ iphone.html: de stappen als animatie ═══════════
+   De gewone stijl is de eindstand; de keyframes beginnen bij "from". Zonder
+   beweging (instelling van het toestel) klopt elk beeld dus ook. */
+.ip{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start;margin:clamp(36px,5vw,64px) 0 28px}
+.ip-tel{--b:290px;width:var(--b)}
+.ip .tel{--b:290px}
+.ip-sch{position:relative;overflow:hidden;background:#0b1220}
+.ip-s{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s;font-size:15px;line-height:1.3;color:#fff}
+.ip-s.aan{opacity:1;visibility:visible}
+.ip-s>img{width:100%;height:100%;object-fit:cover;object-position:0 0}
+.ip-bus{display:flex;align-items:center;gap:10px;margin:0 0 22px;color:var(--mu)}
+.ip-bus svg{width:34px;height:34px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.ip-bus i{flex:1;height:3px;border-radius:3px;background:var(--rule2);transition:background .4s}
+.ip-bus i.aan{background:repeating-linear-gradient(90deg,var(--mint) 0 10px,transparent 10px 18px);animation:ipStroom .7s linear infinite}
+.ip-bed{display:flex;align-items:center;gap:6px;margin-top:20px}
+.ip-bed p{flex:1;text-align:center;font-weight:600;font-size:15px;line-height:1.25}
+.ip-bed button{width:44px;height:44px;flex:none;border:0;border-radius:14px;background:var(--ink3);color:#fff;font:600 18px/1 var(--fb);cursor:pointer}
+.ip-bed .ip-spl{font-size:12px}
+.ip-bed button:hover{background:var(--vak)}
+.ip-l{list-style:none}
+.ip-l li{padding:16px 20px;border-radius:var(--r2);transition:background .3s}
+.ip-l li.aan{background:var(--ink3)}
+.ip-l button{display:flex;gap:16px;align-items:baseline;width:100%;min-height:44px;padding:0;border:0;background:none;color:#fff;text-align:left;cursor:pointer;font:700 22px/1.2 var(--fd);letter-spacing:-.015em}
+.ip-l button span{width:20px;flex:none;font-weight:300;color:var(--acc2)}
+.ip-l p{padding-left:36px;color:var(--mu);max-width:58ch}
+.ip-l p b{color:#fff;font-weight:600}
+.ip-k{padding:14px;border-radius:16px;background:#fff;color:#10192b;font-weight:600;text-align:center}
+.s1{padding:120px 20px 0}
+.ip-app{display:flex;gap:14px;align-items:center;margin-bottom:22px}
+.ip-app span{display:grid;place-items:center;width:64px;height:64px;border-radius:16px;background:var(--acc);font:700 30px/1 var(--fd)}
+.ip-app b{display:block;font-size:21px}.ip-app small{color:var(--mu)}
+.s1 .ip-k{display:grid}.s1 .ip-k>*{grid-area:1/1;text-decoration:none;font-style:normal}
+.s1 u{opacity:0}
+.ip-vr{margin-top:70px;padding:20px 16px;border-radius:20px;background:#26334a;text-align:center}
+.ip-vr div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.ip-vr span{padding:11px 4px;border-radius:12px;background:rgba(255,255,255,.1);font-size:14px}
+.ip-vr .ja{background:var(--acc)}
+.s2 svg{width:100%;height:100%;fill:none;stroke:#5b6b87;stroke-width:3}
+.s2 .poort{fill:#1c283d;stroke:#9fb0cc}.s2 .pin{stroke:#9fb0cc;stroke-dasharray:4 7;stroke-width:6}
+.s2 .ad{transform:translateY(-44px)}.s2 .ad path{fill:#e8eef8;stroke:none}
+.s2 .led{fill:#17b26a;stroke:none}
+.s2 text{fill:#10192b;stroke:none;font:700 20px var(--fd);text-anchor:middle}
+.ip-adr{margin:52px 14px 0;padding:12px 16px;border-radius:14px;background:#26334a}
+.ip-adr span{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;width:15ch}
+.ip-web{padding:44px 22px;display:grid;gap:12px;justify-items:stretch}
+.ip-web img{justify-self:center;border-radius:18px}
+.ip-web>b{justify-self:center;font-size:25px;margin-bottom:12px}.ip-web>b span{font-weight:300}
+.ip-in{padding:14px;border-radius:14px;border:1px solid var(--rule2);color:var(--mu2)}
+.vg{position:absolute;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:rgba(255,255,255,.35);box-shadow:0 0 0 3px #fff}
+.vg.a{top:54.5%;opacity:0}.vg.b{top:80.3%;left:92%}
+.s5>img{filter:brightness(.4)}
+.ip-blad{position:absolute;left:10px;right:10px;bottom:12px;padding:20px 14px;border-radius:24px;background:#26334a;display:grid;gap:8px}
+.ip-blad div{padding:15px;border-radius:14px;background:rgba(255,255,255,.07);color:var(--mu)}
+.ip-blad .l2{background:var(--acc);color:#fff;font-weight:700}
+.ip-str{position:absolute;left:10px;right:10px;top:10px;padding:14px 16px;border-radius:20px;background:#1a2538;list-style:none;display:grid;gap:9px;font-weight:600}
+.ip-str li{display:flex;gap:10px;align-items:center}
+.ip-str svg{width:20px;height:20px;fill:none;stroke:var(--mint);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){
+  .s1.aan u{animation:ipUit 0s 1.6s both}.s1.aan em{animation:ipIn .2s 1.6s both}.s1.aan .tik{animation:ipTik .35s 1.3s}
+  .s1.aan .ip-vr{animation:ipOp .5s 2.4s both}.s1.aan .ja{animation:ipTik .35s 3.7s}
+  .s2.aan .ad{animation:ipSteek 1.3s .5s var(--ease) both}.s2.aan .led{animation:ipLed .5s 2s 3 both}
+  .s3.aan .ip-adr span{animation:ipTyp 1.7s .5s steps(15) both}.s3.aan .ip-web{animation:ipOp .5s 2.5s both}
+  .s4.aan .a{animation:ipDruk 1.2s .8s both}.s4.aan .b{animation:ipIn .3s 2.9s both,ipTik .4s 3.3s}
+  .s5.aan .ip-blad{animation:ipOp .5s .4s both}.s5.aan .l2{animation:ipKies .3s 2.6s both}
+  .s6.aan .ip-str li svg{animation:ipIn .3s both}
+  .s6 li:nth-child(1) svg{animation-delay:.6s!important}.s6 li:nth-child(2) svg{animation-delay:1.2s!important}.s6 li:nth-child(3) svg{animation-delay:1.8s!important}.s6 li:nth-child(4) svg{animation-delay:2.4s!important}.s6 li:nth-child(5) svg{animation-delay:3s!important}
+}
+@media (prefers-reduced-motion:reduce){.ip-bus i.aan{animation:none}}
+@keyframes ipStroom{from{background-position:0 0}to{background-position:18px 0}}
+@keyframes ipIn{from{opacity:0}}
+@keyframes ipUit{from{opacity:1}to{opacity:0}}
+@keyframes ipOp{from{opacity:0;transform:translateY(40px)}}
+@keyframes ipTik{50%{transform:scale(.93)}}
+@keyframes ipSteek{from{transform:translateY(120px)}}
+@keyframes ipLed{from{fill:#9aa7bd}}
+@keyframes ipTyp{from{width:0}}
+@keyframes ipDruk{0%{opacity:0;transform:scale(1.4)}40%,80%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes ipKies{from{background:rgba(255,255,255,.07);color:var(--mu);font-weight:400}}
+@media (max-width:860px){.ip{grid-template-columns:minmax(0,1fr)}.ip-tel{margin:0 auto}.ip-l li{padding:14px 12px}}

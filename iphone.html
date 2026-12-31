@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PidLane op je iPhone of iPad: auto uitlezen met Bluefy en een Vgate</title>
+<meta name="description" content="Lees je auto uit met een iPhone of iPad. Stap voor stap, met animatie: de browser Bluefy, een BLE-adapter zoals de Vgate iCar Pro BLE, en verbinden met PidLane.">
+<meta name="theme-color" content="#0a1631">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="https://pidlane.nl/iphone.html">
+<meta property="og:site_name" content="PidLane">
+<meta property="og:title" content="PidLane op je iPhone of iPad">
+<meta property="og:description" content="Lees je auto uit met een iPhone of iPad. Stap voor stap, met animatie: de browser Bluefy, een BLE-adapter zoals de Vgate iCar Pro BLE, en verbinden met PidLane.">
+<meta property="og:image" content="https://pidlane.nl/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pidlane.nl/iphone.html">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%231fd189'/%3E%3Cstop offset='1' stop-color='%234fd6f0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%230a1631'/%3E%3Crect x='10' y='14' width='44' height='28' rx='9' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M16 28h9l4-8 6 15 4-7h9' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="/letters/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/pl.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mijn adapter staat niet in de lijst.", "acceptedAnswer": {"@type": "Answer", "text": "Controleer of het contact aan is en sluit andere auto-apps: een adapter praat met één app tegelijk. Blijft hij weg, haal hem dan tien seconden uit de poort. Staat hij bij Instellingen → Bluetooth, tik daar op de ⓘ en kies Vergeet dit apparaat."}}, {"@type": "Question", "name": "PidLane zegt: deze browser kan geen Bluetooth gebruiken.", "acceptedAnswer": {"@type": "Answer", "text": "Je zit in Safari of Chrome. Een link uit een mail of bericht opent daar vaak. Open app.pidlane.nl in Bluefy."}}, {"@type": "Question", "name": "PidLane zegt: de browser mag geen Bluetooth gebruiken.", "acceptedAnswer": {"@type": "Answer", "text": "Ga naar Instellingen → Privacy en beveiliging → Bluetooth en zet Bluefy aan."}}, {"@type": "Question", "name": "De verbinding valt weg.", "acceptedAnswer": {"@type": "Answer", "text": "Houd Bluefy open en het scherm aan. Wissel je van app of vergrendel je de iPhone, dan kan de verbinding wegvallen. PidLane verbindt op een iPhone niet vanzelf opnieuw: tik zelf weer op Verbind adapter."}}, {"@type": "Question", "name": "Verbonden met de adapter, maar geen gegevens uit de auto.", "acceptedAnswer": {"@type": "Answer", "text": "Zet het contact echt aan of start de motor, en verbind opnieuw."}}, {"@type": "Question", "name": "Werkt een OBDLink MX+ op een iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Niet met PidLane. De MX+ gebruikt Bluetooth Classic, en dat kan een browser op een iPhone niet gebruiken. Kies een BLE-adapter, zoals de Vgate iCar Pro BLE of de OBDLink CX."}}, {"@type": "Question", "name": "Komt er een PidLane-app in de App Store?", "acceptedAnswer": {"@type": "Answer", "text": "Die is er nu niet. Met Bluefy gebruik je de gewone web-app van PidLane."}}]}</script>
+</head>
+<body>
+<a class="sr" href="#main">Naar de inhoud</a>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="/" aria-label="PidLane, naar de homepage"><img src="/img/icoon.webp" width="36" height="36" alt=""><span>Pid<span>Lane</span></span></a>
+    <nav class="nav-l" aria-label="Hoofdmenu"><a href="/">Home</a><a href="/#app">De app</a><a href="/#hyperlane">Hyperlane</a><a href="consument.html">Particulier</a><a href="zakelijk.html">Autobedrijf</a><a href="/foutcode/">Foutcodes</a></nav>
+    <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=nl.pidlane.app" target="_blank" rel="noopener">Download</a>
+    <button class="burg" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="sub" id="top">
+  <div class="weg" data-weg aria-hidden="true">
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/donker-staand.webp"><img src="/img/weg/donker-breed.webp" alt="" width="1920" height="1080"></picture>
+    <picture><source media="(max-aspect-ratio:3/4)" srcset="/img/weg/licht-staand.webp"><img class="weg-l" src="/img/weg/licht-breed.webp" alt="" width="1920" height="1080"></picture>
+    <canvas></canvas>
+  </div>
+  <div class="wrap">
+    <p class="kick rv">iPhone en iPad</p>
+    <h1 class="d1 rv" style="font-size:clamp(44px,6.6vw,100px)">Je auto uitlezen <i>met een iPhone.</i></h1>
+    <p class="lead rv">Safari en Chrome kunnen op een iPhone niet met een OBD-adapter praten. De gratis browser <strong>Bluefy</strong> kan dat wel. Met een <strong>BLE-adapter</strong>, zoals de Vgate iCar Pro BLE, werkt PidLane daar zonder eigen app.</p>
+    <div class="cta rv"><a class="btn btn-p" href="#film">Bekijk de stappen</a><a class="btn btn-l" href="https://apps.apple.com/nl/app/bluefy-web-ble-browser/id1492822055" target="_blank" rel="noopener">Bluefy in de App Store</a></div>
+    <p class="sub-fine rv"><b>Proefversie.</b> De Vgate iCar Pro BLE is met PidLane in de auto getest via een browser op Android, die op dezelfde manier verbindt. Op een echte iPhone testen we het nog. Een venster kan er iets anders uitzien dan hier.</p>
+  </div>
+</section>
+
+<section class="sec paper" id="nodig">
+  <div class="wrap">
+    <p class="kick rv">Wat je nodig hebt</p>
+    <h2 class="d2 rv" style="margin:34px 0 clamp(40px,5vw,64px)">Let op <i>de letters BLE.</i></h2>
+    <div class="start">
+      <div class="rv"><span class="mono"><span>gratis</span></span><h3>Bluefy</h3><p>Een browser uit de <a href="https://apps.apple.com/nl/app/bluefy-web-ble-browser/id1492822055" target="_blank" rel="noopener">App Store</a> die met Bluetooth-apparaten kan praten. Voor iPhone en iPad.</p></div>
+      <div class="rv"><span class="mono"><span>Bluetooth Low Energy</span></span><h3>Een BLE-adapter</h3><p>De <b>Vgate iCar Pro BLE</b> of de OBDLink CX. De Vgate iCar Pro <b>BT 3.0</b> lijkt erop, maar werkt niet op een iPhone. De OBDLink MX+ en wifi-adapters ook niet.</p></div>
+      <div class="rv"><span class="mono"><span>vanaf ± 2001</span></span><h3>Een auto met OBD2</h3><p>Vrijwel elke benzineauto vanaf 2001 en diesel vanaf 2004. De poort zit meestal onder het dashboard, aan de bestuurderskant.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="film">
+  <div class="wrap">
+    <h2 class="d2 rv">Zes stappen. <i>Doe het terwijl je stilstaat.</i></h2>
+    <div class="ip" id="ip">
+      <div class="ip-tel">
+        <div class="ip-bus" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16v-4l2.5-5.5h13L21 12v4M3 16h18M6 16v2.5M18 16v2.5M3.5 12h17"/></svg><i></i><svg viewBox="0 0 24 24"><path d="M5 5h14l-2 9H7zM9 14v5h6v-5M9 8.5h6"/></svg><i></i><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
+        <div class="tel" aria-hidden="true"><div class="ip-sch">
+          <div class="ip-s s1"><div class="ip-app"><span>B</span><div><b>Bluefy</b><small>Web BLE Browser</small></div></div><div class="ip-k tik"><u>Download</u><em>Open</em></div><div class="ip-vr"><b>Bluefy wil Bluetooth gebruiken</b><div><span>Sta niet toe</span><span class="ja">Sta toe</span></div></div></div>
+          <div class="ip-s s2"><svg viewBox="0 0 300 640"><path class="dash" d="M-10 90q160-46 320 0v180q-160 36-320 0z"/><circle class="dash" cx="96" cy="150" r="78"/><circle class="dash" cx="96" cy="150" r="24"/><path class="poort" d="M84 330h132l-16 58H100z"/><path class="pin" d="M112 348h76M116 366h68"/><g class="ad"><path d="M92 408h116l-10 40v92a14 14 0 0 1-14 14h-68a14 14 0 0 1-14-14v-92z"/><circle class="led" cx="150" cy="476" r="7"/><text x="150" y="518">BLE</text></g></svg></div>
+          <div class="ip-s s3"><div class="ip-adr"><span>app.pidlane.nl</span></div><div class="ip-web"><img src="/img/icoon.webp" width="72" height="72" alt="" loading="lazy"><b>Pid<span>Lane</span></b><div class="ip-in">E-mailadres</div><div class="ip-in">Wachtwoord</div><div class="ip-k">Inloggen</div></div></div>
+          <div class="ip-s s4"><img src="/img/scherm/verbinden.webp" alt="" width="640" height="1386" loading="lazy"><i class="vg a"></i><i class="vg b"></i></div>
+          <div class="ip-s s5"><img src="/img/scherm/verbinden.webp" alt="" width="640" height="1386" loading="lazy"><div class="ip-blad"><b>Kies een apparaat</b><div class="l1">Onbekend apparaat</div><div class="l2">IOS-Vlink</div><div class="l3">Koptelefoon</div></div></div>
+          <div class="ip-s s6"><img src="/img/scherm/home.webp" alt="" width="640" height="1386" loading="lazy"><ul class="ip-str"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Adapter</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Protocol</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Auto</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Klaarzetten</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Foutcodes</li></ul></div>
+        </div></div>
+        <div class="ip-bed"><button type="button" class="ip-vor" aria-label="Vorige stap">‹</button><button type="button" class="ip-spl" aria-label="Animatie pauzeren">❚❚</button><p aria-live="off"></p><button type="button" class="ip-vol" aria-label="Volgende stap">›</button></div>
+      </div>
+      <ol class="ip-l">
+        <li><button type="button" data-i="0"><span>1</span><b>Installeer Bluefy</b></button><p>Zoek <b>Bluefy – Web BLE Browser</b> in de <a href="https://apps.apple.com/nl/app/bluefy-web-ble-browser/id1492822055" target="_blank" rel="noopener">App Store</a>. Hij is gratis. Open hem en sta Bluetooth toe als je iPhone erom vraagt.</p></li>
+        <li><button type="button" data-i="1"><span>2</span><b>Adapter in de auto</b></button><p>Steek de Vgate in de OBD-poort, meestal onder het stuur, en zet het contact aan. Er gaat een lampje branden. Koppel hem <b>niet</b> bij Instellingen → Bluetooth.</p></li>
+        <li><button type="button" data-i="2"><span>3</span><b>Open PidLane in Bluefy</b></button><p>Typ <b>app.pidlane.nl</b> in de adresbalk van Bluefy en log in. Nog geen account? Tik op <b>Gratis aanmaken</b>.</p></li>
+        <li><button type="button" data-i="3"><span>4</span><b>Kies BLE-adapter</b></button><p>Tik op <b>Verbind adapter</b>, kies de eerste keer <b>BLE-adapter</b> en tik op <b>Plug in. Let's go.</b> Lees de uitleg en geef akkoord.</p></li>
+        <li><button type="button" data-i="4"><span>5</span><b>Tik op IOS-Vlink</b></button><p>Bluefy toont de apparaten in de buurt. De Vgate heet <b>IOS-Vlink</b>. Staat er ook een Android-Vlink, kies die dan niet.</p></li>
+        <li><button type="button" data-i="5"><span>6</span><b>PidLane doet de rest</b></button><p>Hij keurt de adapter, zoekt je auto en leest de foutcodes. Alle vijf de regels een vinkje? Dan ben je verbonden.</p></li>
+      </ol>
+    </div>
+    <p class="sub-fine">De animatie is nagetekend; de schermen van PidLane zijn echt, in de demostand met een gesimuleerde auto.</p>
+  </div>
+</section>
+
+<section class="sec paper" id="hulp">
+  <div class="wrap">
+    <div class="eerlijk" style="margin:0 0 clamp(64px,8vw,110px)">
+      <p class="rv"><b>De volgende keer</b>Open Bluefy, tik op Verbind adapter en op Plug in. Let's go., en kies IOS-Vlink.</p>
+      <p class="rv"><b>Tijdens het meten</b>Houd Bluefy open en het scherm aan. Rijd je? Laat dan een bijrijder kijken.</p>
+      <p class="rv"><b>Klaar?</b>Tik op Live en op Verbreken, zet het contact uit en haal de adapter eruit.</p>
+    </div>
+    <div class="twee">
+      <div><p class="kick rv">Lukt het niet?</p><h2 class="d2 rv" style="margin-top:34px">Meestal is het <i>iets kleins.</i></h2><p class="lead rv" style="margin-top:24px">Kom je er niet uit, mail dan <a href="mailto:support@pidlane.nl">support@pidlane.nl</a>. Alle andere functies staan in de <a href="/pidlane-help.html">handleiding</a>.</p></div>
+      <div class="faq rv">
+        <details><summary>Mijn adapter staat niet in de lijst.</summary><p>Controleer of het contact aan is en sluit andere auto-apps: een adapter praat met één app tegelijk. Blijft hij weg, haal hem dan tien seconden uit de poort. Staat hij bij Instellingen → Bluetooth, tik daar op de ⓘ en kies Vergeet dit apparaat.</p></details>
+        <details><summary>PidLane zegt: deze browser kan geen Bluetooth gebruiken.</summary><p>Je zit in Safari of Chrome. Een link uit een mail of bericht opent daar vaak. Open app.pidlane.nl in Bluefy.</p></details>
+        <details><summary>PidLane zegt: de browser mag geen Bluetooth gebruiken.</summary><p>Ga naar Instellingen → Privacy en beveiliging → Bluetooth en zet Bluefy aan.</p></details>
+        <details><summary>De verbinding valt weg.</summary><p>Houd Bluefy open en het scherm aan. Wissel je van app of vergrendel je de iPhone, dan kan de verbinding wegvallen. PidLane verbindt op een iPhone niet vanzelf opnieuw: tik zelf weer op Verbind adapter.</p></details>
+        <details><summary>Verbonden met de adapter, maar geen gegevens uit de auto.</summary><p>Zet het contact echt aan of start de motor, en verbind opnieuw.</p></details>
+        <details><summary>Werkt een OBDLink MX+ op een iPhone?</summary><p>Niet met PidLane. De MX+ gebruikt Bluetooth Classic, en dat kan een browser op een iPhone niet gebruiken. Kies een BLE-adapter, zoals de Vgate iCar Pro BLE of de OBDLink CX.</p></details>
+        <details><summary>Komt er een PidLane-app in de App Store?</summary><p>Die is er nu niet. Met Bluefy gebruik je de gewone web-app van PidLane.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><a class="logo" href="/" aria-label="PidLane"><img src="/img/icoon.webp" width="36" height="36" alt=""><span>Pid<span>Lane</span></span></a><p>Your car talks. We translate. Gebouwd in Dordrecht, op RDW-data en Nederlandse auto's.</p></div>
+      <div><h5>App</h5><a href="https://play.google.com/store/apps/details?id=nl.pidlane.app" target="_blank" rel="noopener">Google Play</a><a href="https://app.pidlane.nl">Web-app</a><a href="pidlane-help.html">Handleiding</a></div>
+      <div><h5>Storing?</h5><a href="/foutcode/">Foutcodes</a><a href="/lampje/">Dashboardlampjes</a><a href="/klacht/">Klachten</a><a href="/kosten/">Reparatiekosten</a><a href="/gids/">Gidsen</a></div>
+      <div><h5>Voor wie</h5><a href="consument.html">Particulieren</a><a href="zakelijk.html">Autobedrijven</a></div>
+      <div><h5>Contact</h5><a href="mailto:support@pidlane.nl">support@pidlane.nl</a><a href="https://wa.me/31619071392" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.facebook.com/profile.php?id=61594544542011" rel="noopener" target="_blank">Facebook</a><a href="https://www.tiktok.com/@pidlane" rel="noopener" target="_blank">TikTok</a></div>
+    </div>
+    <div class="ft-fine"><span>© 2026 PidLane · <a href="https://app.pidlane.nl/privacy.html">Privacy</a> · geen trackingcookies</span><span>iPhone, iPad, Safari en App Store zijn merken van Apple Inc. Bluefy, Vgate en OBDLink zijn van hun eigen makers; PidLane hoort daar niet bij.</span></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar" data-doel="hulp">
+  <a class="btn btn-l" href="#film">Bekijk de stappen</a>
+  <a class="btn btn-p" href="https://apps.apple.com/nl/app/bluefy-web-ble-browser/id1492822055" target="_blank" rel="noopener">Bluefy</a>
+</div>
+
+<script src="/pl.js"></script>
+</body>
+</html>
